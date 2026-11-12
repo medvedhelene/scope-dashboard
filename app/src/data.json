@@ -101,11 +101,6 @@
    "revenue": 35.0
   },
   {
-   "d": "2026-02-07",
-   "sales": 1,
-   "revenue": 20.0
-  },
-  {
    "d": "2026-02-10",
    "sales": 1,
    "revenue": 20.0
@@ -557,8 +552,8 @@
   },
   {
    "d": "2026-11-11",
-   "sales": 1,
-   "revenue": 20.0
+   "sales": 2,
+   "revenue": 29.0
   }
  ],
  "sales_users_daily": [
@@ -608,15 +603,15 @@
   },
   {
    "d": "2026-01-21",
+   "user_id": 7393
+  },
+  {
+   "d": "2026-01-21",
    "user_id": 7135
   },
   {
    "d": "2026-01-21",
    "user_id": 4444
-  },
-  {
-   "d": "2026-01-21",
-   "user_id": 7393
   },
   {
    "d": "2026-01-24",
@@ -640,11 +635,11 @@
   },
   {
    "d": "2026-01-28",
-   "user_id": 478
+   "user_id": 2426
   },
   {
    "d": "2026-01-28",
-   "user_id": 2426
+   "user_id": 478
   },
   {
    "d": "2026-01-29",
@@ -672,23 +667,19 @@
   },
   {
    "d": "2026-02-04",
-   "user_id": 7164
-  },
-  {
-   "d": "2026-02-04",
    "user_id": 4718
   },
   {
-   "d": "2026-02-06",
-   "user_id": 4725
+   "d": "2026-02-04",
+   "user_id": 7164
   },
   {
    "d": "2026-02-06",
    "user_id": 3593
   },
   {
-   "d": "2026-02-07",
-   "user_id": 4139
+   "d": "2026-02-06",
+   "user_id": 4725
   },
   {
    "d": "2026-02-10",
@@ -732,11 +723,7 @@
   },
   {
    "d": "2026-02-24",
-   "user_id": 7206
-  },
-  {
-   "d": "2026-02-24",
-   "user_id": 7429
+   "user_id": 6464
   },
   {
    "d": "2026-02-24",
@@ -744,7 +731,11 @@
   },
   {
    "d": "2026-02-24",
-   "user_id": 6464
+   "user_id": 7206
+  },
+  {
+   "d": "2026-02-24",
+   "user_id": 7429
   },
   {
    "d": "2026-02-28",
@@ -848,11 +839,11 @@
   },
   {
    "d": "2026-04-27",
-   "user_id": 8569
+   "user_id": 3966
   },
   {
    "d": "2026-04-27",
-   "user_id": 3966
+   "user_id": 8569
   },
   {
    "d": "2026-05-03",
@@ -924,15 +915,15 @@
   },
   {
    "d": "2026-07-05",
-   "user_id": 11722
-  },
-  {
-   "d": "2026-07-05",
    "user_id": 6617
   },
   {
    "d": "2026-07-05",
    "user_id": 16529
+  },
+  {
+   "d": "2026-07-05",
+   "user_id": 11722
   },
   {
    "d": "2026-07-09",
@@ -1088,15 +1079,15 @@
   },
   {
    "d": "2026-11-04",
+   "user_id": 22720
+  },
+  {
+   "d": "2026-11-04",
    "user_id": 15316
   },
   {
    "d": "2026-11-04",
    "user_id": 22716
-  },
-  {
-   "d": "2026-11-04",
-   "user_id": 22720
   },
   {
    "d": "2026-11-06",
@@ -1117,6 +1108,10 @@
   {
    "d": "2026-11-11",
    "user_id": 22970
+  },
+  {
+   "d": "2026-11-11",
+   "user_id": 21891
   }
  ],
  "sales_monthly": [
@@ -1136,10 +1131,10 @@
   },
   {
    "m": "2026-02",
-   "sales": 23,
-   "revenue": 708.67,
-   "buyers": 23,
-   "avg_check": 30.81
+   "sales": 22,
+   "revenue": 688.67,
+   "buyers": 22,
+   "avg_check": 31.3
   },
   {
    "m": "2026-03",
@@ -1199,18 +1194,18 @@
   },
   {
    "m": "2026-11",
-   "sales": 10,
-   "revenue": 176.0,
-   "buyers": 10,
-   "avg_check": 17.6
+   "sales": 11,
+   "revenue": 185.0,
+   "buyers": 11,
+   "avg_check": 16.82
   }
  ],
  "sales_by_plan": [
   {
    "plan_name": "Base",
    "subs_period": "monthly",
-   "sales": 121,
-   "revenue": 2661.0
+   "sales": 120,
+   "revenue": 2641.0
   },
   {
    "plan_name": "Base",
@@ -1229,16 +1224,22 @@
    "subs_period": "monthly",
    "sales": 8,
    "revenue": 186.75
+  },
+  {
+   "plan_name": "Solo",
+   "subs_period": "monthly",
+   "sales": 1,
+   "revenue": 9.0
   }
  ],
  "sales_by_method": [
   {
    "payment_method": "mono",
-   "attempts": 120,
-   "success": 62,
+   "attempts": 119,
+   "success": 61,
    "failed": 14,
    "pending": 41,
-   "revenue": 1482.67
+   "revenue": 1462.67
   },
   {
    "payment_method": "overpay",
@@ -1250,11 +1251,11 @@
   },
   {
    "payment_method": "stripe",
-   "attempts": 61,
-   "success": 40,
+   "attempts": 62,
+   "success": 41,
    "failed": 21,
    "pending": 0,
-   "revenue": 945.5
+   "revenue": 954.5
   },
   {
    "payment_method": "whitepay",
@@ -1856,25 +1857,25 @@
   },
   {
    "w": "2026-11-09",
-   "regs": 20
+   "regs": 29
   }
  ],
  "users_summary": [
   {
-   "total_users": 14335,
-   "payers": 27,
-   "ltv_total": 925.5,
-   "arppu": 34.28
+   "total_users": 14344,
+   "payers": 29,
+   "ltv_total": 954.5,
+   "arppu": 32.91
   }
  ],
  "plans_current": [
   {
    "plan": "Free",
-   "users": 13698
+   "users": 13702
   },
   {
    "plan": "нет плана",
-   "users": 407
+   "users": 412
   },
   {
    "plan": "Pro",
@@ -1882,17 +1883,21 @@
   },
   {
    "plan": "Base",
-   "users": 62
+   "users": 61
   },
   {
    "plan": "Scope x OKX",
    "users": 37
+  },
+  {
+   "plan": "Solo",
+   "users": 1
   }
  ],
  "spent_distribution": [
   {
    "bucket": "1-24",
-   "users": 16
+   "users": 18
   },
   {
    "bucket": "100-199",
@@ -1918,8 +1923,8 @@
   },
   {
    "source": "(не задан)",
-   "visitors": 187,
-   "regs": 187,
+   "visitors": 188,
+   "regs": 188,
    "converted": 0,
    "revenue": 0.0,
    "pending_payers": 0
@@ -1990,9 +1995,9 @@
  ],
  "referral_totals": [
   {
-   "links": 14306,
-   "active": 14306,
-   "clicks": 702,
+   "links": 14311,
+   "active": 14311,
+   "clicks": 726,
    "regs": 712,
    "payments": 5,
    "revenue": 95.0
@@ -2015,7 +2020,7 @@
   },
   {
    "campaign_name": "yard-referral",
-   "clicks": 567,
+   "clicks": 570,
    "regs": 165,
    "payments": 0,
    "revenue": 0.0
@@ -2057,7 +2062,7 @@
   },
   {
    "campaign_name": "67171439",
-   "clicks": 66,
+   "clicks": 86,
    "regs": 24,
    "payments": 0,
    "revenue": 0.0
@@ -2081,7 +2086,7 @@
    "category": "referral",
    "partner": "(все партнёры)",
    "campaign": "все реферальные ссылки",
-   "clicks": 702,
+   "clicks": 726,
    "regs": 712,
    "payments": 5,
    "revenue": 95.0,
@@ -2135,12 +2140,12 @@
   {
    "era": "post",
    "src": "other",
-   "n": 650,
-   "created7": 221,
-   "conn7": 23,
-   "manual7": 69,
-   "any7": 88,
-   "sync7": 14
+   "n": 661,
+   "created7": 226,
+   "conn7": 24,
+   "manual7": 70,
+   "any7": 90,
+   "sync7": 15
   },
   {
    "era": "pre",
@@ -2286,22 +2291,22 @@
   },
   {
    "w": "2026-11-02",
-   "n": 53,
-   "conn7": 1,
-   "any7": 6
+   "n": 64,
+   "conn7": 2,
+   "any7": 8
   }
  ],
  "onboarding_paths": [
   {
    "path": "manual",
-   "chosen": 415,
-   "step1": 229,
-   "step2": 66,
-   "step3": 58
+   "chosen": 416,
+   "step1": 230,
+   "step2": 67,
+   "step3": 59
   },
   {
    "path": "auto",
-   "chosen": 63,
+   "chosen": 64,
    "step1": 29,
    "step2": 20,
    "step3": 17
@@ -2387,7 +2392,7 @@
    "header_text": "Trade on OKX? Your journal is on us!",
    "status": "active",
    "view_type": "one_time",
-   "views_count": 179,
+   "views_count": 186,
    "start_date": "2026-11-03",
    "end_date": "2026-11-30"
   },
@@ -2396,7 +2401,7 @@
    "header_text": "Become the Trading Tournament Champion 🏆",
    "status": "active",
    "view_type": "multiple_times",
-   "views_count": 16,
+   "views_count": 32,
    "start_date": "2026-11-11",
    "end_date": "2026-11-13"
   }
@@ -2414,13 +2419,13 @@
   },
   {
    "banner_id": 7,
-   "views": 179,
-   "unique_users": 179
+   "views": 186,
+   "unique_users": 186
   },
   {
    "banner_id": 8,
-   "views": 16,
-   "unique_users": 16
+   "views": 32,
+   "unique_users": 32
   }
  ],
  "banner_views_daily": [
@@ -2499,14 +2504,26 @@
   {
    "banner_id": 7,
    "d": "2026-11-11",
-   "views": 10,
-   "users": 10
+   "views": 15,
+   "users": 15
   },
   {
    "banner_id": 8,
    "d": "2026-11-11",
-   "views": 16,
-   "users": 16
+   "views": 28,
+   "users": 28
+  },
+  {
+   "banner_id": 7,
+   "d": "2026-11-12",
+   "views": 2,
+   "users": 2
+  },
+  {
+   "banner_id": 8,
+   "d": "2026-11-12",
+   "views": 4,
+   "users": 4
   }
  ],
  "events_weekly": [
@@ -3793,7 +3810,7 @@
   {
    "w": "2026-11-09",
    "kind": "Синк журнала",
-   "n": 5
+   "n": 7
   },
   {
    "w": "2026-11-09",
@@ -3803,41 +3820,41 @@
   {
    "w": "2026-11-09",
    "kind": "Заметки",
-   "n": 10
+   "n": 16
   },
   {
    "w": "2026-11-09",
    "kind": "AI-запросы",
-   "n": 10
+   "n": 13
   },
   {
    "w": "2026-11-09",
    "kind": "Ручные позиции",
-   "n": 30
+   "n": 36
   },
   {
    "w": "2026-11-09",
    "kind": "Подключение аккаунта",
-   "n": 6
+   "n": 8
   }
  ],
  "sync_by_market": [
   {
    "market": "fx",
-   "syncs": 1475,
-   "users": 264
+   "syncs": 1476,
+   "users": 265
   },
   {
    "market": "crypto",
-   "syncs": 694,
-   "users": 83
+   "syncs": 695,
+   "users": 84
   }
  ],
  "connections_by_provider": [
   {
    "provider": "metatrader5",
-   "connections": 3085,
-   "users": 1783
+   "connections": 3087,
+   "users": 1784
   },
   {
    "provider": "binance",
@@ -3963,20 +3980,20 @@
   },
   {
    "m": "2026-11",
-   "notes": 32,
-   "users": 18
+   "notes": 38,
+   "users": 21
   }
  ],
  "feature_events_summary": [
   {
    "feat": "Создание торг. аккаунта",
-   "n": 10157,
-   "users": 9047
+   "n": 10161,
+   "users": 9048
   },
   {
    "feat": "Подключение аккаунта",
-   "n": 5232,
-   "users": 3032
+   "n": 5234,
+   "users": 3033
   },
   {
    "feat": "Применение промокода",
@@ -3985,27 +4002,27 @@
   },
   {
    "feat": "Синк журнала",
-   "n": 2169,
-   "users": 336
+   "n": 2171,
+   "users": 338
   },
   {
    "feat": "Ручные позиции",
-   "n": 883,
-   "users": 308
+   "n": 889,
+   "users": 311
   },
   {
    "feat": "Заметки: создание",
-   "n": 702,
-   "users": 251
+   "n": 708,
+   "users": 253
   },
   {
    "feat": "Управление виджетами",
-   "n": 502,
-   "users": 200
+   "n": 506,
+   "users": 201
   },
   {
    "feat": "AI-запросы",
-   "n": 472,
+   "n": 475,
    "users": 114
   },
   {
@@ -4015,8 +4032,8 @@
   },
   {
    "feat": "Шеринг дневной статистики",
-   "n": 166,
-   "users": 34
+   "n": 167,
+   "users": 35
   },
   {
    "feat": "Заметки: теги",
@@ -4182,14 +4199,14 @@
   },
   {
    "d": "2026-01-13",
-   "payment_method": "overpay",
+   "payment_method": "mono",
    "success": 0,
    "pending": 0,
    "failed": 1
   },
   {
    "d": "2026-01-13",
-   "payment_method": "mono",
+   "payment_method": "overpay",
    "success": 0,
    "pending": 0,
    "failed": 1
@@ -4245,17 +4262,17 @@
   },
   {
    "d": "2026-01-24",
-   "payment_method": "overpay",
-   "success": 0,
-   "pending": 0,
-   "failed": 1
-  },
-  {
-   "d": "2026-01-24",
    "payment_method": "mono",
    "success": 2,
    "pending": 0,
    "failed": 0
+  },
+  {
+   "d": "2026-01-24",
+   "payment_method": "overpay",
+   "success": 0,
+   "pending": 0,
+   "failed": 1
   },
   {
    "d": "2026-01-26",
@@ -4294,14 +4311,14 @@
   },
   {
    "d": "2026-01-29",
-   "payment_method": "overpay",
+   "payment_method": "mono",
    "success": 1,
    "pending": 0,
    "failed": 0
   },
   {
    "d": "2026-01-29",
-   "payment_method": "mono",
+   "payment_method": "overpay",
    "success": 1,
    "pending": 0,
    "failed": 0
@@ -4329,17 +4346,17 @@
   },
   {
    "d": "2026-02-03",
-   "payment_method": "overpay",
-   "success": 1,
-   "pending": 0,
-   "failed": 1
-  },
-  {
-   "d": "2026-02-03",
    "payment_method": "mono",
    "success": 1,
    "pending": 0,
    "failed": 0
+  },
+  {
+   "d": "2026-02-03",
+   "payment_method": "overpay",
+   "success": 1,
+   "pending": 0,
+   "failed": 1
   },
   {
    "d": "2026-02-04",
@@ -4359,13 +4376,6 @@
    "d": "2026-02-06",
    "payment_method": "mono",
    "success": 2,
-   "pending": 0,
-   "failed": 0
-  },
-  {
-   "d": "2026-02-07",
-   "payment_method": "mono",
-   "success": 1,
    "pending": 0,
    "failed": 0
   },
@@ -4469,16 +4479,16 @@
   },
   {
    "d": "2026-02-24",
-   "payment_method": "overpay",
+   "payment_method": "mono",
    "success": 2,
-   "pending": 0,
+   "pending": 1,
    "failed": 0
   },
   {
    "d": "2026-02-24",
-   "payment_method": "mono",
+   "payment_method": "overpay",
    "success": 2,
-   "pending": 1,
+   "pending": 0,
    "failed": 0
   },
   {
@@ -4553,16 +4563,16 @@
   },
   {
    "d": "2026-03-10",
-   "payment_method": "mono",
-   "success": 0,
-   "pending": 1,
+   "payment_method": "overpay",
+   "success": 1,
+   "pending": 0,
    "failed": 0
   },
   {
    "d": "2026-03-10",
-   "payment_method": "overpay",
-   "success": 1,
-   "pending": 0,
+   "payment_method": "mono",
+   "success": 0,
+   "pending": 1,
    "failed": 0
   },
   {
@@ -4574,15 +4584,15 @@
   },
   {
    "d": "2026-03-15",
-   "payment_method": "overpay",
-   "success": 2,
+   "payment_method": "mono",
+   "success": 1,
    "pending": 0,
    "failed": 0
   },
   {
    "d": "2026-03-15",
-   "payment_method": "mono",
-   "success": 1,
+   "payment_method": "overpay",
+   "success": 2,
    "pending": 0,
    "failed": 0
   },
@@ -4721,23 +4731,16 @@
   },
   {
    "d": "2026-04-16",
-   "payment_method": "mono",
-   "success": 0,
-   "pending": 1,
-   "failed": 0
-  },
-  {
-   "d": "2026-04-16",
    "payment_method": "overpay",
    "success": 0,
    "pending": 0,
    "failed": 1
   },
   {
-   "d": "2026-04-18",
+   "d": "2026-04-16",
    "payment_method": "mono",
    "success": 0,
-   "pending": 2,
+   "pending": 1,
    "failed": 0
   },
   {
@@ -4745,6 +4748,13 @@
    "payment_method": "overpay",
    "success": 0,
    "pending": 1,
+   "failed": 0
+  },
+  {
+   "d": "2026-04-18",
+   "payment_method": "mono",
+   "success": 0,
+   "pending": 2,
    "failed": 0
   },
   {
@@ -4756,17 +4766,17 @@
   },
   {
    "d": "2026-04-22",
-   "payment_method": "overpay",
-   "success": 0,
-   "pending": 0,
-   "failed": 1
-  },
-  {
-   "d": "2026-04-22",
    "payment_method": "mono",
    "success": 1,
    "pending": 0,
    "failed": 0
+  },
+  {
+   "d": "2026-04-22",
+   "payment_method": "overpay",
+   "success": 0,
+   "pending": 0,
+   "failed": 1
   },
   {
    "d": "2026-04-23",
@@ -4791,14 +4801,14 @@
   },
   {
    "d": "2026-04-25",
-   "payment_method": "overpay",
+   "payment_method": "mono",
    "success": 1,
    "pending": 0,
    "failed": 0
   },
   {
    "d": "2026-04-25",
-   "payment_method": "mono",
+   "payment_method": "overpay",
    "success": 1,
    "pending": 0,
    "failed": 0
@@ -4812,17 +4822,17 @@
   },
   {
    "d": "2026-04-27",
-   "payment_method": "overpay",
-   "success": 0,
-   "pending": 0,
-   "failed": 2
-  },
-  {
-   "d": "2026-04-27",
    "payment_method": "mono",
    "success": 2,
    "pending": 0,
    "failed": 0
+  },
+  {
+   "d": "2026-04-27",
+   "payment_method": "overpay",
+   "success": 0,
+   "pending": 0,
+   "failed": 2
   },
   {
    "d": "2026-04-28",
@@ -4861,17 +4871,17 @@
   },
   {
    "d": "2026-05-05",
-   "payment_method": "mono",
-   "success": 1,
-   "pending": 0,
-   "failed": 0
-  },
-  {
-   "d": "2026-05-05",
    "payment_method": "overpay",
    "success": 0,
    "pending": 0,
    "failed": 1
+  },
+  {
+   "d": "2026-05-05",
+   "payment_method": "mono",
+   "success": 1,
+   "pending": 0,
+   "failed": 0
   },
   {
    "d": "2026-05-07",
@@ -4952,16 +4962,16 @@
   },
   {
    "d": "2026-05-25",
-   "payment_method": "mono",
-   "success": 1,
-   "pending": 0,
+   "payment_method": "whitepay",
+   "success": 0,
+   "pending": 1,
    "failed": 0
   },
   {
    "d": "2026-05-25",
-   "payment_method": "whitepay",
-   "success": 0,
-   "pending": 1,
+   "payment_method": "mono",
+   "success": 1,
+   "pending": 0,
    "failed": 0
   },
   {
@@ -5099,14 +5109,14 @@
   },
   {
    "d": "2026-06-29",
-   "payment_method": "mono",
+   "payment_method": "whitepay",
    "success": 0,
    "pending": 1,
    "failed": 0
   },
   {
    "d": "2026-06-29",
-   "payment_method": "whitepay",
+   "payment_method": "mono",
    "success": 0,
    "pending": 1,
    "failed": 0
@@ -5127,15 +5137,15 @@
   },
   {
    "d": "2026-07-05",
-   "payment_method": "whitepay",
-   "success": 1,
+   "payment_method": "mono",
+   "success": 2,
    "pending": 0,
    "failed": 0
   },
   {
    "d": "2026-07-05",
-   "payment_method": "mono",
-   "success": 2,
+   "payment_method": "whitepay",
+   "success": 1,
    "pending": 0,
    "failed": 0
   },
@@ -5148,16 +5158,16 @@
   },
   {
    "d": "2026-07-09",
-   "payment_method": "mono",
-   "success": 1,
-   "pending": 0,
+   "payment_method": "whitepay",
+   "success": 0,
+   "pending": 1,
    "failed": 0
   },
   {
    "d": "2026-07-09",
-   "payment_method": "whitepay",
-   "success": 0,
-   "pending": 1,
+   "payment_method": "mono",
+   "success": 1,
+   "pending": 0,
    "failed": 0
   },
   {
@@ -5534,7 +5544,7 @@
   {
    "d": "2026-11-11",
    "payment_method": "stripe",
-   "success": 1,
+   "success": 2,
    "pending": 0,
    "failed": 0
   }
@@ -5700,13 +5710,6 @@
    "subs_period": "monthly",
    "sales": 2,
    "revenue": 35.0
-  },
-  {
-   "d": "2026-02-07",
-   "plan_name": "Base",
-   "subs_period": "monthly",
-   "sales": 1,
-   "revenue": 20.0
   },
   {
    "d": "2026-02-10",
@@ -6351,6 +6354,13 @@
    "subs_period": "monthly",
    "sales": 1,
    "revenue": 20.0
+  },
+  {
+   "d": "2026-11-11",
+   "plan_name": "Solo",
+   "subs_period": "monthly",
+   "sales": 1,
+   "revenue": 9.0
   }
  ],
  "funnel_by_month": [
@@ -6436,7 +6446,7 @@
    "registered": 566,
    "created": 566,
    "connected": 108,
-   "paid": 6
+   "paid": 5
   },
   {
    "m": "2025-03",
@@ -6568,8 +6578,8 @@
    "m": "2026-09",
    "registered": 383,
    "created": 128,
-   "connected": 11,
-   "paid": 5
+   "connected": 12,
+   "paid": 6
   },
   {
    "m": "2026-10",
@@ -6580,9 +6590,9 @@
   },
   {
    "m": "2026-11",
-   "registered": 168,
-   "created": 72,
-   "connected": 13,
+   "registered": 177,
+   "created": 74,
+   "connected": 14,
    "paid": 2
   }
  ],
@@ -6601,9 +6611,9 @@
   },
   {
    "m": "2026-02",
-   "monthly_subs": 23,
+   "monthly_subs": 22,
    "yearly_subs": 1,
-   "mrr": 721.17
+   "mrr": 701.17
   },
   {
    "m": "2026-03",
@@ -6657,7 +6667,7 @@
    "m": "2026-11",
    "monthly_subs": 20,
    "yearly_subs": 10,
-   "mrr": 455.14
+   "mrr": 444.14
   }
  ],
  "renewals_monthly": [
@@ -6673,7 +6683,7 @@
   },
   {
    "due_month": "2026-03",
-   "due": 23,
+   "due": 22,
    "renewed": 0
   },
   {
@@ -6713,7 +6723,7 @@
   },
   {
    "due_month": "2026-11",
-   "due": 5,
+   "due": 6,
    "renewed": 3
   }
  ],
@@ -6803,8 +6813,8 @@
    "users": 383,
    "pay7": 0,
    "pay30": 5,
-   "pay90": 5,
-   "pay_ever": 5
+   "pay90": 6,
+   "pay_ever": 6
   },
   {
    "cohort": "2026-10",
@@ -6816,7 +6826,7 @@
   },
   {
    "cohort": "2026-11",
-   "users": 168,
+   "users": 177,
    "pay7": 2,
    "pay30": 2,
    "pay90": 2,
@@ -6854,10 +6864,10 @@
  ],
  "funnel": [
   {
-   "registered": 14335,
-   "created_account": 9047,
-   "connected": 3032,
-   "synced": 336,
+   "registered": 14344,
+   "created_account": 9048,
+   "connected": 3033,
+   "synced": 338,
    "paid": 105
   }
  ],
@@ -7578,9 +7588,9 @@
   },
   {
    "w": "2026-11-09",
-   "sessions": 1423,
-   "users": 1337,
-   "pageviews": 1636
+   "sessions": 1523,
+   "users": 1421,
+   "pageviews": 1793
   }
  ],
  "ga4_sessions_monthly": [
@@ -7711,8 +7721,8 @@
   },
   {
    "m": "2026-11",
-   "sessions": 11955,
-   "users": 11462
+   "sessions": 12055,
+   "users": 11546
   }
  ],
  "ga4_app_sessions_weekly": [
@@ -8528,9 +8538,9 @@
   },
   {
    "w": "2026-11-09",
-   "sessions": 418,
-   "users": 328,
-   "pageviews": 2150
+   "sessions": 477,
+   "users": 364,
+   "pageviews": 2642
   }
  ],
  "ga4_app_sessions_monthly": [
@@ -8691,15 +8701,15 @@
   },
   {
    "m": "2026-11",
-   "sessions": 1272,
-   "users": 861
+   "sessions": 1331,
+   "users": 897
   }
  ],
  "ga4_channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 57305,
-   "totalUsers": 30834,
+   "sessions": 57330,
+   "totalUsers": 30869,
    "engagementRate": 41.0
   },
   {
@@ -8716,20 +8726,20 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 20163,
-   "totalUsers": 7406,
-   "engagementRate": 54.4
+   "sessions": 20219,
+   "totalUsers": 7413,
+   "engagementRate": 54.3
   },
   {
    "sessionDefaultChannelGroup": "Organic Social",
-   "sessions": 3560,
-   "totalUsers": 2616,
-   "engagementRate": 52.4
+   "sessions": 3575,
+   "totalUsers": 2636,
+   "engagementRate": 52.3
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 3296,
-   "totalUsers": 2580,
+   "sessions": 3297,
+   "totalUsers": 2584,
    "engagementRate": 38.7
   },
   {
@@ -8740,7 +8750,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Referral",
-   "sessions": 2321,
+   "sessions": 2322,
    "totalUsers": 789,
    "engagementRate": 60.7
   },
@@ -8770,9 +8780,9 @@
   },
   {
    "sessionDefaultChannelGroup": "Paid Video",
-   "sessions": 9,
+   "sessions": 12,
    "totalUsers": 6,
-   "engagementRate": 11.1
+   "engagementRate": 25.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Shopping",
@@ -8784,13 +8794,13 @@
  "ga4_top_pages": [
   {
    "pagePath": "/",
-   "screenPageViews": 139385,
-   "totalUsers": 88393
+   "screenPageViews": 139460,
+   "totalUsers": 88466
   },
   {
    "pagePath": "/login/",
-   "screenPageViews": 47458,
-   "totalUsers": 19998
+   "screenPageViews": 47513,
+   "totalUsers": 20025
   },
   {
    "pagePath": "/login",
@@ -8804,18 +8814,18 @@
   },
   {
    "pagePath": "/tournaments/okx/",
-   "screenPageViews": 11250,
-   "totalUsers": 10454
+   "screenPageViews": 11252,
+   "totalUsers": 10456
   },
   {
    "pagePath": "/pricing/",
-   "screenPageViews": 5959,
-   "totalUsers": 4185
+   "screenPageViews": 5960,
+   "totalUsers": 4186
   },
   {
    "pagePath": "/tools/position-size-calculator/",
-   "screenPageViews": 3520,
-   "totalUsers": 1993
+   "screenPageViews": 3522,
+   "totalUsers": 1994
   },
   {
    "pagePath": "/settings/profile",
@@ -8829,8 +8839,8 @@
   },
   {
    "pagePath": "/ai-assistant/",
-   "screenPageViews": 2244,
-   "totalUsers": 641
+   "screenPageViews": 2245,
+   "totalUsers": 642
   }
  ],
  "ga4_utm_campaigns": [
@@ -16083,51 +16093,51 @@
   "120251542289530272": null,
   "120251542289540272": null,
   "120251542289550272": null,
-  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&ccb=1-7&_nc_ohc=uA3Kn1Bd3fAQ7kNvwHgG3KY&_nc_oc=AdpYMYqkgtft8-DGjGTVFiN9ypXQiJ5OX39IvZcTpKVu9xdtpWRMDyTzI2ICjnv5Fhk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=ESP2zmstJL-uwvgQM1dlqA&_nc_tpa=Q5bMBQLbEiNnIhfIJfWvMBa7t7oCyaA9U5eEL149Y-Y9TEqq5zU7No9CwkmrpyZ1pLL7NxmdfcZR33yZig&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSQs2wjx3sM5XMTNkYiBXFkeLFM7fB-fTKJIH-Cd5ytSg&oe=6AFA5152",
+  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=uA3Kn1Bd3fAQ7kNvwHgG3KY&_nc_oc=AdpYMYqkgtft8-DGjGTVFiN9ypXQiJ5OX39IvZcTpKVu9xdtpWRMDyTzI2ICjnv5Fhk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=xqrIuHd1srtX0ghPXhtM4g&_nc_tpa=Q5bMBQJTzolP2S7Df-y0CocHALbiziiny8UVxIKqmaf63RwLqfgeXUMasItlmnNll3876IWnmtMEWOb9ng&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQTJ54ARpS7e6tYpGKccVmjgUGt8tm9NjFU0e5Ipaklbg&oe=6AFB6A92",
   "120251599858800272": null,
-  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&ccb=1-7&_nc_ohc=1aw9sEOg9HcQ7kNvwGKRKbs&_nc_oc=AdoMIiOR2-1Ngkpwo76Iwn9BDvjG1NA_JmK-ptIcnXutHjn_lv-FLG3lSG_a99ybd4o&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=OwXsqyulqnpcuJyqUStNJA&_nc_tpa=Q5bMBQIzQZKeBvz9mDzOpqzLzXUSfJI1DQhXwMlLox5Z1SpbrK6Zj86x9CCx6z6zjGoA7xmv0adwKIxnmA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTN7SRBkPIkqEFGXN12uysesDm-U8ffYONE9cmx2tar7w&oe=6AFA68F2",
+  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=1aw9sEOg9HcQ7kNvwGKRKbs&_nc_oc=AdoMIiOR2-1Ngkpwo76Iwn9BDvjG1NA_JmK-ptIcnXutHjn_lv-FLG3lSG_a99ybd4o&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=0iyL3G07LXLfto4_5TNAWg&_nc_tpa=Q5bMBQKh2WQoLcaRDDw8r3GX_3hq5qzpIRz76Peu3i-OWYPbDe10kPPod3H5s8sDNuSch81kzri0s-MK_Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSjwIQDO1f2OyqKcWMf4Ym2SOvMHu1JEjQyJeVuPA3w0Q&oe=6AFB49F2",
   "120251599858830272": null,
-  "120251599858850272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=zQiUASgy-nUQ7kNvwGm-SaI&_nc_oc=AdqZjqZK9cPairIRJC3ItKieBL9kgXqrwtK-fwImjYEbHTRca7Ikl0gnSHpHE7MPavA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=YATxDjHpLWyJGQtMeCc9Wg&_nc_tpa=Q5bMBQKMftx0P4ZFPdvz1QhelQyfspgYNEXH8aCukEGVezw-oZIHjTeUiCXLvfC53FhNd7JD5GmWgDBxUw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQUeEPsqqIo0iaR4xOOeLx6e41UtkbzaJXGwg2KJvukVQ&oe=6AFA5876",
-  "120251600011560272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&ccb=1-7&_nc_ohc=p1XYfpI1-AcQ7kNvwGZrccY&_nc_oc=Adp8RPhh4Y9pKGaQzpYG3pJr1lyyLyYQSBlOh_-2wGLJvsNdCKrn4yR1RWA4Z2i_wp4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=XiE6cy3qQBDEe-yblQExVA&_nc_tpa=Q5bMBQI9itwbiTZBRzEPjyl78LMQx4xp42FhAWzxLIxkhe7ntz1TAf89GAbrilFp-_ajoHeQE2xAlr_Wtg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRlCNAuc125lJcWXCc-1xRpPTky1hwjVh-8bl5AGK_R5A&oe=6AFA7233",
-  "120251600053410272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&ccb=1-7&_nc_ohc=Txe3YsQlN8QQ7kNvwGTCuzs&_nc_oc=Adpw-e24VgKeuQ9Ljs-33rfN1XMjkJ4QhrOmYWuRP9mSgL66Lcc7lk9-zb2zH4zIb1s&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=f1De4MV0Fd8hVbwTB3p-nQ&_nc_tpa=Q5bMBQJEIQ89jA8IgN5LzKJChvgJXWYz-BdiZYmkXjSfw3NxuEGm5gKeGZoeSDgbOA6qcxgbkRGloUTLpw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQT_y9UYFARMNPD4hW8kKiMei6mMMx98nt57M1AGfqYQfg&oe=6AFA4A5D",
-  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&ccb=1-7&_nc_ohc=GrfUaaCsjgcQ7kNvwG3_Lub&_nc_oc=AdroIMgxZ0_Buj6UKv904V2ELDbZO5lMWEplnM27j_6MsL-8ydVmbqGVWGpx4N9pD9s&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=alJ-AAgZCbvHAajuQ5uBog&_nc_tpa=Q5bMBQLA_CXXBy4ec76USVnbj1nGdX2jJ1E6LDTdjXsDXejazfhZCl6H-SRT50evS2N5GItAF0xHhmb7jg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRXJ37hnUPbV0vdxGvVi_hvqLXoja9fo3eGh8Mq2ViXeg&oe=6AFA5D3E",
-  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&ccb=1-7&_nc_ohc=onCIFhG7sSQQ7kNvwFne5Kr&_nc_oc=AdpNU0WdOMUUePshEuss03-XZkDiFSVdI88HCSCFIgwANWbgPIZBJjSj-2xqSHulGbY&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=k0NFCRX-G4K56MCArHMmCw&_nc_tpa=Q5bMBQLHBclGInSB47Txjcmg2mxHcHiwyDCRJvQ8cdcVaMC6l-EDbUeiJTYKdbDe9I8co5TuFgnd3fSqAA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQT82tbyG-U3BI0QAmUKxn9cJNBU1bYYK00FSAhmVIk7VQ&oe=6AFA819F",
+  "120251599858850272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=K4TougiJ8KIQ7kNvwH10MdU&_nc_oc=AdqRBQooB3y4O_UmHgA9QXv5aQ7gJxyx_NMfj49HZ4gz0zwniQ7-_VhvW5wVzfdviAo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=wn6lmVH54mCwrUPkva2weA&_nc_tpa=Q5bMBQJ4UW6P_qeL19p59Sf37tIgjSMfNbAUnBXzgkPA77gerRLc9Udwz9LE-qxUxREOh8qTGyV_Q4FFjQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSFsEq4droaqXbYBQYThWzRfnXz9hQIDwwRPhD7M5mQVQ&oe=6AFB3976",
+  "120251600011560272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=p1XYfpI1-AcQ7kNvwGZrccY&_nc_oc=Adp8RPhh4Y9pKGaQzpYG3pJr1lyyLyYQSBlOh_-2wGLJvsNdCKrn4yR1RWA4Z2i_wp4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=4_f7iiwwV5FGhRmjvVZWMQ&_nc_tpa=Q5bMBQJlD1mJd-jvzr-vjUeNzEYgdtGFJSjpIT4M3WG9UlgvvDyaEg_SCqJd2BJbB2tHzRer9fCNRNU0rw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTH0zyJbPaGJ8ZoYgcuXm310yKGjqc6Mr639hnxCPKG8g&oe=6AFB5333",
+  "120251600053410272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Txe3YsQlN8QQ7kNvwGTCuzs&_nc_oc=Adpw-e24VgKeuQ9Ljs-33rfN1XMjkJ4QhrOmYWuRP9mSgL66Lcc7lk9-zb2zH4zIb1s&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=5eCOj8VunzQLGowpEYHyNw&_nc_tpa=Q5bMBQK-1FgnbgNbZkb8Ul7cLnFGFd3BnaM1OtwMOmUDAQpZ4gA74Z9H7hFBBX4_YzOLNXA3Ph_zH4AYwg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQ72YWTP3_RzXNdZt1RluuWiUP0AEy0duyt9cbR1j0qPA&oe=6AFB639D",
+  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GrfUaaCsjgcQ7kNvwG3_Lub&_nc_oc=AdroIMgxZ0_Buj6UKv904V2ELDbZO5lMWEplnM27j_6MsL-8ydVmbqGVWGpx4N9pD9s&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=rS9G3tE_nHfBDxL1a6OF3w&_nc_tpa=Q5bMBQLhpxu34WlYRUiqWdbBPF2YEWAJvHM2SHLla-mA8vXHfMPN-3zoje3h5u1qGOeHv-PS3RIgeSWKzw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQMuTFnY5UZ_gYkDroduh1OokKFeBVmKuiIQbnNVTo1kA&oe=6AFB3E3E",
+  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=onCIFhG7sSQQ7kNvwFne5Kr&_nc_oc=AdpNU0WdOMUUePshEuss03-XZkDiFSVdI88HCSCFIgwANWbgPIZBJjSj-2xqSHulGbY&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=BZPUSQzYyAZ2YBVVWd7ZIw&_nc_tpa=Q5bMBQKP_FgjQIkrFjEWbQbKwJYVyW4C0a9c8XrASvdJIpiVQTTvmrO425GAGh39ZiV6B9svD_LFywybxQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSFCiTUFRcj_U9xFAFY9ZkkTNiD6NFbssQcX55BeUboeA&oe=6AFB629F",
   "120251600142580272": null,
   "120251600142590272": null,
   "120251600142600272": null,
-  "120251600142610272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&ccb=1-7&_nc_ohc=1TfFVsBLF1oQ7kNvwGpwT0Y&_nc_oc=Adpr38RepAKO_S83LjzzQs_5JLBkrAqdeIwsZv-hX9aCx0gjnXedesm_Hr0tKLYNIPs&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6Q5YMciOz1gIt5-4XMKtaA&_nc_tpa=Q5bMBQJOstci2OgGMFrVDMxdt13shQT8cjNPaI61c6PABoFBpr_3Vfibij-9VFxnO2pmsszGqwHHeDs0QA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTuVzn8bqqA_uc08JSRSh1JXwi43z3GSmUj5knlGcFNIg&oe=6AFA748D",
-  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=Ai40klkIfqYQ7kNvwFwlJqc&_nc_oc=Adoc-UUivjZLqeQNFBvevsIhr5f5lZ19CTQA9LQQVuMcdeqmpK8yDtoJ6V8KYqrUv-I&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=Eq8ccKBVj1wLA9a_h7RVOA&_nc_tpa=Q5bMBQJ3_6ohNEL2YmxbH1AqokFgsQaNJPTyEYttPXobSMzWZMU5_xFMOJq1eVCPVjLbLQVMYKYadzpD1A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTgDWVjecbDVgpLPfukZibbw1MVeSE4lUXBMclV05I-Tg&oe=6AFA7C5E",
-  "120251600142630272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&ccb=1-7&_nc_ohc=lAhkGRtyRSoQ7kNvwGvbFhb&_nc_oc=AdoVIOYKku8166YHa4x3oUxSbTVDqfUm8zuZwdbb3febl9nTUqOy_sEXL6YvGxYzHYc&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=4kK9cohrMgUC8a3M8W2L7w&_nc_tpa=Q5bMBQIgiDeW1OeWga6wNsrO2hgbt1XQtzvVn2AlKYmgJivJBhDluFUg17fBU9Us0YSQ8MUbP3Wp2404FQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSITNMrgs0e1B6YOpFbZW47DWut1x9WAWlJ-rARC6Jt6g&oe=6AFA713E",
-  "120251600142640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&ccb=1-7&_nc_ohc=iKNp8KQtv8wQ7kNvwHGMRbX&_nc_oc=Adr2LZE_3M7B_jOgkBQu5xaIU9ZgtgRMTsIN8vLeJzmk1X-aD_asXESkEbb1TL_WwWA&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=YYHUoIOmapw19Q18RZJ4Sw&_nc_tpa=Q5bMBQI8qIPacmCfYC__IoEbBFeW6MQgO3jmb9EG-AJ-D7XIwy4SXq2Y1sLL5CE08wgibIeW9xb7L24vzQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSmEXlNrgMmVtCIbEFAN5YX7uGSwq9fLlgj_ppTD7GNDQ&oe=6AFA51C2",
-  "120251600142650272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&ccb=1-7&_nc_ohc=bdI6Ac09GKoQ7kNvwHKA18r&_nc_oc=Ado9pG99JrxN1fJ48RzugE__YvlpqGfimkLrUHD2mN6e56HVr5qT91u9L1PS1LhdBwU&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=4QKve_NEAZPt9q6L8v0EYg&_nc_tpa=Q5bMBQKYQEHREo1MDi27coSPioHFBb8wWiV2B22bYocvyd9tTq4RGs0AIqwpMYJR6ELcEZSYAHqPhXxBjA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSSg5b7NeT6kPiJYUzFjc7RIMv2dN8QgkBCTWvxlb3YOQ&oe=6AFA73FC",
-  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=w_tJ3mEsnEWq8iM1lLYRUg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQK9L7BJaxhJDhb_d7WBFNYh-NHUmCU5a3Yv7YRBW_tXDKIpUP8NQr3uVmsKTLZzRY1UcI4Co-9E2g&oh=06_Q3_FAay8jcxhHZ3hjj85ri9F2EfimLDbL5k726CRZ-6IzTxA&oe=6AF6727B",
-  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=8xp9r5yDL_jwGkLlPvWIDQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIRjp36eLgXI-UoSQPI4hiI_6p-q_0S7CMk8z3AM3LDEz4lYwe88TXp54Pp7HkRdpvA4vHLFWkLIw&oh=06_Q3_FAZRxnKyDddgzi_eqd_z3zsqBoDSKbFEeUzTjnKK_kTap&oe=6AF66852",
-  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=KSx5IcWAWwSZ5M0iA2bHAA&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQII3BqXG80jHXDkfaxjNDWIkNWeOAbC_kv8tX-OAq6Wf9FyFT1S13UIyQJIhfO3gceDURVp3ZTitA&oh=06_Q3_FAQBZ7Z7KBQKFVI10zHgFGeQecsImyZS8OPEYKlES8QOj&oe=6AF65805",
-  "120252565817210272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=BxFQ9Q-XNGzvzewiEvMWBg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKJgNMlTsq7gHWE0vxiYpJMrfVW13jnlCC-QTtz3EYhoKsQtt3STkgQ67412cDwVbnuOGbfgvkKxA&oh=06_Q3_FAa_2HQuJNqIRIdywcP6970_Kbnl8-ipATobpL7xuU9QI&oe=6AF65DBF",
-  "120252565817220272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=K56Te667-swccey5EThxAg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKeiUcV40AfCsbSbI1wDSXRVOKWfak1jwDF4cK8DbGjENaxOdN1js2YgjIs-oxTktaX4JE6YuNLzQ&oh=06_Q3_FAWQcL201Y9tpf_J9xKffCTJ3UBTfTXfTctdzlwB5eMoJ&oe=6AF66001",
-  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=rizrNhs36tTUUy3yCZTN7A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLYuYN_os014_aJJ05cNYGAUMOX2hybD5Hb6CLt17k1nmOYNTZ5wyhueS3mZiu-JAIdzF4KQS8WIA&oh=06_Q3_FAVYlCwd1Ebm6lwfftUatiZHPT_FCzm96MVwGMtb9LMYA&oe=6AF6851A",
-  "120252611911620272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=uINcQW07oDUnuFw0c7fCEQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKWoRZcOo_l1ANc3XghyvEEvCcjTx7rUCAmCJG1bwHMtdILFE6Qu_2Th8C44Lk_Q2SOZIDRHb9kmQ&oh=06_Q3_FASPVuQuxTWOQiMvOzGXhboC8ubAvgTbY-RWA38kN4VzA&oe=6AF6651B",
-  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=F6IDY-irOQeSo3EiKG1xDQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLINZOmTy5gNrpwxg-BWZkGVjx4_J5Q1lyECwbxyJU5qz7FTmL3i0oGd44kdpHYPYr5nSAbmec2yw&oh=06_Q3_FAS4xeXSWcTtSnVJXeuiWWUeGyj0a9UHTYOaIC5HEQaqF&oe=6AF66BCF",
-  "120252614153990272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=XnvZ9ZObpP700IHtxwF8VQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKjsLeeA5Zy5spGAdnCR2ONiDrXEElBMDzAc8meMxO_C81pTbxHdW1_D2p06qjBBtlfHCyvnojaBg&oh=06_Q3_FAZ-FXjCK_a-9pISLYq_q45d_nJPc6kcwOUdBusFJqgh5&oe=6AF67AD2",
-  "120252614311940272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=_zSQFN2KKeLDl55gdKqgZA&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLleP_L_VWmiaolIWDEnH1_MENtZBxnMbgU4kZ8fDrr6TMmHfQOchtQswxkkeGl8VfczmQ-BTnkLQ&oh=06_Q3_FASwbD3GMoaGdWI1T7i2e3SvtANao-n-3Fo333VsQxzB8&oe=6AF65FFB",
-  "120252565817230272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=Aeu-73CQXDlIwJVI-97DJw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIG1xMMtMbCLwz1LPQWL4EXLiR_CrW7BBFIVYNHOLaPMzHdyvoBoQsZ3K98OtOMmk6_3BcV4AQsog&oh=06_Q3_FAeHeDz2a25wnsFagQpDKob1QNLqbPOAyXnQJdjuzTizb&oe=6AF65716",
-  "120252614266610272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=MX5-pxOIJbpjJOedfNpM5g&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIzLFnCiOATQDEZKLBJq-OYZCw5J5o4EjTl8tvG3duePE0NgP_eolAuIWOU89A8tMep2valLEz9Ig&_nc_enc=UsVPocsruGQu9qCtXeLAfNQKAsn2tvw4mpAiVEMSAhTkIEswUNJDg9B3lWAyKojHJG0L0yvz6qW1VLbGrO48Zd6sVQNLKfHT8h8&oh=06_Q3_FAZt50ImCDfyNrUBeLt5ctVAhhht9zxYp4XAQfjp-gw0U&oe=6AF676A1",
-  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=8PCxeY1hpYIQ7kNvwHZaWKU&_nc_oc=AdoANKyBAjGSttvSaA66SrMyg_tGAdmXwO7uGf2D05KdMF2cqibWWWxmNPFgTGpc1oI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=wbQ4jpKSZJigJDPRayyDwQ&_nc_tpa=Q5bMBQJrgGjYEUdTb4UzDjFIGPaMSFEjTLsMF0CfDGrOuDY9ZOB7cpsy0y6un14DpReYadwrASDLqDgpMg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQAajt-Hqca7T22BQ0fjgLhB0Wx8kEPgv1GqQDvk4oY6w&oe=6AFA7D64",
-  "120251842391040682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&ccb=1-7&_nc_ohc=eQkLu_f-BGoQ7kNvwFK5stb&_nc_oc=AdpoRApeMsmZNGfpKxUZ23ba1iq3i8KSIeEzvareVEs-MBJgRKts714Kob_PaIIUuFA&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=sW8dG_GxA2WnUGNAP86rng&_nc_tpa=Q5bMBQK0DZVnX_F6MXFKMM0znE4Y7QMLEA4RFQFapc8TiFcsnJQitiiMMxhNA43DJKI5TDxzXYSbtjzRgg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSqH0n6_uylI8HLTQsoCJCX2osPhkh2vCs-MnLOEB_Gzw&oe=6AFA5CD0",
-  "120251842414280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=bxzLpyrS9hCYNPk0C-CuHw&_nc_tpa=Q5bMBQKD7YIGLURqXOlIdwrxtm8NOaXHRYs_AmcrbS2AL6izHIeda6_4f7VG0LjYbMbj1ZoE--t9BnCVgg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTdJ5OkrHnZxiYVzZzfy00uXcz7MHa3NwRphpNnfGsHjw&oe=6AFA745D",
-  "120251842419820682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=hQ1eOqFvH_fWML997F7qvw&_nc_tpa=Q5bMBQKLbYFSGXQTSrM-eak0Xtn6MEludo8WhK6SmQtIODhRLbcK0U5ENWNRp_dKJBWMh0tzIexuWZXM1Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSdkrfZcEK50sHFlMuLPHWs2pTLlL-O2yOLhsF2jtrPgQ&oe=6AFA58AC",
-  "120251842422120682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=lg6XfmY0j-tvQgBIhR9g8Q&_nc_tpa=Q5bMBQIhASUUQm9W_XP09Y5Ps7vybI2auht1my2mr1ZFk4soVjKjrTa-Mf4sVDrTdplHuYbBs26JnYusNw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQREClVM7LHjJk7594skh3QDFnTfDdBfNPY_ekZJH-ZksA&oe=6AFA6724",
-  "120251842427370682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&ccb=1-7&_nc_ohc=1SrmUqYLJ4gQ7kNvwFG_hFF&_nc_oc=AdrJIyQKvdzETlFZkHio9jaHTv731c0UE0saIGCvhsOii-UGGs4RJwK06nazbi0R2zM&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=xr7Tv_Tj2sg1nPLwma1CMg&_nc_tpa=Q5bMBQJbIL5FiyP55LFS4nhWSs7zVMBUmY186nRh182l1t1jOraUFg-4f8LU2pcbdFXEq7BV9ayXK2Q22A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQiqUl4hPgF_yFMO1HwEr_NYyy5iD1yEhUhTTk71Iov9Q&oe=6AFA5BAC",
-  "120251842486570682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=z9DnphcSsOyLg8gVTydgKg&_nc_tpa=Q5bMBQL3y4IYkjhb-GevxdHwUw6dCmsPn4NnulTWZYk30Ot6fZPpMp547QlJWQ8ab0exbAfBP-4YgYO36A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSg0BTSfbwFVXNC1GsTyTRsCJY-ii8B3y73iv3RaXOK5g&oe=6AFA58AC",
-  "120251842486580682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&ccb=1-7&_nc_ohc=1SrmUqYLJ4gQ7kNvwFG_hFF&_nc_oc=AdrJIyQKvdzETlFZkHio9jaHTv731c0UE0saIGCvhsOii-UGGs4RJwK06nazbi0R2zM&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=jNOkyQLsACl5OR4uCdHfjg&_nc_tpa=Q5bMBQI70mui9nBkAwoGGHFAHgSlCnEKA1GrG-thd7HydOZGmTZ2tlnVdFvzsseYJJ25uorO4br9tN4Yjw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQR45Mp9glPr3gM8qzq89PUArO2NZjHKkw5iHawbpLCafQ&oe=6AFA5BAC",
-  "120251842486590682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=T6gwYcvUdhe389cCUwlhLA&_nc_tpa=Q5bMBQLH-4UYdQp5g2NZO3OtZgbIr7ciij1kxrNRcJcoG9QuWnUS9MZyQSfO1R-7jzyCsewb4vhiR_lrLA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQwSjKXS1GSTgfsF2qZgRhQY7tDpYK9Ri_NMPlIME3bHQ&oe=6AFA6724",
-  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&ccb=1-7&_nc_ohc=hWqGTm6CY1IQ7kNvwEE8RC_&_nc_oc=AdqZo1FnduX5IZljsW0RyA4aFR-jzmOp06Ck5U8pmjehO6jzryp9n1wHgVz83U1IpAo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=rUHr0K2gNXk4_zQdHiGULg&_nc_tpa=Q5bMBQLS7xQ5l5M6655V_DuEorglaD5AFbVekNPXLBrdEFxW4mYBFAtWfDwVeJO1-HV7I27zvBwHBlh0_w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQtSOUYXpjIHkxxRSVJXOoALY1OalCC-rzVYpcrBTNCWw&oe=6AFA4BEE",
-  "120251842486610682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=T54RWJcl09790MBYA7Cgmw&_nc_tpa=Q5bMBQLkNgpr11YA_QV-5YK-mq1IL46jiVFAhKzF7Mhz-GfqilJF0wQSo2S9lanOISywZQ-p5pprnd3i1w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQT6rxRFUTURHNbxGKUmaTM_MrwNtwIkE62YBVcTLDZymg&oe=6AFA745D",
-  "120251947868090682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=sfy-1G4nTsgt2JKivpLw8w&_nc_tpa=Q5bMBQLWPAf7NHgPhsWiUx6h8TtxizkqYu6udidKlkwyZKqOKl6os_ATyQJecT9qhwVkhFDgiPjot_rfcA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSvipVhU-O5qjP70cNn_gF4G98JpWrUpAudTSAZF-56dg&oe=6AFA58AC",
-  "120251948038250682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=MftrRmqgmd9BBGW1u53_zA&_nc_tpa=Q5bMBQLMdteLFqG5AydCBAeNiVZYNdH5kAwLNqGrc1XmDdLwdUv_8iy7YCl5eGgIIlh5XIT5x4DO2myqWw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSk4mSab0LcPL9viNtzkRd5eueo4M_gs1IqUQ5QzqgL-g&oe=6AFA6724",
-  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&ccb=1-7&_nc_ohc=8PCxeY1hpYIQ7kNvwHZaWKU&_nc_oc=AdoANKyBAjGSttvSaA66SrMyg_tGAdmXwO7uGf2D05KdMF2cqibWWWxmNPFgTGpc1oI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=aYpJTXDqSb2ui1dlxuJqqg&_nc_tpa=Q5bMBQJqD7Tgjqc4OH_ckuE1sLFzUsY6wl6-jrZAZAPUE6rnONhtUxTynQgbkXkE2jECRGYgQziST-3lNA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRQGNIcWUfWqBMoL-4sJPTKIT0koo_mBLpgIMzaA7ygIQ&oe=6AFA7D64",
-  "120251948078080682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=O-fAXIj9CBUzrBgJEf6-hg&_nc_tpa=Q5bMBQLMdvMNUWvIAyAonrYoNyspdsvBXGOcLvK4YqzW66l-pllYrFsGjJaK2RAfATS5NbfJR6Id8-qRug&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRY5aglwww-QIRa2cs0CYFe8jFMMXzcZIQVlgIJBBmesA&oe=6AFA745D",
-  "120251948064680682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&ccb=1-7&_nc_ohc=eQkLu_f-BGoQ7kNvwFK5stb&_nc_oc=AdpoRApeMsmZNGfpKxUZ23ba1iq3i8KSIeEzvareVEs-MBJgRKts714Kob_PaIIUuFA&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=r5Sum3T3PFfAP8T0VW6OXA&_nc_tpa=Q5bMBQK1-1U1DLMgg_7yqrUEPVtE8LZ40EKno5by45kHiluitxtd5vY3ooeCRB1mYwZPOCNeLN7ixwT1ww&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRgSUxw-kyBzpWV22oMKXmTEdK2o-az50TC369Ai1hd-Q&oe=6AFA5CD0"
+  "120251600142610272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=1TfFVsBLF1oQ7kNvwGpwT0Y&_nc_oc=Adpr38RepAKO_S83LjzzQs_5JLBkrAqdeIwsZv-hX9aCx0gjnXedesm_Hr0tKLYNIPs&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=XWcFwsmyMCry40PtMjKcGA&_nc_tpa=Q5bMBQK2FMlDXqlp5nC6pXzgBXzdBxIyGtwQY1uVSS0ElyAKyimbAiBjW6iPuOeiBYqSXDmdpgNd29ZZ4Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTJnjyG_rKnas_8dG74DtKkScNvDrtAbeIF7mz76quD3w&oe=6AFB558D",
+  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ai40klkIfqYQ7kNvwFwlJqc&_nc_oc=Adoc-UUivjZLqeQNFBvevsIhr5f5lZ19CTQA9LQQVuMcdeqmpK8yDtoJ6V8KYqrUv-I&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=-R5x8ycc-kCfm7KhJ4lZCA&_nc_tpa=Q5bMBQIwSiqhTYEeauLeSghdg9sSJ2yS_O2OeVkdpUMBJd0uwM9__Y4jpQp1B6mMpUJKim5KrYZicTVCIg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQ0REm-86IG0CIOLX9pcOWp6qOyiyfHq6taBGOB7weJZw&oe=6AFB5D5E",
+  "120251600142630272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=lAhkGRtyRSoQ7kNvwGvbFhb&_nc_oc=AdoVIOYKku8166YHa4x3oUxSbTVDqfUm8zuZwdbb3febl9nTUqOy_sEXL6YvGxYzHYc&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=7qABRFANUkQKz4OC12NW4A&_nc_tpa=Q5bMBQLtn24SwNoovB_hhgvMaX6hIZEPz_4SOp_wgdmm57xJTUseCajI-8QplXgR664JawsbdVn3eJ1Pdg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTRmi5biErwk_IKFYlYkkGvkRHgYBKzD5cHI1bMjgQMwQ&oe=6AFB523E",
+  "120251600142640272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=iKNp8KQtv8wQ7kNvwHGMRbX&_nc_oc=Adr2LZE_3M7B_jOgkBQu5xaIU9ZgtgRMTsIN8vLeJzmk1X-aD_asXESkEbb1TL_WwWA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=2ApTnRT1cukXp-tT_Eri5w&_nc_tpa=Q5bMBQItTO6c2ueBt_e-RQj0JdGmq6xJ9QEW_Lwb07U7hdQYH7LeNLTmhTOlbXSbn28aYNYNm77o2ZdJTQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTQfRl6Hng6LCk_ndv9_VQhP4DPijRTheMIp6hbfTM6cw&oe=6AFB6B02",
+  "120251600142650272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bdI6Ac09GKoQ7kNvwHKA18r&_nc_oc=Ado9pG99JrxN1fJ48RzugE__YvlpqGfimkLrUHD2mN6e56HVr5qT91u9L1PS1LhdBwU&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=mfLFgQNOY3S9RP_-R3v8bQ&_nc_tpa=Q5bMBQLDbKPPUq5pUXgklB_Z91RAqdNhYk2_dqmYPJoA25ieEG8VAM6DAef9wRDHD2ZB2pXOw1qjLJXMFA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQR1bzKk3zHm6Wv-cXSnTyHw6kNCGUb4aphcXm1A1do9dQ&oe=6AFB54FC",
+  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=iHhtnS2xTF3NVVIGtlqReQ&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQIIYkpphnM4OLhBjA8y-j7mxLEKX4ywJGTVYEVk7uzYTq6aQ2EF2tq6vYxPXW4nRslKUi20n5j5XQ&oh=06_Q3_FAQ9UXO7zBs-s4eIPXCvhXVfSCEWlOBf9CUcmztz3QncL&oe=6AF7537B",
+  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=_DoqFa0205BMP66OMQzgcA&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQKIAj1YQvOck5VH7NhtOnIfSmIVJ6NckY849NMy0mte3f32HILgWE_p1cG3ncZHaAlYcyVMiQ6fSg&oh=06_Q3_FAV1hdXdOC1f4Wyp86L9m9oawSqk0Db9X5P4B-_Btu7cr&oe=6AF74952",
+  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=Rl5MREcH-K5sjtnJWUIOXQ&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQLwv4e68VJ3UBoEgvEmS8ksZGQZQq55kEnwoTNZtgM8nsCweE4n6Xf0a8QRx0Oxh8hs4t6p_asbOA&oh=06_Q3_FAbbe6owo0RkwZD2Lai1zR6i0UtOpdGaYg5H800Op_Itn&oe=6AF77145",
+  "120252565817210272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=v1bKgWqBQ3eH7ASrYoWtzw&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQKfKgU3zdvtF_t9sJqwikvyI07Gpj7q9DOCpwTWC9VB9z2O00Mk_BNFKyV9hBzUbgrSb-SU9MYZtA&oh=06_Q3_FAf6TC0DUrJsOkfwwsA7E2nWmJyXgKNCqPX_lmcP4iWyd&oe=6AF776FF",
+  "120252565817220272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=Su0xM2CotnVPy_2eX0KqOQ&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQLGsHgb9doLmV-qYi7GnU8pHeZez4uPUZFy_CSpO-8zouy2XC7ZIrxQzDs0wTAFsb3GTsleSVRplg&oh=06_Q3_FAeduSl45oe2EJnruBE2X3L38u7rYdzGth7YnQKtVmKvJ&oe=6AF77941",
+  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=LNH5xprTAacyVICg1hmVow&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQLogMjf45FVKEoEuyvoYI20zCcKZK9aSMSphm1LesZjbmjhmak0K0vyOKdaGW3XvsfEM5hoLRKBsg&oh=06_Q3_FAT4CVPxk9KDsFsFnmnMbgMrduw-jPGaWPMZsgBZj92lL&oe=6AF7661A",
+  "120252611911620272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=ImyEeHpNXMOZTYtZPoaVtA&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQKzMQZZQocccbyTYUucHmW6ZeBcnOHzoJNTdsnzjlOaratFvlXF0ULqoX5JBdO4wkHTSoSKbqV6VQ&oh=06_Q3_FAQyGrRCw-MlF9PGvgFMOY3K5TbstXO5CXgMRbx0XD8K4&oe=6AF7461B",
+  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=DNKl-KulRNtlDyKN9sYE0A&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQKCs-0Q2HaNl5z-32iyevWuv9aJskHxJIRS9QsZB_tUOmllUdbWHUc_e2q3ZqfEC2r2B0Gk664Egg&oh=06_Q3_FAUImbCpSdHxyTnnHJwR4NZsmL3_bt6r3hCqYplftTZMf&oe=6AF74CCF",
+  "120252614153990272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=k0UdHyc_Mr05XQtXJeysqg&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQJb2l6KM8vTdIhP1h0uJEUPR0O9rQVcEg0SToQe47SaoZGkJoqObxf-__C3sSEjNOFJERZUItEC1A&oh=06_Q3_FAWLybO1oRxgMX1fIM5UoXSEGuTDyXBsHgKFWSS8sWNk6&oe=6AF75BD2",
+  "120252614311940272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=axOsxFRztNg_AVK0bwl9FA&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQLkNmHfzRp-goHMEQFO2kfq15e64B8QCsJmrc7_xKwSEohvF94OK0JlrQQ6NvymftVKXa-3PBBjCA&oh=06_Q3_FAWtd1o4_dofLmfitWGH4A_DBRF39okg_lz9_GbPaboUg&oe=6AF7793B",
+  "120252565817230272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=oQERrQB6bmRj8WeO1h64mQ&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQIzoKIECnVyajyXYyNubFxPTPe7DS6UGld2r_JYCsT0LHd3Xz7RC63R5I2xcuc0M6LGjvRje3c-QA&oh=06_Q3_FARUERoKGb6tOFS9MigA3szw2kj5eGEpSI0rwvcZdFPCQ&oe=6AF77056",
+  "120252614266610272": "https://external-waw2-2.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=cjk0BQ70NqXneGdbjYHgSg&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQIVXdVYT9CIFwdetOeFXWOq3hdeXiBKLZlrwL9EE7nXWErEsnlsx9myJ7uQEPcAPNrSErhze5MtvA&_nc_enc=UiH17Kmb-6WOl-cwxatEtWXuMqLv87nLulMmOzKrgKLnAggPmC71rMPF6J5rlJmqytDTXuY5iCSFXH169iHjPvbZOL6Xc9wBR_U&oh=06_Q3_FAfymBquPbC5GDIK64T5JpkCNJllePm4ewXozCAdFQla7&oe=6AF757A1",
+  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8PCxeY1hpYIQ7kNvwHZaWKU&_nc_oc=AdoANKyBAjGSttvSaA66SrMyg_tGAdmXwO7uGf2D05KdMF2cqibWWWxmNPFgTGpc1oI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=qwbRACrdWf-OF_BELVFvVw&_nc_tpa=Q5bMBQJHDIm05PUKnqehkopGhpb2jnSqKDXZID0eZHLzPgiGTf9jRtXuVq22BZlCLB5KE8CTf916E9DfCg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTX2WCtEiTBYUE6VIMyoeXiisuO4bz-M-r2IVEWYVHQjA&oe=6AFB5E64",
+  "120251842391040682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQkLu_f-BGoQ7kNvwFK5stb&_nc_oc=AdpoRApeMsmZNGfpKxUZ23ba1iq3i8KSIeEzvareVEs-MBJgRKts714Kob_PaIIUuFA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=lmlsRMzK-ghqwi0vS7RkJA&_nc_tpa=Q5bMBQKk1V6GUEvCxcKEucPhm4uRQm8ERAGJLjmwlKX0X0bcKgc7D50_WJWJ92n9jKGi6pRx7pxRmpU51w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQKPvefhVBz22-s6WnYjTMTtKxjkNzZdY3DKhjsk3rppQ&oe=6AFB3DD0",
+  "120251842414280682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=tqL2E4KO4fQhDLExytKRFA&_nc_tpa=Q5bMBQJS4_DM0UrFUybgcFPPBf1EZ69QSWrRrYibJ3D-hYK_88jvFxwNWVWX3GkfkUElTaa2lcTiOCCekA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRUD1qR76M2ANm_AFV6rqLgEHpaar4nfgcUt1aB6Wvnkw&oe=6AFB555D",
+  "120251842419820682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=3z91HNLTfnyoDIrTyBJ0Iw&_nc_tpa=Q5bMBQLnAS9WJD6wPY8c87BYDKm11EPb0yHhy2p2-YRSuMEs5Hd5X9i0tkbwUygwBGgr6Kssuce9afAbRg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTuq7U-tG30FKrD5vMFzKmL9OqEuf8ksamoxUe5r-XELg&oe=6AFB39AC",
+  "120251842422120682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=H43d6UNjZf4_mWNnCUIJFw&_nc_tpa=Q5bMBQI4Kexlwc2HdKreSaJd8DGzAneezI8YOoKrHTt-e0MgQ-te6oAdVQODlQmEfX3FjZet8aTBme7y5Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSdc_op2aXN_M3_rBRpg07jIorhQlDom_LDB7KurU_fXQ&oe=6AFB4824",
+  "120251842427370682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=1SrmUqYLJ4gQ7kNvwFG_hFF&_nc_oc=AdrJIyQKvdzETlFZkHio9jaHTv731c0UE0saIGCvhsOii-UGGs4RJwK06nazbi0R2zM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=udKmTCOl_ZPVLe3kf57lpQ&_nc_tpa=Q5bMBQKIkkTPkHj11qP-kr7UJWbtaHrzgUEnQ9C8GXCwfdgVoT_iILFJGDyFWyqKj5UXdarNxPT5Qrg8fA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQSp8IrF_bbAyGle0v422T7o6oBRJp1CMtV_g9fEWV-HRw&oe=6AFB3CAC",
+  "120251842486570682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=-GM1ZKXQu2Jq5foi8P3vvg&_nc_tpa=Q5bMBQLLu46CKftmkAFzBmnBzVGFhOiA-yOcxkFAk0uI0_Fp1qGvAzRlh2MkQQIsL6Z5gI1NTCe3UFLDYg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQR6au0fZ76kB0mKooxhsaHgcvdAmH829I5zcKxEGkIfgw&oe=6AFB39AC",
+  "120251842486580682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=1SrmUqYLJ4gQ7kNvwFG_hFF&_nc_oc=AdrJIyQKvdzETlFZkHio9jaHTv731c0UE0saIGCvhsOii-UGGs4RJwK06nazbi0R2zM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=WekV-jcoYlzKi9hp5rVlGA&_nc_tpa=Q5bMBQL6W-hI9ieb8b0X4BehV0phMq_uOWCUnszCNK-odfhLepce7Zapp0X87uwk9WtpSJxx0s_xQQtCHw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQTpTFVR-kmNJehtKJyxI213DIQZHpiHbCcAbHsDMsUu2g&oe=6AFB3CAC",
+  "120251842486590682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=vSv6_b3KNwTp5PUsdcpMEg&_nc_tpa=Q5bMBQLlovAOaE-8cZrGQ0wZ7NH5Pg2hltZLAQCNS1_TmojKV684Srm_elB_L-bEHwcW8X8GfqkUq2pYRQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQSm9nZdgmA6RBKjXi26FTMxECJsxYbUO084Zt47ZfHlw&oe=6AFB4824",
+  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hWqGTm6CY1IQ7kNvwEE8RC_&_nc_oc=AdqZo1FnduX5IZljsW0RyA4aFR-jzmOp06Ck5U8pmjehO6jzryp9n1wHgVz83U1IpAo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=_Hg3qzIIklbz6mPoGqH_yw&_nc_tpa=Q5bMBQIM5_0pA_ZfGqfKGUJw3sLsFQNzjf-PS7EZoRlCfiPIsM53Pca-dj3AkY6PfI4EF9fMbRH1c6y5Gg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQbR9Yiamzhh4qmkLrWhmH8pzLuge7iaEZGHwmkxCTLjg&oe=6AFB652E",
+  "120251842486610682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=GGIfpURTg8yA39TqaM6Rng&_nc_tpa=Q5bMBQJDHqUeDHBcGC6q8G2aEhIoqW7ZCcVqsCkl7cF5W11oeeMU_Tvm8mh3p3j0vZu-zpWNPhpQCF0x8A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRE6QaOQ0RxwMpIVAGsMfY03Tww7Pu5d2IEmYsP62luNg&oe=6AFB555D",
+  "120251947868090682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=payHJ73YAukQ7kNvwEt2d6n&_nc_oc=Adr9ubpzY4YEYX24qN4z57LkhIUBp7CPnI4oP6iC6beR_Ia1fpm0i5JwZGidwds3dt4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=o8EAFD5Q86tz-nh8O5yIUw&_nc_tpa=Q5bMBQLicBMc5UkAUYK3Kh6fvUh4Pdtx4Hacd07ww2Tpa9agy3reA1kyWL4U81rBFRhkrhwZ2A2EPN-mIA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQuj09w46WGGwoO76HoYEwvXXgGOgw8kmw9MbAREhjuFg&oe=6AFB39AC",
+  "120251948038250682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QDVKYIrjcIEQ7kNvwGSVGjc&_nc_oc=AdpMBkc2HnYUSVqOCF1R-i02pocqEGCc893MdoeLrF6na_6TGWpuEJSNbSb691ntB84&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=DsRWcnHiMu7tY9mds3koag&_nc_tpa=Q5bMBQK99-MkGEhso9Sa8du1l2AsDXfKCqxFfMZLHY1O3eArmuISuHu-hvQLmjtBKkbSL52Khw6JfJJITw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQR3NCwMPq_QRrgs-PN6is277IhdygdQCqVLM9eB4p50QA&oe=6AFB4824",
+  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8PCxeY1hpYIQ7kNvwHZaWKU&_nc_oc=AdoANKyBAjGSttvSaA66SrMyg_tGAdmXwO7uGf2D05KdMF2cqibWWWxmNPFgTGpc1oI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=chLyHt8EzhKLfMKVuRSlbw&_nc_tpa=Q5bMBQJ9HwqUiiTohQDBMiUUz466tu3JgHYz_qpPCxNHYmTpbAd8FAp1I0bCCgWs9sYVEWHVUXHuwkkDAg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQT3TUA3_ND-sJdBuxawEPTnF3esQMnOwPErIDTg-XEMKg&oe=6AFB5E64",
+  "120251948078080682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=-usaOhRZ7HAQ7kNvwHgMvEc&_nc_oc=Adq_tWzmZ_qDviSvUudkRPxfrWL262W3V9sbU4PzUDLZa4IY8BINLWfq5spk6pgPDTE&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=qq9XVq83aAcO5a4BnCNFqA&_nc_tpa=Q5bMBQKjSo6SBA6ZPnTjmjNR2x3oc2eIPBQVxH-3mdkHIvoqyY-2nHTw5weqzN27QVtDR0Hc0Sgt-DDHNQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQRbgBIgijqJHPhmcpru-SOaJ4E42ADTrPiIvul0xwEZ6w&oe=6AFB555D",
+  "120251948064680682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQkLu_f-BGoQ7kNvwFK5stb&_nc_oc=AdpoRApeMsmZNGfpKxUZ23ba1iq3i8KSIeEzvareVEs-MBJgRKts714Kob_PaIIUuFA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=a0I57LNDd0vMyktvoJ0iCg&_nc_tpa=Q5bMBQLTjtFR3VgdQdhmwHQX5C--bMHMhPTw2lN8wdkH_POEBqyhTbAgLCTDckPJz2_-t3MyDKwZ-bMzfg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQQo2qYE9ywAyRaaCl7bEC1MAmMwOEUQEMXQ4trHnGWQkA&oe=6AFB3DD0"
  },
  "meta_geo": [
   {
@@ -68925,127 +68935,127 @@
    {
     "age": "18-24",
     "gender": "Женщины",
-    "spend": 130.3,
-    "impressions": 590964,
+    "spend": 130.26,
+    "impressions": 590924,
     "clicks": 13548
    },
    {
     "age": "18-24",
     "gender": "Мужчины",
-    "spend": 355.94,
-    "impressions": 1206011,
-    "clicks": 24925
+    "spend": 354.64,
+    "impressions": 1204979,
+    "clicks": 24910
    },
    {
     "age": "18-24",
     "gender": "Не указан",
-    "spend": 3.93,
-    "impressions": 8971,
-    "clicks": 198
+    "spend": 3.89,
+    "impressions": 8957,
+    "clicks": 197
    },
    {
     "age": "25-34",
     "gender": "Женщины",
-    "spend": 172.62,
-    "impressions": 612632,
+    "spend": 172.45,
+    "impressions": 612594,
     "clicks": 22604
    },
    {
     "age": "25-34",
     "gender": "Мужчины",
-    "spend": 370.43,
-    "impressions": 1064856,
-    "clicks": 26738
+    "spend": 368.67,
+    "impressions": 1063669,
+    "clicks": 26726
    },
    {
     "age": "25-34",
     "gender": "Не указан",
-    "spend": 3.26,
-    "impressions": 6678,
+    "spend": 3.24,
+    "impressions": 6664,
     "clicks": 222
    },
    {
     "age": "35-44",
     "gender": "Женщины",
-    "spend": 114.48,
-    "impressions": 359234,
+    "spend": 114.36,
+    "impressions": 359204,
     "clicks": 15591
    },
    {
     "age": "35-44",
     "gender": "Мужчины",
-    "spend": 259.97,
-    "impressions": 756304,
-    "clicks": 22167
+    "spend": 258.58,
+    "impressions": 755706,
+    "clicks": 22159
    },
    {
     "age": "35-44",
     "gender": "Не указан",
-    "spend": 1.72,
-    "impressions": 4214,
+    "spend": 1.71,
+    "impressions": 4209,
     "clicks": 178
    },
    {
     "age": "45-54",
     "gender": "Женщины",
-    "spend": 68.87,
-    "impressions": 191243,
+    "spend": 68.83,
+    "impressions": 191238,
     "clicks": 6682
    },
    {
     "age": "45-54",
     "gender": "Мужчины",
-    "spend": 181.08,
-    "impressions": 489678,
-    "clicks": 13900
+    "spend": 180.04,
+    "impressions": 489428,
+    "clicks": 13895
    },
    {
     "age": "45-54",
     "gender": "Не указан",
     "spend": 1.21,
-    "impressions": 2435,
+    "impressions": 2434,
     "clicks": 80
    },
    {
     "age": "55-64",
     "gender": "Женщины",
-    "spend": 75.37,
-    "impressions": 165594,
+    "spend": 75.35,
+    "impressions": 165589,
     "clicks": 5819
    },
    {
     "age": "55-64",
     "gender": "Мужчины",
-    "spend": 130.84,
-    "impressions": 301997,
-    "clicks": 7936
+    "spend": 130.38,
+    "impressions": 301908,
+    "clicks": 7934
    },
    {
     "age": "55-64",
     "gender": "Не указан",
-    "spend": 1.17,
-    "impressions": 1468,
+    "spend": 1.16,
+    "impressions": 1466,
     "clicks": 44
    },
    {
     "age": "65+",
     "gender": "Женщины",
     "spend": 91.98,
-    "impressions": 144997,
+    "impressions": 144996,
     "clicks": 5754
    },
    {
     "age": "65+",
     "gender": "Мужчины",
-    "spend": 148.4,
-    "impressions": 229748,
+    "spend": 148.28,
+    "impressions": 229704,
     "clicks": 7128
    },
    {
     "age": "65+",
     "gender": "Не указан",
-    "spend": 1.3,
-    "impressions": 1563,
+    "spend": 1.28,
+    "impressions": 1560,
     "clicks": 49
    },
    {
@@ -69223,85 +69233,90 @@
  "posthog_funnel": [
   {
    "name": "Зарегистрировался",
-   "count": 446,
+   "count": 443,
    "median_conversion_sec": null
   },
   {
    "name": "Открыл раздел приложения",
-   "count": 222,
-   "median_conversion_sec": 89.11249995231628
+   "count": 221,
+   "median_conversion_sec": 91.0479998588562
   },
   {
    "name": "Открыл сделку",
-   "count": 43,
-   "median_conversion_sec": 589.430999994278
+   "count": 44,
+   "median_conversion_sec": 847.5994999408722
   }
  ],
  "posthog_events": [
   {
    "event": "manual_journal_empty_state_shown",
    "name": "Увидел пустой ручной журнал",
-   "count": 1335.0
+   "count": 1328.0
   },
   {
    "event": "settings_tab_selected",
    "name": "Открыл вкладку настроек",
-   "count": 1002.0
+   "count": 1027.0
   },
   {
    "event": "$dead_click",
    "name": "Мёртвый клик (без реакции интерфейса)",
-   "count": 690.0
-  },
-  {
-   "event": "trade_opened",
-   "name": "Открыл сделку",
-   "count": 643.0
+   "count": 733.0
   },
   {
    "event": "date_range_selected",
    "name": "Выбрал диапазон дат",
+   "count": 651.0
+  },
+  {
+   "event": "trade_opened",
+   "name": "Открыл сделку",
    "count": 640.0
   },
   {
    "event": "$identify",
    "name": "Зарегистрировался",
-   "count": 590.0
+   "count": 588.0
   },
   {
    "event": "journal_view_mode_changed",
    "name": "Сменил режим просмотра журнала",
-   "count": 561.0
+   "count": 569.0
   },
   {
    "event": "onboarding_resumed",
    "name": "Вернулся в онбординг",
-   "count": 537.0
+   "count": 536.0
   },
   {
    "event": "journal_mode_switched",
    "name": "Переключил режим журнала",
-   "count": 465.0
+   "count": 478.0
   },
   {
    "event": "user_signed_up",
    "name": "Зарегистрировался (форма)",
-   "count": 418.0
+   "count": 419.0
   },
   {
    "event": "onboarding_started",
    "name": "Начал онбординг",
-   "count": 418.0
+   "count": 419.0
   },
   {
    "event": "journal_summary_toggled",
    "name": "Показал/скрыл summary журнала",
-   "count": 370.0
+   "count": 381.0
   },
   {
    "event": "dashboard_widget_view_toggled",
    "name": "Переключил вид виджета",
    "count": 336.0
+  },
+  {
+   "event": "trading_account_add_clicked",
+   "name": "Клик «подключить аккаунт»",
+   "count": 287.0
   },
   {
    "event": "demo_mode_entered",
@@ -69311,12 +69326,7 @@
   {
    "event": "manual_trade_added",
    "name": "Добавил сделку вручную",
-   "count": 251.0
-  },
-  {
-   "event": "trading_account_add_clicked",
-   "name": "Клик «подключить аккаунт»",
-   "count": 249.0
+   "count": 250.0
   },
   {
    "event": "demo_mode_clicked",
@@ -69326,22 +69336,27 @@
   {
    "event": "onboarding_path_selected",
    "name": "Выбрал ветку онбординга",
-   "count": 239.0
-  },
-  {
-   "event": "content_shared",
-   "name": "Поделился контентом",
-   "count": 217.0
+   "count": 237.0
   },
   {
    "event": "manual_trade_creation_started",
    "name": "Начал создание сделки",
-   "count": 210.0
+   "count": 216.0
+  },
+  {
+   "event": "content_shared",
+   "name": "Поделился контентом",
+   "count": 207.0
   },
   {
    "event": "nav_recommendation_selected",
    "name": "Выбрал рекомендацию в навигации",
-   "count": 188.0
+   "count": 201.0
+  },
+  {
+   "event": "workspace_switched",
+   "name": "Переключил workspace",
+   "count": 189.0
   },
   {
    "event": "manual_account_created",
@@ -69349,29 +69364,19 @@
    "count": 183.0
   },
   {
-   "event": "workspace_switched",
-   "name": "Переключил workspace",
-   "count": 180.0
-  },
-  {
    "event": "connect_api_modal_shown",
    "name": "Увидел модалку «подключить API»",
-   "count": 161.0
+   "count": 157.0
   },
   {
    "event": "demo_gated_feature_blocked",
    "name": "Уткнулся в фичу, закрытую в демо",
-   "count": 161.0
-  },
-  {
-   "event": "connect_api_modal_cta_clicked",
-   "name": "Клик в модалке «подключить API»",
-   "count": 151.0
+   "count": 157.0
   },
   {
    "event": "ai_chat_opened",
    "name": "Открыл AI-чат",
-   "count": 148.0
+   "count": 155.0
   },
   {
    "event": "trade_detail_block_added",
@@ -69379,24 +69384,29 @@
    "count": 148.0
   },
   {
+   "event": "connect_api_modal_cta_clicked",
+   "name": "Клик в модалке «подключить API»",
+   "count": 147.0
+  },
+  {
    "event": "dashboard_layout_toggled",
    "name": "Изменил layout дашборда",
-   "count": 132.0
+   "count": 134.0
   },
   {
    "event": "$dead_swipe",
    "name": "Мёртвый свайп (без реакции интерфейса)",
-   "count": 129.0
-  },
-  {
-   "event": "demo_banner_exit_clicked",
-   "name": "Закрыл баннер демо-режима",
-   "count": 113.0
+   "count": 130.0
   },
   {
    "event": "banner_dismissed",
    "name": "Закрыл баннер",
-   "count": 110.0
+   "count": 124.0
+  },
+  {
+   "event": "demo_banner_exit_clicked",
+   "name": "Закрыл баннер демо-режима",
+   "count": 111.0
   },
   {
    "event": "journal_filters_opened",
@@ -69406,7 +69416,7 @@
   {
    "event": "dashboard_widgets_managed",
    "name": "Настроил набор виджетов",
-   "count": 91.0
+   "count": 92.0
   },
   {
    "event": "connection_manager_opened",
@@ -69416,47 +69426,52 @@
   {
    "event": "data_refreshed",
    "name": "Обновил данные вручную",
-   "count": 85.0
-  },
-  {
-   "event": "calendar_month_navigated",
-   "name": "Пролистал месяц в календаре",
-   "count": 79.0
+   "count": 84.0
   },
   {
    "event": "note_created",
    "name": "Создал заметку",
-   "count": 78.0
+   "count": 82.0
   },
   {
    "event": "connection_attempt_observed",
    "name": "Наблюдение за попыткой подключения",
-   "count": 75.0
+   "count": 77.0
   },
   {
-   "event": "ai_message_sent",
-   "name": "Отправил сообщение AI",
-   "count": 66.0
-  },
-  {
-   "event": "profile_field_updated",
-   "name": "Изменил поле профиля",
-   "count": 66.0
-  },
-  {
-   "event": "connection_attempt_started",
-   "name": "Начал попытку подключения",
-   "count": 57.0
+   "event": "calendar_month_navigated",
+   "name": "Пролистал месяц в календаре",
+   "count": 76.0
   },
   {
    "event": "risk_rule_updated",
    "name": "Обновил risk-правило",
-   "count": 52.0
+   "count": 73.0
+  },
+  {
+   "event": "profile_field_updated",
+   "name": "Изменил поле профиля",
+   "count": 69.0
+  },
+  {
+   "event": "ai_message_sent",
+   "name": "Отправил сообщение AI",
+   "count": 68.0
+  },
+  {
+   "event": "connection_attempt_started",
+   "name": "Начал попытку подключения",
+   "count": 59.0
   },
   {
    "event": "item_favorited",
    "name": "Добавил в избранное",
-   "count": 50.0
+   "count": 48.0
+  },
+  {
+   "event": "onboarding_insight_next_clicked",
+   "name": "Клик «дальше» в инсайтах онбординга",
+   "count": 47.0
   },
   {
    "event": "connection_attempt_result",
@@ -69464,34 +69479,34 @@
    "count": 46.0
   },
   {
-   "event": "nav_recommendation_dismissed",
-   "name": "Отклонил рекомендацию в навигации",
-   "count": 41.0
-  },
-  {
-   "event": "onboarding_insight_next_clicked",
-   "name": "Клик «дальше» в инсайтах онбординга",
-   "count": 41.0
-  },
-  {
-   "event": "journal_column_added",
-   "name": "Добавил колонку журнала",
-   "count": 35.0
-  },
-  {
    "event": "api_connect_cta_clicked",
    "name": "Клик «подключить API»",
-   "count": 33.0
+   "count": 45.0
   },
   {
-   "event": "settings_empty_state_cta_clicked",
-   "name": "Клик по пустому состоянию настроек",
-   "count": 33.0
+   "event": "nav_recommendation_dismissed",
+   "name": "Отклонил рекомендацию в навигации",
+   "count": 43.0
   },
   {
    "event": "platform_setting_updated",
    "name": "Изменил настройку платформы",
-   "count": 33.0
+   "count": 37.0
+  },
+  {
+   "event": "settings_empty_state_cta_clicked",
+   "name": "Клик по пустому состоянию настроек",
+   "count": 36.0
+  },
+  {
+   "event": "journal_column_added",
+   "name": "Добавил колонку журнала",
+   "count": 36.0
+  },
+  {
+   "event": "plan_change_clicked",
+   "name": "Клик «сменить план»",
+   "count": 34.0
   },
   {
    "event": "notification_preference_toggled",
@@ -69501,12 +69516,7 @@
   {
    "event": "trial_checkout_started",
    "name": "Начал оформление trial/оплаты",
-   "count": 32.0
-  },
-  {
-   "event": "plan_change_clicked",
-   "name": "Клик «сменить план»",
-   "count": 32.0
+   "count": 33.0
   },
   {
    "event": "manual_onboarding_completed",
@@ -69516,7 +69526,7 @@
   {
    "event": "promo_code_resolved",
    "name": "Промокод обработан",
-   "count": 29.0
+   "count": 25.0
   },
   {
    "event": "account_connected",
@@ -69524,14 +69534,19 @@
    "count": 25.0
   },
   {
+   "event": "subscription_cancelled",
+   "name": "Подписка отменена",
+   "count": 20.0
+  },
+  {
    "event": "trial_started",
    "name": "Trial активирован",
    "count": 19.0
   },
   {
-   "event": "subscription_cancelled",
-   "name": "Подписка отменена",
-   "count": 19.0
+   "event": "banner_clicked",
+   "name": "Клик по баннеру",
+   "count": 16.0
   },
   {
    "event": "onboarding_completed",
@@ -69554,16 +69569,6 @@
    "count": 15.0
   },
   {
-   "event": "banner_clicked",
-   "name": "Клик по баннеру",
-   "count": 15.0
-  },
-  {
-   "event": "portfolio_created",
-   "name": "Создал портфель",
-   "count": 14.0
-  },
-  {
    "event": "dashboard_widget_settings_opened",
    "name": "Открыл настройки виджета",
    "count": 14.0
@@ -69576,17 +69581,22 @@
   {
    "event": "calendar_day_viewed",
    "name": "Открыл день в календаре",
+   "count": 13.0
+  },
+  {
+   "event": "portfolio_created",
+   "name": "Создал портфель",
+   "count": 12.0
+  },
+  {
+   "event": "external_auth_credentials_managed",
+   "name": "Управлял внешними credentials",
    "count": 12.0
   },
   {
    "event": "connection_retry_started",
    "name": "Повторил попытку подключения",
    "count": 12.0
-  },
-  {
-   "event": "external_auth_credentials_managed",
-   "name": "Управлял внешними credentials",
-   "count": 11.0
   },
   {
    "event": "trade_template_selected",
@@ -69604,11 +69614,6 @@
    "count": 8.0
   },
   {
-   "event": "referral_link_copied",
-   "name": "Скопировал реферальную ссылку",
-   "count": 8.0
-  },
-  {
    "event": "account_deletion_requested",
    "name": "Запросил удаление аккаунта",
    "count": 7.0
@@ -69617,6 +69622,11 @@
    "event": "account_deletion_flow_started",
    "name": "Начал удаление аккаунта",
    "count": 7.0
+  },
+  {
+   "event": "referral_link_copied",
+   "name": "Скопировал реферальную ссылку",
+   "count": 6.0
   },
   {
    "event": "cancellation_continued",
@@ -69695,9 +69705,9 @@
   }
  ],
  "posthog_activity": {
-  "dau": 12,
-  "wau": 94,
-  "mau": 311
+  "dau": 2,
+  "wau": 80,
+  "mau": 306
  },
  "posthog_trial_by_plan": [
   {
@@ -69705,7 +69715,7 @@
    "plan_code": "base",
    "plan": "Base",
    "count": 1,
-   "amount": 150.0,
+   "amount": 20.0,
    "currency": "usd"
   }
  ],
@@ -69713,7 +69723,7 @@
   "promo_applied": 0,
   "promo_skipped": 0,
   "path_split": {
-   "manual": 5,
+   "manual": 2,
    "auto": 1
   }
  },
@@ -69723,58 +69733,64 @@
    "header": "Become the Trading Tournament Champion 🏆",
    "link": "https://scope360.io/tournaments/okx/",
    "clicks": 2,
-   "dismissals": 6,
+   "dismissals": 16,
    "demo_events": 0,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-11"
+   "last_seen": "2026-11-12"
   },
   {
    "banner_id": 7,
    "header": "Trade on OKX? Your journal is on us!",
    "link": "https://futures.scope360.io/okx-referral-plan?redirect=/settings/plans",
-   "clicks": 1,
+   "clicks": 2,
    "dismissals": 6,
    "demo_events": 0,
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-11"
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-12"
   }
  ],
  "posthog_banner_daily": [
   {
    "banner_id": 7,
-   "d": "2026-11-10",
-   "clicks": 0,
-   "dismissals": 2
-  },
-  {
-   "banner_id": 7,
    "d": "2026-11-11",
-   "clicks": 1,
-   "dismissals": 4
+   "clicks": 2,
+   "dismissals": 5
   },
   {
    "banner_id": 8,
    "d": "2026-11-11",
    "clicks": 2,
-   "dismissals": 6
+   "dismissals": 15
+  },
+  {
+   "banner_id": 7,
+   "d": "2026-11-12",
+   "clicks": 0,
+   "dismissals": 1
+  },
+  {
+   "banner_id": 8,
+   "d": "2026-11-12",
+   "clicks": 0,
+   "dismissals": 1
   }
  ],
  "clarity": {
   "num_days": 3,
-  "sessions": 248,
-  "bot_sessions": 2,
-  "distinct_users": 221,
-  "pages_per_session": 2.8,
-  "total_time_min": 158,
-  "active_time_min": 57,
-  "avg_scroll_depth": 98.4,
+  "sessions": 207,
+  "bot_sessions": 4,
+  "distinct_users": 174,
+  "pages_per_session": 3.48,
+  "total_time_min": 220,
+  "active_time_min": 80,
+  "avg_scroll_depth": 98.8,
   "dead_clicks": {
-   "sessions_pct": 7.26,
-   "count": 48,
-   "pages": 29
+   "sessions_pct": 11.59,
+   "count": 107,
+   "pages": 45
   },
   "rage_clicks": {
-   "sessions_pct": 0.4,
+   "sessions_pct": 0.48,
    "count": 1,
    "pages": 1
   },
@@ -69789,7 +69805,7 @@
    "pages": 0
   },
   "script_errors": {
-   "sessions_pct": 0.4,
+   "sessions_pct": 0.48,
    "count": 5,
    "pages": 1
   },
@@ -69801,53 +69817,53 @@
   "top_pages": [
    {
     "url": "https://futures.scope360.io/journal",
-    "visits": 50
-   },
-   {
-    "url": "https://futures.scope360.io/settings/plans",
-    "visits": 46
-   },
-   {
-    "url": "https://futures.scope360.io/dashboard",
-    "visits": 43
-   },
-   {
-    "url": "https://futures.scope360.io/onboarding/billing",
-    "visits": 41
+    "visits": 47
    },
    {
     "url": "https://futures.scope360.io/settings/connection-manager",
+    "visits": 41
+   },
+   {
+    "url": "https://futures.scope360.io/settings/plans",
+    "visits": 38
+   },
+   {
+    "url": "https://futures.scope360.io/onboarding/billing",
+    "visits": 35
+   },
+   {
+    "url": "https://futures.scope360.io/dashboard",
     "visits": 33
    },
    {
     "url": "https://futures.scope360.io/settings/profile",
-    "visits": 29
+    "visits": 22
    },
    {
     "url": "https://futures.scope360.io/daily-stats",
-    "visits": 18
-   },
-   {
-    "url": "https://futures.scope360.io/settings/billing",
-    "visits": 18
+    "visits": 20
    },
    {
     "url": "https://futures.scope360.io/okx-referral-plan",
-    "visits": 17
+    "visits": 18
    },
    {
-    "url": "https://futures.scope360.io/settings/journal",
-    "visits": 17
+    "url": "https://futures.scope360.io/notes",
+    "visits": 16
+   },
+   {
+    "url": "https://futures.scope360.io/calendar",
+    "visits": 15
    }
   ],
   "by_device": [
    {
     "name": "PC",
-    "sessions": 199
+    "sessions": 182
    },
    {
     "name": "Mobile",
-    "sessions": 49
+    "sessions": 25
    }
   ]
  },
@@ -70159,26 +70175,51 @@
    "quick_backs": 0,
    "script_errors": 5,
    "error_clicks": 0
+  },
+  {
+   "date": "2026-11-12",
+   "sessions": 207,
+   "distinct_users": 174,
+   "avg_scroll_depth": 98.8,
+   "active_time_min": 80,
+   "dead_clicks": 107,
+   "dead_clicks_pct": 11.59,
+   "rage_clicks": 1,
+   "rage_clicks_pct": 0.48,
+   "quick_backs": 0,
+   "script_errors": 5,
+   "error_clicks": 0
   }
  ],
  "clarity_pages": [
   {
-   "url": "https://futures.scope360.io/journal",
-   "path": "journal",
-   "sessions": 48,
-   "dead_clicks": 11,
-   "dead_clicks_pct": 2.08,
-   "rage_clicks": 1,
-   "rage_clicks_pct": 2.08,
+   "url": "https://futures.scope360.io/settings/connection-manager",
+   "path": "settings/connection-manager",
+   "sessions": 30,
+   "dead_clicks": 43,
+   "dead_clicks_pct": 33.33,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
    "error_clicks": 0,
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/settings/connection-manager",
-   "path": "settings/connection-manager",
-   "sessions": 25,
-   "dead_clicks": 10,
-   "dead_clicks_pct": 28,
+   "url": "https://futures.scope360.io/journal",
+   "path": "journal",
+   "sessions": 47,
+   "dead_clicks": 18,
+   "dead_clicks_pct": 4.26,
+   "rage_clicks": 1,
+   "rage_clicks_pct": 2.13,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/settings/plans",
+   "path": "settings/plans",
+   "sessions": 38,
+   "dead_clicks": 9,
+   "dead_clicks_pct": 5.26,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -70196,21 +70237,10 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/connect-account?source=okx-referral&redirect=/journal",
-   "path": "connect-account?source=okx-referral&redirect=/journal",
-   "sessions": 2,
-   "dead_clicks": 2,
-   "dead_clicks_pct": 100,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
-   "url": "https://futures.scope360.io/ai-assistant/chat/1085d916-294a-44bf-9b0d-0acf3f3bb17d",
-   "path": "ai-assistant/chat/1085d916-294a-44bf-9b0d-0acf3f3bb17d",
+   "url": "https://futures.scope360.io/settings/connection-manager?accountId=4702&accountMarket=fx",
+   "path": "settings/connection-manager?accountId=4702&accountMarket=fx",
    "sessions": 1,
-   "dead_clicks": 2,
+   "dead_clicks": 5,
    "dead_clicks_pct": 100,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
@@ -70220,9 +70250,31 @@
   {
    "url": "https://futures.scope360.io/settings/profile",
    "path": "settings/profile",
-   "sessions": 29,
+   "sessions": 22,
+   "dead_clicks": 4,
+   "dead_clicks_pct": 13.64,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/connect-account?source=okx-referral&redirect=/journal",
+   "path": "connect-account?source=okx-referral&redirect=/journal",
+   "sessions": 3,
    "dead_clicks": 2,
-   "dead_clicks_pct": 6.9,
+   "dead_clicks_pct": 66.67,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/settings/risk-management",
+   "path": "settings/risk-management",
+   "sessions": 7,
+   "dead_clicks": 2,
+   "dead_clicks_pct": 28.57,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -70231,9 +70283,9 @@
   {
    "url": "https://futures.scope360.io/settings/security",
    "path": "settings/security",
-   "sessions": 3,
+   "sessions": 4,
    "dead_clicks": 2,
-   "dead_clicks_pct": 66.67,
+   "dead_clicks_pct": 50,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -70251,32 +70303,10 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/settings/connection-manager?portfolioId=1883",
-   "path": "settings/connection-manager?portfolioId=1883",
-   "sessions": 2,
-   "dead_clicks": 2,
-   "dead_clicks_pct": 50,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
-   "url": "https://futures.scope360.io/ai-assistant/new",
-   "path": "ai-assistant/new",
-   "sessions": 3,
-   "dead_clicks": 1,
-   "dead_clicks_pct": 33.33,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
-   "url": "https://futures.scope360.io/settings/connection-manager?accountId=4694&accountMarket=fx",
-   "path": "settings/connection-manager?accountId=4694&accountMarket=fx",
+   "url": "https://futures.scope360.io/ai-assistant/chat/1085d916-294a-44bf-9b0d-0acf3f3bb17d",
+   "path": "ai-assistant/chat/1085d916-294a-44bf-9b0d-0acf3f3bb17d",
    "sessions": 1,
-   "dead_clicks": 1,
+   "dead_clicks": 2,
    "dead_clicks_pct": 100,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
@@ -70284,10 +70314,10 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/okx-referral-plan?redirect=/settings/plans",
-   "path": "okx-referral-plan?redirect=/settings/plans",
+   "url": "https://futures.scope360.io/settings/connection-manager?portfolioId=1883",
+   "path": "settings/connection-manager?portfolioId=1883",
    "sessions": 2,
-   "dead_clicks": 1,
+   "dead_clicks": 2,
    "dead_clicks_pct": 50,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
@@ -70309,7 +70339,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 97
+   "users": 99
   },
   {
    "experiment_key": "account_addon_v1",
@@ -70350,6 +70380,13 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
    "geo_group": "europe",
+   "country": "LT",
+   "users": 4
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
    "country": "CZ",
    "users": 4
   },
@@ -70364,8 +70401,8 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
    "geo_group": "europe",
-   "country": "LT",
-   "users": 4
+   "country": "NL",
+   "users": 3
   },
   {
    "experiment_key": "account_addon_v1",
@@ -70377,15 +70414,15 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
-   "geo_group": "europe",
-   "country": "NL",
-   "users": 3
+   "geo_group": "asia",
+   "country": "AM",
+   "users": 2
   },
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "PK",
+   "geo_group": "africa",
+   "country": "NG",
    "users": 2
   },
   {
@@ -70398,8 +70435,8 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
-   "geo_group": "europe",
-   "country": "AT",
+   "geo_group": "asia",
+   "country": "PK",
    "users": 2
   },
   {
@@ -70433,8 +70470,8 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "AM",
+   "geo_group": "europe",
+   "country": "AT",
    "users": 2
   },
   {
@@ -70491,13 +70528,6 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "BG",
-   "users": 1
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "control",
-   "geo_group": "africa",
-   "country": "NG",
    "users": 1
   },
   {
@@ -70587,8 +70617,8 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "NG",
+   "geo_group": "europe",
+   "country": "ES",
    "users": 3
   },
   {
@@ -70601,8 +70631,8 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "ES",
+   "geo_group": "africa",
+   "country": "NG",
    "users": 3
   },
   {
@@ -70623,20 +70653,6 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "FI",
-   "users": 2
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "KZ",
-   "users": 2
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
    "country": "FR",
    "users": 2
   },
@@ -70650,6 +70666,13 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "KZ",
+   "users": 2
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
    "geo_group": "europe",
    "country": "RU",
    "users": 2
@@ -70657,29 +70680,15 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "SG",
-   "users": 1
+   "geo_group": "europe",
+   "country": "FI",
+   "users": 2
   },
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "PH",
-   "users": 1
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "treatment",
-   "geo_group": "north_america",
-   "country": "CA",
-   "users": 1
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "EG",
+   "country": "KR",
    "users": 1
   },
   {
@@ -70707,7 +70716,7 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "KR",
+   "country": "CY",
    "users": 1
   },
   {
@@ -70727,8 +70736,8 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "CY",
+   "geo_group": "africa",
+   "country": "ZA",
    "users": 1
   },
   {
@@ -70736,13 +70745,6 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "PT",
-   "users": 1
-  },
-  {
-   "experiment_key": "account_addon_v1",
-   "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "ZA",
    "users": 1
   },
   {
@@ -70776,8 +70778,15 @@
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "BG",
+   "geo_group": "north_america",
+   "country": "CA",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "geo_group": "africa",
+   "country": "EG",
    "users": 1
   },
   {
@@ -70785,6 +70794,34 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "AT",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "VN",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "BG",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "SG",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "PH",
    "users": 1
   },
   {
@@ -71044,7 +71081,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 88
+   "users": 90
   },
   {
    "experiment_key": "ai_credit_pack_v1",
@@ -71112,8 +71149,15 @@
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "RO",
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 3
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "TR",
    "users": 3
   },
   {
@@ -71127,22 +71171,15 @@
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "RU",
-   "users": 3
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "TR",
+   "country": "RO",
    "users": 3
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "GB",
-   "users": 2
+   "country": "RU",
+   "users": 3
   },
   {
    "experiment_key": "ai_credit_pack_v1",
@@ -71155,35 +71192,14 @@
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "NL",
-   "users": 2
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
    "country": "SE",
    "users": 2
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "UZ",
-   "users": 2
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "NG",
-   "users": 2
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "PK",
+   "geo_group": "europe",
+   "country": "NL",
    "users": 2
   },
   {
@@ -71196,29 +71212,36 @@
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "oceania",
-   "country": "AU",
+   "geo_group": "asia",
+   "country": "UZ",
+   "users": 2
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "PK",
+   "users": 2
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "GB",
+   "users": 2
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "LV",
    "users": 1
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "DZ",
-   "users": 1
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "KE",
-   "users": 1
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "SO",
+   "geo_group": "north_america",
+   "country": "CA",
    "users": 1
   },
   {
@@ -71231,29 +71254,36 @@
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "ID",
+   "geo_group": "africa",
+   "country": "SO",
    "users": 1
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "KZ",
-   "users": 1
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "PH",
+   "geo_group": "oceania",
+   "country": "AU",
    "users": 1
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "AT",
+   "country": "SK",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "africa",
+   "country": "DZ",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "VN",
    "users": 1
   },
   {
@@ -71267,7 +71297,35 @@
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
+   "country": "AT",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "africa",
+   "country": "KE",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
    "country": "EE",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "PH",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "KZ",
    "users": 1
   },
   {
@@ -71280,22 +71338,8 @@
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "LV",
-   "users": 1
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "SK",
-   "users": 1
-  },
-  {
-   "experiment_key": "ai_credit_pack_v1",
-   "variant_key": "treatment",
-   "geo_group": "north_america",
-   "country": "CA",
+   "geo_group": "asia",
+   "country": "ID",
    "users": 1
   },
   {
@@ -71310,7 +71354,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 82
+   "users": 83
   },
   {
    "experiment_key": "dunning_v1",
@@ -71344,14 +71388,14 @@
    "experiment_key": "dunning_v1",
    "variant_key": "control",
    "geo_group": "europe",
-   "country": "LT",
+   "country": "CZ",
    "users": 7
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
    "geo_group": "europe",
-   "country": "CZ",
+   "country": "LT",
    "users": 7
   },
   {
@@ -71385,8 +71429,8 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "PK",
+   "geo_group": "africa",
+   "country": "KE",
    "users": 2
   },
   {
@@ -71399,6 +71443,13 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
+   "geo_group": "asia",
+   "country": "PK",
+   "users": 2
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
    "geo_group": "europe",
    "country": "GB",
    "users": 2
@@ -71406,50 +71457,8 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
-   "geo_group": "africa",
-   "country": "KE",
-   "users": 2
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
-   "geo_group": "europe",
-   "country": "HR",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
    "geo_group": "asia",
-   "country": "CY",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
-   "geo_group": "europe",
-   "country": "LV",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
-   "geo_group": "africa",
-   "country": "ZA",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
-   "geo_group": "europe",
-   "country": "RO",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "control",
-   "geo_group": "europe",
-   "country": "SK",
+   "country": "TR",
    "users": 1
   },
   {
@@ -71462,15 +71471,29 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
-   "geo_group": "europe",
-   "country": "NL",
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "africa",
+   "country": "ZA",
    "users": 1
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
    "geo_group": "asia",
-   "country": "TR",
+   "country": "CY",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "asia",
+   "country": "KR",
    "users": 1
   },
   {
@@ -71478,6 +71501,13 @@
    "variant_key": "control",
    "geo_group": "asia",
    "country": "KZ",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "asia",
+   "country": "VN",
    "users": 1
   },
   {
@@ -71497,8 +71527,36 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "KR",
+   "geo_group": "europe",
+   "country": "HR",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "LV",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "NL",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "RO",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "SK",
    "users": 1
   },
   {
@@ -71513,7 +71571,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 93
+   "users": 94
   },
   {
    "experiment_key": "dunning_v1",
@@ -71546,6 +71604,13 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "ES",
+   "users": 4
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
    "geo_group": "north_america",
    "country": "US",
    "users": 4
@@ -71561,21 +71626,14 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "BY",
-   "users": 4
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "ES",
-   "users": 4
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
    "country": "RO",
+   "users": 4
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "BY",
    "users": 4
   },
   {
@@ -71602,6 +71660,20 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "RU",
+   "users": 2
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "BG",
+   "users": 2
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
    "geo_group": "asia",
    "country": "SG",
    "users": 2
@@ -71610,14 +71682,7 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "UZ",
-   "users": 2
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "BG",
+   "country": "KZ",
    "users": 2
   },
   {
@@ -71638,13 +71703,6 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "RU",
-   "users": 2
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
    "country": "SE",
    "users": 2
   },
@@ -71652,7 +71710,7 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "KZ",
+   "country": "UZ",
    "users": 2
   },
   {
@@ -71673,35 +71731,14 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "PH",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "asia",
    "country": "BH",
    "users": 1
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "ID",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
    "geo_group": "africa",
-   "country": "SO",
-   "users": 1
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "SK",
+   "country": "EG",
    "users": 1
   },
   {
@@ -71715,7 +71752,21 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "africa",
-   "country": "EG",
+   "country": "SO",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "PH",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "SK",
    "users": 1
   },
   {
@@ -71728,8 +71779,8 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
-   "geo_group": "north_america",
-   "country": "CA",
+   "geo_group": "asia",
+   "country": "ID",
    "users": 1
   },
   {
@@ -71744,6 +71795,13 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "FR",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "north_america",
+   "country": "CA",
    "users": 1
   },
   {
@@ -71772,7 +71830,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 84
+   "users": 85
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -71819,13 +71877,6 @@
   {
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
-   "geo_group": "africa",
-   "country": "ET",
-   "users": 3
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "control",
    "geo_group": "europe",
    "country": "ES",
    "users": 3
@@ -71834,14 +71885,7 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
    "geo_group": "europe",
-   "country": "RU",
-   "users": 3
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "control",
-   "geo_group": "europe",
-   "country": "PT",
+   "country": "FR",
    "users": 3
   },
   {
@@ -71855,7 +71899,28 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
    "geo_group": "europe",
-   "country": "FR",
+   "country": "PT",
+   "users": 3
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "control",
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 3
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "control",
+   "geo_group": "africa",
+   "country": "ET",
+   "users": 3
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "RU",
    "users": 3
   },
   {
@@ -71863,13 +71928,6 @@
    "variant_key": "control",
    "geo_group": "asia",
    "country": "TR",
-   "users": 2
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "control",
-   "geo_group": "africa",
-   "country": "NG",
    "users": 2
   },
   {
@@ -72017,7 +72075,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 91
+   "users": 92
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -72072,6 +72130,13 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
+   "country": "MD",
+   "users": 3
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
    "country": "RO",
    "users": 3
   },
@@ -72080,13 +72145,6 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "PT",
-   "users": 3
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "MD",
    "users": 3
   },
   {
@@ -72169,6 +72227,13 @@
   {
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "HR",
+   "users": 1
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "treatment",
    "geo_group": "africa",
    "country": "DZ",
    "users": 1
@@ -72184,7 +72249,7 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "KR",
+   "country": "VN",
    "users": 1
   },
   {
@@ -72199,6 +72264,13 @@
    "variant_key": "treatment",
    "geo_group": "asia",
    "country": "PH",
+   "users": 1
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "AM",
    "users": 1
   },
   {
@@ -72233,7 +72305,7 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "AM",
+   "country": "KR",
    "users": 1
   },
   {
@@ -72241,13 +72313,6 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "RU",
-   "users": 1
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "HR",
    "users": 1
   },
   {
@@ -72354,6 +72419,13 @@
    "geo_group": "europe",
    "country": "GB",
    "users": 2
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
+   "geo_group": "europe",
+   "country": "HU",
+   "users": 1
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -72470,6 +72542,13 @@
   {
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
+   "geo_group": "asia",
+   "country": "VN",
+   "users": 1
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
    "geo_group": "europe",
    "country": "AT",
    "users": 1
@@ -72483,17 +72562,10 @@
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "ppp",
-   "geo_group": "europe",
-   "country": "HU",
-   "users": 1
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "standard",
    "geo_group": "europe",
    "country": "UA",
-   "users": 82
+   "users": 84
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -72533,6 +72605,13 @@
   {
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "standard",
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 5
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "standard",
    "geo_group": "europe",
    "country": "RO",
    "users": 4
@@ -72542,13 +72621,6 @@
    "variant_key": "standard",
    "geo_group": "africa",
    "country": "ET",
-   "users": 4
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "standard",
-   "geo_group": "africa",
-   "country": "NG",
    "users": 4
   },
   {
@@ -72759,7 +72831,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 75
+   "users": 76
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -72848,9 +72920,9 @@
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "TR",
-   "users": 2
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 3
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -72876,8 +72948,8 @@
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
-   "geo_group": "africa",
-   "country": "NG",
+   "geo_group": "asia",
+   "country": "TR",
    "users": 2
   },
   {
@@ -72890,15 +72962,15 @@
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
-   "geo_group": "europe",
-   "country": "FI",
+   "geo_group": "asia",
+   "country": "SG",
    "users": 2
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
-   "geo_group": "asia",
-   "country": "SG",
+   "geo_group": "europe",
+   "country": "FI",
    "users": 2
   },
   {
@@ -73018,7 +73090,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 100
+   "users": 101
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -73128,6 +73200,13 @@
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "KR",
+   "users": 1
+  },
+  {
+   "experiment_key": "solo_plan_v1",
+   "variant_key": "treatment",
    "geo_group": "europe",
    "country": "EE",
    "users": 1
@@ -73227,14 +73306,14 @@
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "PK",
+   "country": "VN",
    "users": 1
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "geo_group": "asia",
-   "country": "KR",
+   "country": "PK",
    "users": 1
   },
   {
@@ -73255,14 +73334,14 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "geo_group": "europe",
-   "country": "LT",
+   "country": "CZ",
    "users": 8
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "geo_group": "europe",
-   "country": "CZ",
+   "country": "LT",
    "users": 8
   },
   {
@@ -73289,6 +73368,13 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
+   "geo_group": "africa",
+   "country": "NG",
+   "users": 3
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "free",
    "geo_group": "europe",
    "country": "ES",
    "users": 3
@@ -73299,13 +73385,6 @@
    "geo_group": "north_america",
    "country": "US",
    "users": 3
-  },
-  {
-   "experiment_key": "trial_price_geo_v1",
-   "variant_key": "free",
-   "geo_group": "europe",
-   "country": "MD",
-   "users": 2
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -73345,13 +73424,6 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
-   "geo_group": "africa",
-   "country": "NG",
-   "users": 2
-  },
-  {
-   "experiment_key": "trial_price_geo_v1",
-   "variant_key": "free",
    "geo_group": "asia",
    "country": "TR",
    "users": 2
@@ -73359,8 +73431,15 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
+   "geo_group": "europe",
+   "country": "MD",
+   "users": 2
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "free",
    "geo_group": "africa",
-   "country": "SO",
+   "country": "ZA",
    "users": 1
   },
   {
@@ -73375,6 +73454,13 @@
    "variant_key": "free",
    "geo_group": "europe",
    "country": "FI",
+   "users": 1
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "free",
+   "geo_group": "africa",
+   "country": "SO",
    "users": 1
   },
   {
@@ -73416,20 +73502,6 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "geo_group": "asia",
-   "country": "CY",
-   "users": 1
-  },
-  {
-   "experiment_key": "trial_price_geo_v1",
-   "variant_key": "free",
-   "geo_group": "asia",
-   "country": "ID",
-   "users": 1
-  },
-  {
-   "experiment_key": "trial_price_geo_v1",
-   "variant_key": "free",
-   "geo_group": "asia",
    "country": "HK",
    "users": 1
   },
@@ -73438,6 +73510,13 @@
    "variant_key": "free",
    "geo_group": "asia",
    "country": "KR",
+   "users": 1
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "free",
+   "geo_group": "asia",
+   "country": "ID",
    "users": 1
   },
   {
@@ -73472,14 +73551,14 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "geo_group": "asia",
-   "country": "AM",
+   "country": "CY",
    "users": 1
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
-   "geo_group": "africa",
-   "country": "ZA",
+   "geo_group": "asia",
+   "country": "AM",
    "users": 1
   },
   {
@@ -73492,15 +73571,15 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "europe",
-   "country": "DE",
+   "geo_group": "north_america",
+   "country": "US",
    "users": 12
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "north_america",
-   "country": "US",
+   "geo_group": "europe",
+   "country": "DE",
    "users": 12
   },
   {
@@ -73535,14 +73614,14 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
    "geo_group": "europe",
-   "country": "NL",
+   "country": "RO",
    "users": 3
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
    "geo_group": "europe",
-   "country": "RO",
+   "country": "NL",
    "users": 3
   },
   {
@@ -73555,15 +73634,15 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "europe",
-   "country": "FR",
+   "geo_group": "asia",
+   "country": "TR",
    "users": 2
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "asia",
-   "country": "TR",
+   "geo_group": "europe",
+   "country": "GB",
    "users": 2
   },
   {
@@ -73583,13 +73662,6 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "europe",
-   "country": "SE",
-   "users": 2
-  },
-  {
-   "experiment_key": "trial_price_geo_v1",
-   "variant_key": "paid_1_usd",
    "geo_group": "asia",
    "country": "KZ",
    "users": 2
@@ -73597,15 +73669,15 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "africa",
-   "country": "ET",
+   "geo_group": "europe",
+   "country": "SE",
    "users": 2
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "europe",
-   "country": "ES",
+   "geo_group": "africa",
+   "country": "ET",
    "users": 2
   },
   {
@@ -73619,7 +73691,14 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
    "geo_group": "europe",
-   "country": "GB",
+   "country": "ES",
+   "users": 2
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "paid_1_usd",
+   "geo_group": "europe",
+   "country": "FR",
    "users": 2
   },
   {
@@ -73655,6 +73734,13 @@
    "variant_key": "paid_1_usd",
    "geo_group": "asia",
    "country": "PK",
+   "users": 1
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "paid_1_usd",
+   "geo_group": "asia",
+   "country": "VN",
    "users": 1
   },
   {
@@ -74375,7 +74461,7 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
    "d": "2026-11-11",
-   "users": 7130
+   "users": 7131
   },
   {
    "experiment_key": "account_addon_v1",
@@ -74393,13 +74479,13 @@
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "d": "2026-11-11",
-   "users": 7138
+   "users": 7139
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
    "d": "2026-11-11",
-   "users": 7005
+   "users": 7006
   },
   {
    "experiment_key": "dunning_v1",
@@ -74411,7 +74497,7 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
    "d": "2026-11-11",
-   "users": 7152
+   "users": 7153
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -74429,13 +74515,13 @@
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "standard",
    "d": "2026-11-11",
-   "users": 3
+   "users": 4
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
    "d": "2026-11-11",
-   "users": 7014
+   "users": 7015
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -74447,13 +74533,85 @@
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "d": "2026-11-11",
-   "users": 3
+   "users": 4
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
    "d": "2026-11-11",
    "users": 3
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "control",
+   "d": "2026-11-12",
+   "users": 2
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "d": "2026-11-12",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "treatment",
+   "d": "2026-11-12",
+   "users": 3
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "d": "2026-11-12",
+   "users": 2
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "d": "2026-11-12",
+   "users": 1
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "control",
+   "d": "2026-11-12",
+   "users": 1
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "treatment",
+   "d": "2026-11-12",
+   "users": 2
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
+   "d": "2026-11-12",
+   "users": 1
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "standard",
+   "d": "2026-11-12",
+   "users": 2
+  },
+  {
+   "experiment_key": "solo_plan_v1",
+   "variant_key": "control",
+   "d": "2026-11-12",
+   "users": 1
+  },
+  {
+   "experiment_key": "solo_plan_v1",
+   "variant_key": "treatment",
+   "d": "2026-11-12",
+   "users": 2
+  },
+  {
+   "experiment_key": "trial_price_geo_v1",
+   "variant_key": "paid_1_usd",
+   "d": "2026-11-12",
+   "users": 1
   }
  ],
  "ab_checkouts": [
@@ -74467,16 +74625,16 @@
   {
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "standard",
-   "checkouts": 11,
-   "users": 9,
-   "trial_checkouts": 10
+   "checkouts": 12,
+   "users": 10,
+   "trial_checkouts": 11
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
-   "checkouts": 11,
-   "users": 11,
-   "trial_checkouts": 11
+   "checkouts": 12,
+   "users": 12,
+   "trial_checkouts": 12
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -74524,6 +74682,15 @@
    "net_revenue": 22.0
   },
   {
+   "experiment_key": "solo_plan_v1",
+   "variant_key": "treatment",
+   "status": "success",
+   "invoices": 1,
+   "users": 1,
+   "revenue": 9.0,
+   "net_revenue": 9.0
+  },
+  {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "status": "failed",
@@ -74566,7 +74733,7 @@
    "plan_code": "base",
    "period": "month",
    "amount_cents": 2000,
-   "checkouts": 16
+   "checkouts": 17
   },
   {
    "tier": "tier_1",
@@ -74588,6 +74755,13 @@
    "period": "year",
    "amount_cents": 45000,
    "checkouts": 3
+  },
+  {
+   "tier": "tier_1",
+   "plan_code": "solo",
+   "period": "month",
+   "amount_cents": 900,
+   "checkouts": 1
   },
   {
    "tier": "tier_2",
@@ -74638,17 +74812,17 @@
    "variant_key": "control",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7130,
-   "checkout_users": 19,
-   "paid_users": 0,
-   "revenue": 0.0
+   "assigned": 7133,
+   "checkout_users": 21,
+   "paid_users": 1,
+   "revenue": 9.0
   },
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7059,
+   "assigned": 7060,
    "checkout_users": 24,
    "paid_users": 0,
    "revenue": 0.0
@@ -74668,47 +74842,47 @@
    "variant_key": "treatment",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7138,
-   "checkout_users": 20,
-   "paid_users": 0,
-   "revenue": 0.0
+   "assigned": 7142,
+   "checkout_users": 22,
+   "paid_users": 1,
+   "revenue": 9.0
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "control",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7005,
-   "checkout_users": 21,
-   "paid_users": 0,
-   "revenue": 0.0
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "cohort": "rollout",
-   "cutoff": null,
-   "assigned": 7184,
+   "assigned": 7008,
    "checkout_users": 22,
    "paid_users": 0,
    "revenue": 0.0
   },
   {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "cohort": "rollout",
+   "cutoff": null,
+   "assigned": 7185,
+   "checkout_users": 23,
+   "paid_users": 1,
+   "revenue": 9.0
+  },
+  {
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7152,
-   "checkout_users": 20,
-   "paid_users": 0,
-   "revenue": 0.0
+   "assigned": 7154,
+   "checkout_users": 22,
+   "paid_users": 1,
+   "revenue": 9.0
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7037,
+   "assigned": 7039,
    "checkout_users": 23,
    "paid_users": 0,
    "revenue": 0.0
@@ -74728,7 +74902,7 @@
    "variant_key": "ppp",
    "cohort": "test",
    "cutoff": "2026-10-16 12:10:21.51165+00",
-   "assigned": 192,
+   "assigned": 193,
    "checkout_users": 17,
    "paid_users": 2,
    "revenue": 36.0
@@ -74738,8 +74912,8 @@
    "variant_key": "standard",
    "cohort": "test",
    "cutoff": "2026-10-16 12:10:21.51165+00",
-   "assigned": 191,
-   "checkout_users": 9,
+   "assigned": 194,
+   "checkout_users": 10,
    "paid_users": 1,
    "revenue": 22.0
   },
@@ -74748,8 +74922,8 @@
    "variant_key": "control",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7014,
-   "checkout_users": 19,
+   "assigned": 7016,
+   "checkout_users": 20,
    "paid_users": 0,
    "revenue": 0.0
   },
@@ -74758,10 +74932,10 @@
    "variant_key": "treatment",
    "cohort": "rollout",
    "cutoff": null,
-   "assigned": 7175,
-   "checkout_users": 24,
-   "paid_users": 0,
-   "revenue": 0.0
+   "assigned": 7177,
+   "checkout_users": 25,
+   "paid_users": 1,
+   "revenue": 9.0
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -74778,8 +74952,8 @@
    "variant_key": "free",
    "cohort": "test",
    "cutoff": "2026-10-16 12:53:19.914637+00",
-   "assigned": 112,
-   "checkout_users": 11,
+   "assigned": 113,
+   "checkout_users": 12,
    "paid_users": 1,
    "revenue": 20.0
   },
@@ -74788,7 +74962,7 @@
    "variant_key": "paid_1_usd",
    "cohort": "test",
    "cutoff": "2026-10-16 12:53:19.914637+00",
-   "assigned": 100,
+   "assigned": 101,
    "checkout_users": 4,
    "paid_users": 1,
    "revenue": 23.0
@@ -74830,6 +75004,15 @@
    "plan": "base",
    "period": "month",
    "country": "HK",
+   "users": 1,
+   "n": 1
+  },
+  {
+   "kind": "checkout",
+   "tier": "tier_1",
+   "plan": "base",
+   "period": "month",
+   "country": "NG",
    "users": 1,
    "n": 1
   },
@@ -74952,6 +75135,15 @@
   },
   {
    "kind": "checkout",
+   "tier": "tier_1",
+   "plan": "solo",
+   "period": "month",
+   "country": "?",
+   "users": 1,
+   "n": 1
+  },
+  {
+   "kind": "checkout",
    "tier": "tier_2",
    "plan": "base",
    "period": "month",
@@ -75060,6 +75252,15 @@
   },
   {
    "kind": "paid",
+   "tier": "tier_1",
+   "plan": "solo",
+   "period": "month",
+   "country": "?",
+   "users": 1,
+   "n": 1
+  },
+  {
+   "kind": "paid",
    "tier": "tier_2",
    "plan": "base",
    "period": "month",
@@ -75101,8 +75302,8 @@
    "pricing_type": "standard",
    "tier": "tier_1",
    "status": "success",
-   "invoices": 39,
-   "revenue": 930.5
+   "invoices": 40,
+   "revenue": 939.5
   }
  ],
  "trial_by_length": [
@@ -75113,8 +75314,8 @@
    "activated": 0,
    "matured": 0,
    "paid": 0,
-   "first": "2026-11-10",
-   "last": "2026-11-10"
+   "first": "2026-11-11",
+   "last": "2026-11-11"
   }
  ],
  "trial_weekly": [
