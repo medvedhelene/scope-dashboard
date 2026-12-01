@@ -320,5 +320,19 @@
   "quick_backs": 0,
   "script_errors": 5,
   "error_clicks": 0
+ },
+ {
+  "date": "2026-12-01",
+  "sessions": 231,
+  "distinct_users": 223,
+  "avg_scroll_depth": 97,
+  "active_time_min": 37,
+  "dead_clicks": 57,
+  "dead_clicks_pct": 8.23,
+  "rage_clicks": 0,
+  "rage_clicks_pct": 0,
+  "quick_backs": 0,
+  "script_errors": 10,
+  "error_clicks": 0
  }
 ]

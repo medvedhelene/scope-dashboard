@@ -1240,11 +1240,28 @@ AB_QUERIES = {
     # Чистое сравнение: когорта «test» = юзеры, получившие вариант с момента, как
     # у standard появился ненулевой вес (первое назначение standard). Всё, что
     # было раньше — «rollout»: там все получали изменение, сравнивать не с чем.
+    # Итоги по уникальным юзерам: один человек сидит сразу в нескольких
+    # экспериментах, поэтому суммировать по экспериментам нельзя.
+    "ab_totals": """
+        WITH a AS (
+            SELECT user_id, min(assigned_at) AS first_at
+            FROM analytics.fact_experiment_assignments GROUP BY 1
+        )
+        SELECT count(*) AS users,
+               count(*) FILTER (WHERE EXISTS (
+                   SELECT 1 FROM analytics.fact_billing_checkout_started k
+                   WHERE k.user_id = a.user_id
+                     AND k.occurred_at >= a.first_at - interval '5 minutes')) AS checkout_users,
+               count(*) FILTER (WHERE EXISTS (
+                   SELECT 1 FROM analytics.fact_sales s
+                   WHERE s.user_id = a.user_id AND s.status = 'success'
+                     AND s.amount_paid >= 5 AND s.paid_at >= a.first_at)) AS paid_users
+        FROM a""",
     "ab_cohorts": """
         WITH cut AS (
             SELECT experiment_key, min(assigned_at) AS cutoff
             FROM analytics.fact_experiment_assignments
-            WHERE variant_key IN ('standard', 'free') GROUP BY 1
+            WHERE variant_key IN ('standard', 'free', 'control') GROUP BY 1
         ), a AS (
             SELECT DISTINCT ON (f.user_id, f.experiment_key)
                    f.user_id, f.experiment_key, f.variant_key, f.assigned_at,
@@ -1260,7 +1277,8 @@ AB_QUERIES = {
                count(*) AS assigned,
                count(*) FILTER (WHERE EXISTS (
                    SELECT 1 FROM analytics.fact_billing_checkout_started k
-                   WHERE k.user_id = a.user_id)) AS checkout_users,
+                   WHERE k.user_id = a.user_id
+                     AND k.occurred_at >= a.assigned_at - interval '5 minutes')) AS checkout_users,
                count(*) FILTER (WHERE EXISTS (
                    SELECT 1 FROM analytics.fact_sales s
                    WHERE s.user_id = a.user_id AND s.status = 'success'
@@ -1275,7 +1293,8 @@ AB_QUERIES = {
     "ab_tariff_geo": """
         WITH uc AS (
             SELECT user_id, max(signup_country_code) AS country
-            FROM analytics.fact_experiment_assignments GROUP BY 1
+            FROM analytics.fact_experiment_assignments
+            WHERE experiment_key IN ('ppp_pricing_geo_v1', 'trial_price_geo_v1') GROUP BY 1
         )
         SELECT kind, tier, plan, period, country, count(DISTINCT user_id) AS users, count(*) AS n
         FROM (

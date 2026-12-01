@@ -106,6 +106,11 @@ const AB_ITEMS: Array<{ key: string; title: string; what: string; state: AbState
     what: 'Front + design: годовой тариф выбран по умолчанию.',
     status: 'Не сделано: на Settings → Plans по умолчанию выбран Monthly.' },
 ]
+const AB_TITLES: Record<string, string> = {
+  account_addon_v1: 'Дополнительный аккаунт (add-on)', ai_credit_pack_v1: 'Пакет AI-кредитов', dunning_v1: 'Повторные списания (dunning)',
+  plan_name_rebranding_v1: 'Новые названия тарифов', solo_plan_v1: 'Тариф Solo', trial_winback_v1: 'Возврат после trial (winback)',
+}
+const isCtrlVariant = (v: string) => v === 'standard' || v === 'free' || v === 'control'
 const AB_VARIANT_NAMES: Record<string, string> = { standard: 'standard (контроль)', ppp: 'ppp', paid_1_usd: 'trial за $1' }
 const normCdf = (z: number) => {
   // аппроксимация erf (Abramowitz–Stegun 7.1.26)
@@ -463,8 +468,8 @@ export default function App() {
     const byExp = new Map<string, Row[]>()
     for (const o of map.values()) byExp.set(o.exp, [...(byExp.get(o.exp) ?? []), o])
     return [...byExp.entries()].map(([exp, vs]) => {
-      vs.sort((a, b) => (a.variant === 'standard' || a.variant === 'free' ? -1 : b.variant === 'standard' || b.variant === 'free' ? 1 : b.assigned - a.assigned))
-      const ctrl = vs.find(v => v.variant === 'standard' || v.variant === 'free')
+      vs.sort((a, b) => (isCtrlVariant(a.variant) ? -1 : isCtrlVariant(b.variant) ? 1 : b.assigned - a.assigned))
+      const ctrl = vs.find(v => isCtrlVariant(v.variant))
       const rows = vs.map(v => {
         const p = ctrl && v !== ctrl ? zTestP(ctrl.paidUsers, ctrl.assigned, v.paidUsers, v.assigned) : null
         const small = !ctrl || v === ctrl ? null : Math.min(ctrl.assigned, v.assigned) < 30
@@ -490,9 +495,8 @@ export default function App() {
     return [...new Set(cohortRows.map(r => r.experiment_key))].map(exp => {
       const mine = cohortRows.filter(r => r.experiment_key === exp)
       const test = mine.filter(r => r.cohort === 'test')
-      const isCtrl = (v: string) => v === 'standard' || v === 'free'
-      const testVar: string = mine.find(r => !isCtrl(r.variant_key))?.variant_key ?? ''
-      const c = side(mine.filter(r => isCtrl(r.variant_key)))
+      const testVar: string = mine.find(r => !isCtrlVariant(r.variant_key))?.variant_key ?? ''
+      const c = side(mine.filter(r => isCtrlVariant(r.variant_key)))
       const t = side(mine.filter(r => r.variant_key === testVar))
       const pair = c.assigned > 0 && t.assigned > 0
       return {
@@ -538,11 +542,12 @@ export default function App() {
       utmShare: f.registered ? utmRegs / f.registered * 100 : 0, ref, mSpend, mRegs, mClicks, naShare: mSpend ? naSpend / mSpend * 100 : 0,
       topGeo: geoRows.slice(0, 2).map(r => dn(r.country)).join(' и ') }
   }, [D])
-  const abUsers = abVariants.reduce((a, e) => Math.max(a, e.total), 0)
-  const abCheckouts = abVariants.reduce((a, e) => a + e.rows.reduce((x, r) => x + r.checkouts, 0), 0)
-  const abInvoices = abVariants.reduce((a, e) => a + e.rows.reduce((x, r) => x + r.invoices, 0), 0)
+  const abTotals: Row = (D.ab_totals ?? [])[0] ?? {}
+  const abUsers: number = abTotals.users ?? 0
+  const abCheckouts: number = abTotals.checkout_users ?? 0
+  const abInvoices: number = abTotals.paid_users ?? 0
   const abGeo = useMemo(() => {
-    const top = abVariants[0]?.exp
+    const top = 'ppp_pricing_geo_v1'
     const map = new Map<string, number>()
     for (const r of (D.ab_assignments ?? [])) if (r.experiment_key === top) map.set(r.country, (map.get(r.country) ?? 0) + r.users)
     return [...map.entries()].map(([country, users]) => ({ country, users })).sort((a, b) => b.users - a.users).slice(0, 8)
@@ -1833,8 +1838,8 @@ export default function App() {
               cx.mSpend > 20 && <><b className="text-foreground">Реклама Meta сейчас почти не приводит регистраций.</b> За последние 14 дней потрачено {fmtM(cx.mSpend)}, кликов {fmtN(cx.mClicks)}, регистраций — {fmtN(cx.mRegs)}{cx.mRegs ? ` (≈ ${fmtM(cx.mSpend / cx.mRegs)} за регистрацию)` : ''}.
                 {cx.naShare >= 50 && <> {Math.round(cx.naShare)}% бюджета ушло на страны Северной Африки ({cx.topGeo}): клики там дешёвые, но люди не регистрируются.</>}{' '}
                 Летом при другом гео регистрация стоила $2–4. Решение — вернуть бюджет в страны, которые давали регистрации, и оптимизировать на событие регистрации.</>,
-              <><b className="text-foreground">Регистрации упали:</b> за последние 4 полные недели в среднем {fmtN(cx.recent)} в неделю против {fmtN(cx.before)} за 8 недель до этого.
-                Вероятная причина — рекламный трафик: он на паузе или идёт в страны, которые не регистрируются. Конверсия в оплату за всю историю — {cx.f.registered ? comma((cx.f.paid / cx.f.registered * 100).toFixed(1)) : '—'}%.</>,
+              <><b className="text-foreground">Регистрации {cx.recent < cx.before * 0.9 ? 'упали' : cx.recent > cx.before * 1.1 ? 'растут' : 'держатся на одном уровне'}:</b> за последние 4 полные недели в среднем {fmtN(cx.recent)} в неделю против {fmtN(cx.before)} за 8 недель до этого.
+                {cx.recent < cx.before * 0.9 ? ' Вероятная причина — рекламный трафик: он на паузе или идёт в страны, которые не регистрируются.' : ''} Конверсия в оплату за всю историю — {cx.f.registered ? comma((cx.f.paid / cx.f.registered * 100).toFixed(1)) : '—'}%.</>,
               cx.peak && cx.cur && <><b className="text-foreground">MRR восстанавливается, но ещё ниже февральского пика:</b> {fmtM(cx.cur.mrr)} сейчас против {fmtM(cx.peak.mrr)} ({cx.peak.m.slice(5, 7)}.{cx.peak.m.slice(0, 4)})
                 {cx.low ? <>, минимум {fmtM(cx.low.mrr)} ({cx.low.m.slice(5, 7)}.{cx.low.m.slice(0, 4)})</> : null}. Рост идёт за счёт подписчиков, которых привели летом.</>,
               <><b className="text-foreground">Продлеваемость месячных подписок — {renDue ? Math.round(renOk / renDue * 100) : 0}%.</b> Практически
@@ -1944,8 +1949,8 @@ export default function App() {
                 {abFirstDay && <span className="rounded-full border border-border px-2 py-0.5 text-[10.5px] font-semibold text-foreground">from {abFirstDay.slice(8)}.{abFirstDay.slice(5, 7)}</span>}
               </span>}
               value={fmtN(abUsers)} />
-            <Tile label="Checkouts from A/B" value={fmtN(abCheckouts)} />
-            <Tile label="Successful payments" value={fmtN(abInvoices)} />
+            <Tile label="Дошли до checkout (юзеры)" value={fmtN(abCheckouts)} />
+            <Tile label="Оплатили (юзеры)" value={fmtN(abInvoices)} />
           </div>
 
           <div className="mt-3 grid grid-cols-1 gap-3">
@@ -1954,7 +1959,7 @@ export default function App() {
               const names: Record<string, [string, string]> = {
                 ppp_pricing_geo_v1: ['Regular prices', 'A/B prices'], trial_price_geo_v1: ['Free trial', '$1 trial'],
               }
-              const [ctrlName, testName] = names[e.exp] ?? ['Control', e.testVar || 'Test']
+              const [ctrlName, testName] = names[e.exp] ?? ['Control', e.testVar === 'treatment' ? 'Test' : e.testVar || 'Test']
               const sig = (pv: number | null) => pv == null ? null : pv < 0.05
               const state = !e.hasControl ? { t: 'ждём контроль', c: 'bg-amber-500/10 text-amber-500' }
                 : { t: 'идёт сбор', c: 'bg-emerald-500/10 text-emerald-500' }
@@ -1991,7 +1996,7 @@ export default function App() {
                 : sigAny && better < 0 ? { label: 'Not working', text: 'bg-red-500/10 text-red-500', box: 'border-red-500/40' }
                 : { label: 'No clear result', text: 'bg-amber-500/10 text-amber-500', box: 'border-amber-500/40' }
               return (
-                <Card key={e.exp} title={meta?.title ?? e.exp}
+                <Card key={e.exp} title={meta?.title ?? AB_TITLES[e.exp] ?? e.exp}
                   right={<span className={'rounded-full px-2 py-0.5 text-[10.5px] font-semibold ' + state.c}>{state.t}</span>}>
                   <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
                     <Side title={ctrlName} o={e.c} />
@@ -2076,10 +2081,10 @@ export default function App() {
               <ul className="grid gap-2.5 text-[13px] text-muted-foreground">
                 {[
                   abSource === 'prod'
-                    ? <><b className="text-foreground">Эксперименты на проде{abFirstDay ? ' с ' + abFirstDay.slice(8) + '.' + abFirstDay.slice(5, 7) : ''}:</b> {fmtN(abUsers)} юзеров в тесте, {fmtN(abCheckouts)} checkout, {fmtN(abInvoices)} оплат. Выборка пока маленькая — проценты по вариантам ещё шум.</>
+                    ? <><b className="text-foreground">Эксперименты на проде{abFirstDay ? ' с ' + abFirstDay.slice(8) + '.' + abFirstDay.slice(5, 7) : ''}:</b> {fmtN(abUsers)} юзеров в тесте, {fmtN(abCheckouts)} дошли до checkout, {fmtN(abInvoices)} оплатили. Оплат мало — разницу между вариантами считать надёжной только там, где отмечено «значимо».</>
                     : <><b className="text-foreground">Эксперименты ещё не в бою.</b> Таблицы есть только на stage — {fmtN(abUsers)} тестовых юзеров QA, это проверка механики, не результат.</>,
                   ...abCompare.map((e: Row) => {
-                    const name = e.exp.startsWith('ppp') ? 'Гео-цены (PPP)' : e.exp.startsWith('trial_price') ? 'Trial за $1' : e.exp
+                    const name = e.exp.startsWith('ppp') ? 'Гео-цены (PPP)' : e.exp.startsWith('trial_price') ? 'Trial за $1' : AB_TITLES[e.exp] ?? e.exp
                     if (!e.hasControl) return <><b className="text-foreground">{name}:</b> контрольной группы с данными ещё нет — сравнение недоступно.</>
                     const d = e.c.arpu != null && e.t.arpu != null ? e.t.arpu - e.c.arpu : null
                     const sg = (e.pPaid != null && e.pPaid < 0.05) || (e.pCheckout != null && e.pCheckout < 0.05)

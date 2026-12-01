@@ -5,6 +5,7 @@
 """
 import json
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -62,16 +63,17 @@ def trends(events, date_from="-30d"):
     return {r["label"]: r.get("count", 0) for r in data.get("results", [])}
 
 
-def raw_events(event, limit=200):
+def raw_events(event, limit=200, days=365):
     """Сырые события с полным набором properties (для нестандартных полей —
     план, сумма, провайдер и т.п., которые не агрегируешь через TrendsQuery,
-    т.к. они вложены в объект, а не плоское свойство). Без date-фильтра —
-    просто последние `limit` штук, объём событий пока небольшой."""
+    т.к. они вложены в объект, а не плоское свойство). `after` обязателен:
+    без него API отдаёт только события за последние дни, и история пропадает."""
     resp = requests.get(
         f"{HOST}/api/projects/{PROJECT_ID}/events/",
         headers={"Authorization": f"Bearer {API_KEY}"},
-        params={"event": event, "limit": limit, "orderBy": '["-timestamp"]'},
-        timeout=30,
+        params={"event": event, "limit": limit, "orderBy": '["-timestamp"]',
+                "after": (date.today() - timedelta(days=days)).isoformat()},
+        timeout=60,
     )
     resp.raise_for_status()
     return resp.json().get("results", [])
