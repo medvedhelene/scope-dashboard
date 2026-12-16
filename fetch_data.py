@@ -678,6 +678,126 @@ def fetch_ga4():
     }
 
 
+
+# Сигнальные события воронки Terminal (уникальные люди, достигшие шага когда-либо).
+TERMINAL_FUNNEL = [
+    ("terminal_app_opened", "Открыл Terminal"),
+    ("terminal_signin_modal_opened", "Открыл окно входа"),
+    ("terminal_signin_method_selected", "Выбрал способ входа"),
+    ("$identify", "Вошёл в аккаунт"),
+    ("terminal_connect_account_opened", "Открыл подключение счёта"),
+    ("terminal_connect_method_selected", "Выбрал способ подключения"),
+    ("terminal_account_first_data_shown", "Увидел данные счёта"),
+    ("terminal_order_ticket_opened", "Открыл форму ордера"),
+    ("terminal_order_submitted", "Отправил ордер"),
+]
+# Шумные технические события не показываем в «что делают пользователи».
+TERMINAL_NOISE = (
+    "terminal_api_error", "terminal_socket_state_changed", "terminal_web_vitals_reported",
+    "terminal_clock_skew_warning_shown", "terminal_replay_session", "terminal_order_latency_measured",
+    "terminal_app_opened", "terminal_error_toast_shown",
+)
+
+
+def fetch_terminal():
+    """Аналитика Scope360 Terminal из отдельного проекта PostHog (только боевой хост terminal.scope360.io)."""
+    import posthog_terminal as pt
+
+    if not pt.configured():
+        raise RuntimeError("POSTHOG_TERMINAL_* не заполнены в .env")
+    E = "properties.$host = 'terminal.scope360.io'"   # боевой терминал; localhost/stage отсекаем
+    AUTHED = "match(distinct_id, '^[0-9]+$')"
+
+    daily = [
+        {"d": r[0], "visitors": r[1], "signed_in": r[2], "orders": r[3], "errors": r[4]}
+        for r in pt.hogql(f"""
+            SELECT toString(toDate(timestamp)) d,
+                   uniqIf(person_id, event = 'terminal_app_opened') visitors,
+                   uniqIf(person_id, {AUTHED}) signed_in,
+                   countIf(event = 'terminal_order_submitted') orders,
+                   countIf(event = 'terminal_api_error') errors
+            FROM events WHERE {E} GROUP BY d ORDER BY d""")
+    ]
+
+    funnel = []
+    for ev, label in TERMINAL_FUNNEL:
+        ev_cond = "event = '$identify'" if ev == "$identify" else f"event = '{ev}'"
+        n = pt.hogql(f"SELECT uniq(person_id) FROM events WHERE {E} AND {ev_cond}")[0][0]
+        funnel.append({"event": ev, "label": label, "users": n})
+
+    noise = ", ".join(f"'{e}'" for e in TERMINAL_NOISE)
+    events = [
+        {"event": r[0], "users": r[1], "count": r[2]}
+        for r in pt.hogql(f"""
+            SELECT event, uniq(person_id) u, count() c FROM events
+            WHERE {E} AND event LIKE 'terminal_%' AND event NOT IN ({noise})
+            GROUP BY event ORDER BY u DESC, c DESC LIMIT 25""")
+    ]
+
+    summary_row = pt.hogql(f"""
+        SELECT uniqIf(person_id, event = 'terminal_app_opened'),
+               uniqIf(person_id, {AUTHED}),
+               uniqIf(person_id, event = 'terminal_account_first_data_shown'),
+               uniqIf(person_id, event = 'terminal_order_submitted'),
+               countIf(event = 'terminal_order_submitted'),
+               uniqIf(person_id, {AUTHED} AND timestamp >= now() - interval 1 day),
+               uniqIf(person_id, {AUTHED} AND timestamp >= now() - interval 7 day),
+               uniqIf(person_id, {AUTHED} AND timestamp >= now() - interval 30 day),
+               toString(toDate(min(timestamp)))
+        FROM events WHERE {E}""")[0]
+    summary = [{
+        "visitors": summary_row[0], "signed_in": summary_row[1], "connected": summary_row[2],
+        "order_users": summary_row[3], "orders": summary_row[4],
+        "dau": summary_row[5], "wau": summary_row[6], "mau": summary_row[7], "since": summary_row[8],
+    }]
+
+    countries = [
+        {"country": r[0], "users": r[1]}
+        for r in pt.hogql(f"""
+            SELECT properties.$geoip_country_code c, uniq(person_id) u FROM events
+            WHERE {E} AND event = 'terminal_app_opened' AND c != ''
+            GROUP BY c ORDER BY u DESC LIMIT 12""")
+    ]
+    devices = [
+        {"device": r[0] or "—", "users": r[1]}
+        for r in pt.hogql(f"""
+            SELECT properties.$device_type d, uniq(person_id) u FROM events
+            WHERE {E} AND event = 'terminal_app_opened' GROUP BY d ORDER BY u DESC""")
+    ]
+    utm = [
+        {"source": r[0], "campaign": r[1], "users": r[2]}
+        for r in pt.hogql(f"""
+            SELECT coalesce(nullIf(properties.first_utm_source, ''), '(без метки)') s,
+                   coalesce(nullIf(properties.first_utm_campaign, ''), '') c, uniq(person_id) u
+            FROM events WHERE {E} AND event = 'terminal_app_opened'
+            GROUP BY s, c ORDER BY u DESC LIMIT 15""")
+    ]
+    errors = [
+        {"code": r[0], "count": r[1], "users": r[2]}
+        for r in pt.hogql(f"""
+            SELECT properties.error_code c, count() n, uniq(person_id) u FROM events
+            WHERE {E} AND event = 'terminal_api_error' GROUP BY c ORDER BY n DESC LIMIT 8""")
+    ]
+    connect_methods = [
+        {"method": r[0], "users": r[1]}
+        for r in pt.hogql(f"""
+            SELECT properties.method m, uniq(person_id) u FROM events
+            WHERE {E} AND event = 'terminal_connect_method_selected' GROUP BY m ORDER BY u DESC""")
+    ]
+    orders_by_type = [
+        {"side": r[0], "order_type": r[1], "count": r[2], "users": r[3]}
+        for r in pt.hogql(f"""
+            SELECT properties.side s, properties.order_type t, count() n, uniq(person_id) u FROM events
+            WHERE {E} AND event = 'terminal_order_submitted' GROUP BY s, t ORDER BY n DESC""")
+    ]
+    return {
+        "terminal_summary": summary, "terminal_daily": daily, "terminal_funnel": funnel,
+        "terminal_events": events, "terminal_countries": countries, "terminal_devices": devices,
+        "terminal_utm": utm, "terminal_errors": errors, "terminal_connect_methods": connect_methods,
+        "terminal_orders": orders_by_type,
+    }
+
+
 # Начало реальных трат в рекламном кабинете Meta
 META_START = "2026-03-01"
 # Название результата рекламных кампаний (objective = COMPLETE REG)
@@ -1458,6 +1578,19 @@ def main():
             for k in ("ga4_sessions_weekly", "ga4_sessions_monthly",
                       "ga4_app_sessions_weekly", "ga4_app_sessions_monthly",
                       "ga4_channels", "ga4_top_pages", "ga4_utm_campaigns", "google_ads_daily"):
+                out[k] = prev.get(k, [])
+
+    try:
+        terminal_out = fetch_terminal()
+        out.update(terminal_out)
+        for name, rows in terminal_out.items():
+            print(f"{name}: {len(rows)} rows")
+    except Exception as e:
+        print(f"Terminal PostHog: ERROR {e}")
+        if data_path.exists():
+            prev = json.loads(data_path.read_text())
+            for k in ("terminal_summary", "terminal_daily", "terminal_funnel", "terminal_events", "terminal_countries",
+                      "terminal_devices", "terminal_utm", "terminal_errors", "terminal_connect_methods", "terminal_orders"):
                 out[k] = prev.get(k, [])
 
     try:

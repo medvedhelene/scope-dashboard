@@ -2292,7 +2292,7 @@ function JournalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
 type Product = 'journal' | 'terminal'
 const PRODUCTS: Array<{ id: Product; name: string; hint: string }> = [
   { id: 'journal', name: 'Scope360 Journal', hint: 'Торговый журнал: регистрации, подписки, оплаты, реклама, А/В-тесты' },
-  { id: 'terminal', name: 'Scope360 Terminal', hint: 'Торговый терминал: подключается — данные появятся здесь' },
+  { id: 'terminal', name: 'Scope360 Terminal', hint: 'Торговый терминал: посетители, вход, подключение счёта, ордера, ошибки' },
 ]
 const PRODUCT_KEY = 'scope360.product'
 const readProduct = (): Product | null => {
@@ -2325,7 +2325,6 @@ function ProductPicker({ onPick }: { onPick: (p: Product) => void }) {
               className="rounded-2xl border border-border bg-card p-6 text-left transition-colors hover:border-primary hover:bg-accent">
               <div className="flex items-center justify-between gap-3">
                 <span className="text-[20px] font-semibold">{p.name}</span>
-                {p.id === 'terminal' && <span className="rounded-full bg-amber-500/10 px-2 py-0.5 text-[10.5px] font-semibold text-amber-500">подключаем</span>}
               </div>
               <p className="mt-3 text-[13.5px] text-muted-foreground">{p.hint}</p>
             </button>
@@ -2336,22 +2335,212 @@ function ProductPicker({ onPick }: { onPick: (p: Product) => void }) {
   )
 }
 
+const TERMINAL_EVENT_NAMES: Record<string, string> = {
+  terminal_widget_viewed: 'Открыл виджет', terminal_instrument_search_opened: 'Открыл поиск инструмента',
+  terminal_indicator_changed: 'Изменил индикатор', terminal_chart_setting_changed: 'Изменил настройки графика',
+  terminal_drawing_tool_used: 'Рисовал на графике', terminal_widget_layout_changed: 'Изменил раскладку виджетов',
+  terminal_timeframe_changed: 'Сменил таймфрейм', terminal_instrument_selected: 'Выбрал инструмент',
+  terminal_instrument_searched: 'Искал инструмент', terminal_signin_modal_opened: 'Открыл окно входа',
+  terminal_signin_method_selected: 'Выбрал способ входа', terminal_signin_code_requested: 'Запросил код входа',
+  terminal_widget_added: 'Добавил виджет', terminal_widget_removed: 'Убрал виджет',
+  terminal_account_first_data_shown: 'Увидел данные счёта', terminal_connect_account_opened: 'Открыл подключение счёта',
+  terminal_connect_method_selected: 'Выбрал способ подключения', terminal_connect_oauth_returned: 'Вернулся с OKX OAuth',
+  terminal_connect_guide_viewed: 'Открыл инструкцию подключения', terminal_order_ticket_opened: 'Открыл форму ордера',
+  terminal_order_previewed: 'Посмотрел превью ордера', terminal_order_submitted: 'Отправил ордер',
+  terminal_positions_tab_viewed: 'Открыл вкладку позиций', terminal_position_sheet_opened: 'Открыл карточку позиции',
+  terminal_position_close_requested: 'Закрывал позицию', terminal_signed_out: 'Вышел из аккаунта',
+  terminal_workspace_switched: 'Сменил рабочее пространство', terminal_workspace_created: 'Создал рабочее пространство',
+  terminal_workspace_deleted: 'Удалил рабочее пространство', terminal_theme_changed: 'Сменил тему',
+  terminal_privacy_mode_toggled: 'Включил режим приватности', terminal_settings_changed: 'Изменил настройки',
+  terminal_timeframe_list_changed: 'Изменил список таймфреймов', terminal_active_account_switched: 'Сменил активный счёт',
+  terminal_risk_confirmation_answered: 'Ответил на предупреждение о риске', terminal_signin_failed: 'Ошибка входа',
+}
+const TERMINAL_METHOD_NAMES: Record<string, string> = { okx_oauth: 'OKX OAuth', okx_api_keys: 'OKX API-ключи' }
+
 function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
+  const D = DATA as Row
+  const sm: Row = (D.terminal_summary ?? [])[0]
+  const daily: Row[] = D.terminal_daily ?? []
+  const funnel: Row[] = D.terminal_funnel ?? []
+  const events: Row[] = D.terminal_events ?? []
+  const countries: Row[] = D.terminal_countries ?? []
+  const devices: Row[] = D.terminal_devices ?? []
+  const utm: Row[] = D.terminal_utm ?? []
+  const errors: Row[] = D.terminal_errors ?? []
+  const methods: Row[] = D.terminal_connect_methods ?? []
+  const orders: Row[] = D.terminal_orders ?? []
+  const dn = (c: string) => { try { return new Intl.DisplayNames(['ru'], { type: 'region' }).of(c) ?? c } catch { return c } }
+  const since = sm?.since ? sm.since.slice(8) + '.' + sm.since.slice(5, 7) + '.' + sm.since.slice(0, 4) : ''
+  const dailyRows = daily.map(r => ({ ...r, label: r.d.slice(8) + '.' + r.d.slice(5, 7) }))
+  const th = 'pb-2 pr-3 font-medium'
   return (
     <div className="min-h-dvh bg-background text-foreground">
       <div className="mx-auto max-w-[1400px] px-6 pb-16 pt-8">
-        <ProductSwitch current="terminal" onSwitch={onSwitch} />
-        <h1 className="mt-3 text-[26px] font-semibold text-balance">Scope360 Terminal — аналитика продукта и продаж</h1>
-        <div className="mt-6 rounded-2xl border border-border bg-card p-8 text-center">
-          <div className="text-[18px] font-semibold">Данные Терминала ещё не подключены</div>
-          <p className="mx-auto mt-2 max-w-xl text-[13.5px] text-muted-foreground">
-            Здесь появятся пользователи, активность и оплаты по Терминалу, как только подключим источники данных.
-          </p>
-          <button type="button" onClick={() => onSwitch('journal')}
-            className="mt-5 rounded-lg border border-border px-4 py-2 text-[13px] transition-colors hover:bg-accent">
-            Открыть Scope360 Journal
-          </button>
-        </div>
+        <header className="flex flex-wrap items-start justify-between gap-x-6 gap-y-3">
+          <div>
+            <ProductSwitch current="terminal" onSwitch={onSwitch} />
+            <h1 className="mt-3 text-[26px] font-semibold text-balance">Scope360 Terminal — аналитика продукта</h1>
+          </div>
+          <span className="pt-1.5 text-xs text-muted-foreground">Данные: {fmtDT(new Date(__BUILT_AT__))}</span>
+        </header>
+
+        {!sm ? (
+          <div className="mt-6 rounded-2xl border border-border bg-card p-8 text-center">
+            <div className="text-[18px] font-semibold">Данные Terminal не загрузились</div>
+            <p className="mx-auto mt-2 max-w-xl text-[13.5px] text-muted-foreground">Проверьте ключ PostHog Terminal и запустите обновление данных.</p>
+          </div>
+        ) : (<>
+        <Section title="Ключевые показатели" right={<><SourceTag source="PostHog" /> <span className="rounded-full border border-border px-2 py-0.5 text-[10.5px] font-semibold normal-case tracking-normal text-foreground">с {since}</span></>}>
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+            <Tile label="Открыли Terminal" value={fmtN(sm.visitors)} sub="уникальных людей за всё время" />
+            <Tile label="Вошли в аккаунт" value={fmtN(sm.signed_in)} sub={sm.visitors ? comma((sm.signed_in / sm.visitors * 100).toFixed(0)) + '% от открывших' : undefined} />
+            <Tile label="Подключили счёт" value={fmtN(sm.connected)} sub="увидели данные брокерского счёта" />
+            <Tile label="Отправили ордер" value={fmtN(sm.order_users)} sub={fmtN(sm.orders) + ' ордеров всего'} />
+            <Tile label="Активны сегодня" value={fmtN(sm.dau)} sub="вошедшие за последние 24 часа" />
+            <Tile label="Активны за 7 дней" value={fmtN(sm.wau)} sub="вошедшие пользователи" />
+            <Tile label="Активны за 30 дней" value={fmtN(sm.mau)} sub="вошедшие пользователи" />
+          </div>
+        </Section>
+
+        <Section title="Динамика" right={<SourceTag source="PostHog" />}>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            <Card wide title="Посетители и вошедшие по дням" note="Открыли Terminal (уникальные люди) и вошедшие в аккаунт.">
+              {dailyRows.length ? (<>
+                <BarChart data={dailyRows} xDataKey="label" aspectRatio="16 / 5" margin={{ top: 16, right: 52, bottom: 36, left: 12 }}>
+                  <Grid horizontal />
+                  <YAxis orientation="right" numTicks={4} formatValue={v => fmtN(v)} />
+                  <Bar dataKey="visitors" fill={C[0]} lineCap={3} />
+                  <Bar dataKey="signed_in" fill={C[2]} lineCap={3} />
+                  <BarXAxis maxLabels={12} />
+                  <ChartTooltip showDatePill={false} rows={(p: Row) => [
+                    { color: C[0], label: 'открыли', value: fmtN(p.visitors) },
+                    { color: C[2], label: 'вошли', value: fmtN(p.signed_in) },
+                    { color: 'transparent', label: 'ордеров', value: fmtN(p.orders) },
+                  ]} />
+                </BarChart>
+                <Legend items={[{ label: 'открыли Terminal', color: C[0] }, { label: 'вошли в аккаунт', color: C[2] }]} />
+              </>) : <EmptyNote />}
+            </Card>
+            <Card wide title="От открытия до ордера" note="Уникальные люди, достигшие шага когда-либо. Шаги не обязаны идти строго по порядку.">
+              {funnel.length ? (
+                <FunnelChart
+                  data={funnel.map(r => ({ label: r.label, value: r.users, displayValue: fmtN(r.users) }))}
+                  color="var(--chart-1)" orientation="horizontal" className="w-full"
+                  formatPercentage={(p: number) => comma(p.toFixed(p < 1 ? 2 : 1)) + '%'}
+                />
+              ) : <EmptyNote />}
+            </Card>
+          </div>
+        </Section>
+
+        <Section title="Кто пользуется" right={<SourceTag source="PostHog" />}>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            <Card title="Страны" note="Уникальные люди, открывшие Terminal.">
+              {countries.length ? (
+                <BarChart data={countries.map(r => ({ ...r, name: dn(r.country) }))} xDataKey="name" orientation="horizontal"
+                  aspectRatio="16 / 9" margin={{ top: 8, right: 24, bottom: 8, left: 110 }}>
+                  <Bar dataKey="users" fill={C[1]} lineCap={3} />
+                  <BarYAxis />
+                  <ChartTooltip showDatePill={false} rows={(p: Row) => [{ color: C[1], label: 'людей', value: fmtN(p.users) }]} />
+                </BarChart>
+              ) : <EmptyNote />}
+            </Card>
+            <div className="grid grid-cols-1 gap-3 content-start">
+              <Card title="Устройства">
+                <table className="w-full text-[12.5px]"><tbody>
+                  {devices.map(r => (
+                    <tr key={r.device} className="border-t border-border first:border-t-0">
+                      <td className="py-1.5 pr-3">{r.device === 'Desktop' ? 'Компьютер' : r.device === 'Mobile' ? 'Телефон' : r.device}</td>
+                      <td className="py-1.5 text-right tabular-nums">{fmtN(r.users)}</td>
+                    </tr>
+                  ))}
+                </tbody></table>
+              </Card>
+              <Card title="Откуда пришли" note="По первой UTM-метке при открытии Terminal. «Без метки» — прямой заход или органика.">
+                <table className="w-full text-[12.5px]">
+                  <thead><tr className="text-left text-muted-foreground"><th className={th}>Источник</th><th className={th}>Кампания</th><th className="pb-2 text-right font-medium">Людей</th></tr></thead>
+                  <tbody>
+                    {utm.map((r, i) => (
+                      <tr key={i} className="border-t border-border">
+                        <td className="py-1.5 pr-3">{r.source}</td>
+                        <td className="py-1.5 pr-3 text-muted-foreground">{r.campaign || '—'}</td>
+                        <td className="py-1.5 text-right tabular-nums">{fmtN(r.users)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </Card>
+            </div>
+          </div>
+        </Section>
+
+        <Section title="Что делают в Terminal" right={<SourceTag source="PostHog" />}>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            <Card title="Действия пользователей" note="Сколько людей и сколько раз. Технические события скрыты.">
+              <div className="overflow-x-auto">
+                <table className="w-full text-[12.5px]">
+                  <thead><tr className="text-left text-muted-foreground"><th className={th}>Действие</th><th className={th + ' text-right'}>Людей</th><th className="pb-2 text-right font-medium">Раз</th></tr></thead>
+                  <tbody>
+                    {events.map(r => (
+                      <tr key={r.event} className="border-t border-border">
+                        <td className="py-1.5 pr-3">{TERMINAL_EVENT_NAMES[r.event] ?? r.event.replace('terminal_', '').replace(/_/g, ' ')}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.users)}</td>
+                        <td className="py-1.5 text-right tabular-nums">{fmtN(r.count)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Card>
+            <div className="grid grid-cols-1 gap-3 content-start">
+              <Card title="Подключение счёта" note="Способ подключения, который выбрали люди.">
+                <table className="w-full text-[12.5px]"><tbody>
+                  {methods.length ? methods.map(r => (
+                    <tr key={r.method} className="border-t border-border first:border-t-0">
+                      <td className="py-1.5 pr-3">{TERMINAL_METHOD_NAMES[r.method] ?? r.method}</td>
+                      <td className="py-1.5 text-right tabular-nums">{fmtN(r.users)}</td>
+                    </tr>
+                  )) : <tr><td className="text-muted-foreground">пока нет данных</td></tr>}
+                </tbody></table>
+              </Card>
+              <Card title="Ордера" note="Отправленные из формы ордера.">
+                <table className="w-full text-[12.5px]">
+                  <thead><tr className="text-left text-muted-foreground"><th className={th}>Тип</th><th className={th + ' text-right'}>Ордеров</th><th className="pb-2 text-right font-medium">Людей</th></tr></thead>
+                  <tbody>
+                    {orders.map((r, i) => (
+                      <tr key={i} className="border-t border-border">
+                        <td className="py-1.5 pr-3">{r.side === 'buy' ? 'Покупка' : r.side === 'sell' ? 'Продажа' : r.side} · {r.order_type === 'market' ? 'по рынку' : r.order_type === 'limit' ? 'лимитный' : r.order_type}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.count)}</td>
+                        <td className="py-1.5 text-right tabular-nums">{fmtN(r.users)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </Card>
+            </div>
+          </div>
+        </Section>
+
+        <Section title="Ошибки" right={<SourceTag source="PostHog" />}>
+          <Card title="Ошибки API" note="Запросы терминала, которые завершились ошибкой, по коду. Много ошибок на одного человека — признак зацикленного запроса.">
+            <div className="overflow-x-auto">
+              <table className="w-full text-[12.5px]">
+                <thead><tr className="text-left text-muted-foreground"><th className={th}>Код ошибки</th><th className={th + ' text-right'}>Раз</th><th className={th + ' text-right'}>Людей</th><th className="pb-2 text-right font-medium">Раз на человека</th></tr></thead>
+                <tbody>
+                  {errors.map(r => (
+                    <tr key={r.code} className="border-t border-border">
+                      <td className="py-1.5 pr-3">{r.code}</td>
+                      <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.count)}</td>
+                      <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.users)}</td>
+                      <td className={'py-1.5 text-right tabular-nums ' + (r.users && r.count / r.users > 100 ? 'text-red-500' : '')}>{r.users ? fmtN(r.count / r.users) : '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Card>
+        </Section>
+        </>)}
       </div>
     </div>
   )

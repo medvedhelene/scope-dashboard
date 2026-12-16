@@ -8527,9 +8527,9 @@
   },
   {
    "w": "2026-12-14",
-   "sessions": 310,
-   "users": 275,
-   "pageviews": 551
+   "sessions": 311,
+   "users": 276,
+   "pageviews": 558
   }
  ],
  "ga4_sessions_monthly": [
@@ -8665,8 +8665,8 @@
   },
   {
    "m": "2026-12",
-   "sessions": 1656,
-   "users": 1475
+   "sessions": 1657,
+   "users": 1476
   }
  ],
  "ga4_app_sessions_weekly": [
@@ -9514,7 +9514,7 @@
    "w": "2026-12-14",
    "sessions": 226,
    "users": 167,
-   "pageviews": 13138
+   "pageviews": 13154
   }
  ],
  "ga4_app_sessions_monthly": [
@@ -9706,7 +9706,7 @@
   {
    "sessionDefaultChannelGroup": "Organic Search",
    "sessions": 21278,
-   "totalUsers": 7860,
+   "totalUsers": 7861,
    "engagementRate": 54.1
   },
   {
@@ -9773,8 +9773,8 @@
  "ga4_top_pages": [
   {
    "pagePath": "/",
-   "screenPageViews": 141982,
-   "totalUsers": 89796
+   "screenPageViews": 141985,
+   "totalUsers": 89804
   },
   {
    "pagePath": "/login/",
@@ -9803,8 +9803,8 @@
   },
   {
    "pagePath": "/tools/position-size-calculator/",
-   "screenPageViews": 3680,
-   "totalUsers": 2105
+   "screenPageViews": 3681,
+   "totalUsers": 2106
   },
   {
    "pagePath": "/settings/profile",
@@ -9948,6 +9948,541 @@
    "sessionCampaignName": "(не указано)",
    "sessions": 825,
    "totalUsers": 314
+  }
+ ],
+ "terminal_summary": [
+  {
+   "visitors": 132,
+   "signed_in": 29,
+   "connected": 11,
+   "order_users": 6,
+   "orders": 44,
+   "dau": 15,
+   "wau": 23,
+   "mau": 29,
+   "since": "2026-11-16"
+  }
+ ],
+ "terminal_daily": [
+  {
+   "d": "2026-11-16",
+   "visitors": 2,
+   "signed_in": 2,
+   "orders": 0,
+   "errors": 13
+  },
+  {
+   "d": "2026-11-17",
+   "visitors": 2,
+   "signed_in": 2,
+   "orders": 1,
+   "errors": 127
+  },
+  {
+   "d": "2026-11-18",
+   "visitors": 2,
+   "signed_in": 3,
+   "orders": 0,
+   "errors": 106
+  },
+  {
+   "d": "2026-11-19",
+   "visitors": 1,
+   "signed_in": 2,
+   "orders": 0,
+   "errors": 17
+  },
+  {
+   "d": "2026-11-20",
+   "visitors": 1,
+   "signed_in": 1,
+   "orders": 0,
+   "errors": 0
+  },
+  {
+   "d": "2026-11-22",
+   "visitors": 5,
+   "signed_in": 5,
+   "orders": 4,
+   "errors": 12
+  },
+  {
+   "d": "2026-11-23",
+   "visitors": 4,
+   "signed_in": 5,
+   "orders": 0,
+   "errors": 0
+  },
+  {
+   "d": "2026-11-24",
+   "visitors": 2,
+   "signed_in": 0,
+   "orders": 0,
+   "errors": 0
+  },
+  {
+   "d": "2026-11-25",
+   "visitors": 2,
+   "signed_in": 1,
+   "orders": 0,
+   "errors": 1
+  },
+  {
+   "d": "2026-11-26",
+   "visitors": 4,
+   "signed_in": 7,
+   "orders": 0,
+   "errors": 81
+  },
+  {
+   "d": "2026-11-27",
+   "visitors": 5,
+   "signed_in": 4,
+   "orders": 11,
+   "errors": 362
+  },
+  {
+   "d": "2026-11-29",
+   "visitors": 1,
+   "signed_in": 1,
+   "orders": 0,
+   "errors": 0
+  },
+  {
+   "d": "2026-11-30",
+   "visitors": 3,
+   "signed_in": 2,
+   "orders": 2,
+   "errors": 922
+  },
+  {
+   "d": "2026-12-01",
+   "visitors": 2,
+   "signed_in": 2,
+   "orders": 0,
+   "errors": 69
+  },
+  {
+   "d": "2026-12-02",
+   "visitors": 3,
+   "signed_in": 3,
+   "orders": 0,
+   "errors": 0
+  },
+  {
+   "d": "2026-12-04",
+   "visitors": 3,
+   "signed_in": 3,
+   "orders": 0,
+   "errors": 40
+  },
+  {
+   "d": "2026-12-05",
+   "visitors": 3,
+   "signed_in": 3,
+   "orders": 14,
+   "errors": 42
+  },
+  {
+   "d": "2026-12-06",
+   "visitors": 1,
+   "signed_in": 2,
+   "orders": 0,
+   "errors": 65
+  },
+  {
+   "d": "2026-12-07",
+   "visitors": 2,
+   "signed_in": 2,
+   "orders": 0,
+   "errors": 27
+  },
+  {
+   "d": "2026-12-08",
+   "visitors": 4,
+   "signed_in": 4,
+   "orders": 0,
+   "errors": 2030
+  },
+  {
+   "d": "2026-12-09",
+   "visitors": 4,
+   "signed_in": 2,
+   "orders": 3,
+   "errors": 51
+  },
+  {
+   "d": "2026-12-10",
+   "visitors": 5,
+   "signed_in": 1,
+   "orders": 0,
+   "errors": 153
+  },
+  {
+   "d": "2026-12-11",
+   "visitors": 6,
+   "signed_in": 3,
+   "orders": 0,
+   "errors": 35
+  },
+  {
+   "d": "2026-12-12",
+   "visitors": 1,
+   "signed_in": 0,
+   "orders": 0,
+   "errors": 33
+  },
+  {
+   "d": "2026-12-13",
+   "visitors": 2,
+   "signed_in": 0,
+   "orders": 0,
+   "errors": 17
+  },
+  {
+   "d": "2026-12-14",
+   "visitors": 5,
+   "signed_in": 3,
+   "orders": 0,
+   "errors": 327
+  },
+  {
+   "d": "2026-12-15",
+   "visitors": 91,
+   "signed_in": 15,
+   "orders": 6,
+   "errors": 650
+  },
+  {
+   "d": "2026-12-16",
+   "visitors": 36,
+   "signed_in": 12,
+   "orders": 3,
+   "errors": 356
+  }
+ ],
+ "terminal_funnel": [
+  {
+   "event": "terminal_app_opened",
+   "label": "Открыл Terminal",
+   "users": 132
+  },
+  {
+   "event": "terminal_signin_modal_opened",
+   "label": "Открыл окно входа",
+   "users": 41
+  },
+  {
+   "event": "terminal_signin_method_selected",
+   "label": "Выбрал способ входа",
+   "users": 29
+  },
+  {
+   "event": "$identify",
+   "label": "Вошёл в аккаунт",
+   "users": 29
+  },
+  {
+   "event": "terminal_connect_account_opened",
+   "label": "Открыл подключение счёта",
+   "users": 15
+  },
+  {
+   "event": "terminal_connect_method_selected",
+   "label": "Выбрал способ подключения",
+   "users": 11
+  },
+  {
+   "event": "terminal_account_first_data_shown",
+   "label": "Увидел данные счёта",
+   "users": 11
+  },
+  {
+   "event": "terminal_order_ticket_opened",
+   "label": "Открыл форму ордера",
+   "users": 6
+  },
+  {
+   "event": "terminal_order_submitted",
+   "label": "Отправил ордер",
+   "users": 6
+  }
+ ],
+ "terminal_events": [
+  {
+   "event": "terminal_widget_viewed",
+   "users": 132,
+   "count": 1788
+  },
+  {
+   "event": "terminal_instrument_search_opened",
+   "users": 56,
+   "count": 114
+  },
+  {
+   "event": "terminal_indicator_changed",
+   "users": 45,
+   "count": 238
+  },
+  {
+   "event": "terminal_widget_layout_changed",
+   "users": 42,
+   "count": 195
+  },
+  {
+   "event": "terminal_signin_modal_opened",
+   "users": 41,
+   "count": 66
+  },
+  {
+   "event": "terminal_timeframe_changed",
+   "users": 40,
+   "count": 172
+  },
+  {
+   "event": "terminal_chart_setting_changed",
+   "users": 34,
+   "count": 235
+  },
+  {
+   "event": "terminal_drawing_tool_used",
+   "users": 29,
+   "count": 298
+  },
+  {
+   "event": "terminal_signin_method_selected",
+   "users": 29,
+   "count": 43
+  },
+  {
+   "event": "terminal_instrument_selected",
+   "users": 28,
+   "count": 83
+  },
+  {
+   "event": "terminal_instrument_searched",
+   "users": 23,
+   "count": 57
+  },
+  {
+   "event": "terminal_widget_removed",
+   "users": 18,
+   "count": 52
+  },
+  {
+   "event": "terminal_connect_account_opened",
+   "users": 15,
+   "count": 28
+  },
+  {
+   "event": "terminal_widget_added",
+   "users": 14,
+   "count": 44
+  },
+  {
+   "event": "terminal_signin_code_requested",
+   "users": 12,
+   "count": 24
+  },
+  {
+   "event": "terminal_account_first_data_shown",
+   "users": 11,
+   "count": 32
+  },
+  {
+   "event": "terminal_connect_method_selected",
+   "users": 11,
+   "count": 22
+  },
+  {
+   "event": "terminal_signed_out",
+   "users": 9,
+   "count": 17
+  },
+  {
+   "event": "terminal_connect_oauth_returned",
+   "users": 8,
+   "count": 14
+  },
+  {
+   "event": "terminal_order_submitted",
+   "users": 6,
+   "count": 44
+  },
+  {
+   "event": "terminal_order_ticket_opened",
+   "users": 6,
+   "count": 21
+  },
+  {
+   "event": "terminal_positions_tab_viewed",
+   "users": 6,
+   "count": 19
+  },
+  {
+   "event": "terminal_connect_guide_viewed",
+   "users": 6,
+   "count": 8
+  },
+  {
+   "event": "terminal_landing_cta_clicked",
+   "users": 6,
+   "count": 6
+  },
+  {
+   "event": "terminal_signin_failed",
+   "users": 5,
+   "count": 6
+  }
+ ],
+ "terminal_countries": [
+  {
+   "country": "UA",
+   "users": 61
+  },
+  {
+   "country": "PL",
+   "users": 17
+  },
+  {
+   "country": "DE",
+   "users": 9
+  },
+  {
+   "country": "ES",
+   "users": 5
+  },
+  {
+   "country": "NL",
+   "users": 5
+  },
+  {
+   "country": "GB",
+   "users": 4
+  },
+  {
+   "country": "AT",
+   "users": 3
+  },
+  {
+   "country": "EE",
+   "users": 3
+  },
+  {
+   "country": "GE",
+   "users": 3
+  },
+  {
+   "country": "PT",
+   "users": 2
+  },
+  {
+   "country": "FI",
+   "users": 2
+  },
+  {
+   "country": "LV",
+   "users": 2
+  }
+ ],
+ "terminal_devices": [
+  {
+   "device": "Desktop",
+   "users": 81
+  },
+  {
+   "device": "Mobile",
+   "users": 52
+  }
+ ],
+ "terminal_utm": [
+  {
+   "source": "(без метки)",
+   "campaign": "",
+   "users": 128
+  },
+  {
+   "source": "terminal",
+   "campaign": "Cryptomannn",
+   "users": 5
+  }
+ ],
+ "terminal_errors": [
+  {
+   "code": "VENUE_ERROR",
+   "count": 1803,
+   "users": 3
+  },
+  {
+   "code": "ACCOUNT_NOT_FOUND",
+   "count": 1782,
+   "users": 2
+  },
+  {
+   "code": "ERR_NETWORK",
+   "count": 1211,
+   "users": 18
+  },
+  {
+   "code": "ACCOUNT_PAUSED",
+   "count": 588,
+   "users": 1
+  },
+  {
+   "code": "BAD_REQUEST",
+   "count": 65,
+   "users": 3
+  },
+  {
+   "code": "VENUE_UNAVAILABLE",
+   "count": 30,
+   "users": 2
+  },
+  {
+   "code": "STATE_VERSION_CONFLICT",
+   "count": 19,
+   "users": 5
+  },
+  {
+   "code": "RATE_LIMITED",
+   "count": 11,
+   "users": 1
+  }
+ ],
+ "terminal_connect_methods": [
+  {
+   "method": "okx_oauth",
+   "users": 8
+  },
+  {
+   "method": "okx_api_keys",
+   "users": 6
+  }
+ ],
+ "terminal_orders": [
+  {
+   "side": "buy",
+   "order_type": "market",
+   "count": 22,
+   "users": 5
+  },
+  {
+   "side": "buy",
+   "order_type": "limit",
+   "count": 13,
+   "users": 3
+  },
+  {
+   "side": "sell",
+   "order_type": "market",
+   "count": 8,
+   "users": 3
+  },
+  {
+   "side": "sell",
+   "order_type": "limit",
+   "count": 1,
+   "users": 1
   }
  ],
  "meta_spend_weekly": [
@@ -17212,63 +17747,63 @@
   "120251542289530272": null,
   "120251542289540272": null,
   "120251542289550272": null,
-  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hxSzv9opH4sQ7kNvwHJVQJR&_nc_oc=AdrxthHxrGz0OL50TCeVJFQXD603ocmqI0lp0dpCPLUHC6aHEHIHF7hO8CHCZgDA5_A&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=bCYh4kKiTyah8KcMrHCtsQ&_nc_tpa=Q5bMBQL9R242NSiGs2As1y3hBpE5lJFiU6fhAXqM3eruR3UtS2uI-n8FZigpKJ_W2ZfHxbmcfwXPUqqTYA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWTLLKlr1L6tVxx0buw-2voURxuDrQTbQMWGRykIU3PTQ&oe=6B28AE12",
+  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hxSzv9opH4sQ7kNvwHJVQJR&_nc_oc=AdrxthHxrGz0OL50TCeVJFQXD603ocmqI0lp0dpCPLUHC6aHEHIHF7hO8CHCZgDA5_A&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=nZWMA3bzNZXNgsPKt85miQ&_nc_tpa=Q5bMBQKe0h8AREOH2KOimoqppL9ouEoNE4h7AjgO0eHlyQtQQOPE2hP_hQKz73Uw6pCwhKmNcj6ursh_kg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXkjE1RkabCadBesKIuiTk68qP_fVS5y0oM5TdG-rFolA&oe=6B28AE12",
   "120251599858800272": null,
-  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=F7SO9ALyS1kQ7kNvwEF0oPt&_nc_oc=Adrj7X_aOg-Y5_lKFipN57__-3l4HlItUOJNDJcpX_JIKBGZCSp4MV3phRQRYzvJRNw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=jDLLo3uwGu1V_5M10MNyiA&_nc_tpa=Q5bMBQIbUYIJitjHvAXrG6GmrpAcxPdC3yWwOoxYElKnRMSPcQNIYUdz0eKtvytw-2BbaV9ZujHitHSkuQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUF3NFdTBEjp39mpajjrVxJzV_Bi84Nil8k9_3430xKFA&oe=6B28C5B2",
+  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=F7SO9ALyS1kQ7kNvwEF0oPt&_nc_oc=Adrj7X_aOg-Y5_lKFipN57__-3l4HlItUOJNDJcpX_JIKBGZCSp4MV3phRQRYzvJRNw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=gNK24gNyh28Hs6ahv2eKhg&_nc_tpa=Q5bMBQK2PkjiKXoVlS6DJxgMz-n2k7fziUXVkSvzV5KULUILeZpX22PQfxs9ifU8LqmWCtbA0Gdhcr103g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUf0uOycUJq6c5TgMNB_a37t44J9jdlzKQL_gvcK6-VfA&oe=6B28C5B2",
   "120251599858830272": null,
-  "120251599858850272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wqRmxNOqpAgQ7kNvwEsVPqG&_nc_oc=AdqazS1DX3xkcyhrDK4SMBTXkE79YN3AdeoshCNAPiKZyZW_ASltbGz5aegBEYBH3Eg&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=_L3E3hij67CWlIxVs7himg&_nc_tpa=Q5bMBQIoHsERklYXRzxG7UjzzGxxFJfwWUeHjt8orJntKDfVEidd5IigbUPhNyuppEj3Mfe-mVxQeqCPHg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXeK1gINGNzkti7jeJiUzkNQqpujlAxVYrDEzsZhuf4PA&oe=6B28B536",
-  "120251600011560272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oQI7VKEFJFAQ7kNvwEPPvoP&_nc_oc=AdqUBAHSlxs16F0lhPSVavgmIW2iFOGkRC4NKCtq8SCV0pk1DOEhbFpljI2l4KoD9kc&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=ANAj36Of8K8hktLSSgN6lw&_nc_tpa=Q5bMBQLmoLwEIgavWs76DceygKKn7-uhbONdyQtEHLzZXtJt24u52rC_W25vg3ivlvO6Ao80VQgDR8T9Hg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX5fLko0TgXfdtcMZf-R32lGHxatLrp2KZquuTTBTxuog&oe=6B2896B3",
-  "120251600053410272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=r4MNlkko_JgQ7kNvwG3Ck6v&_nc_oc=Adr451t_8nUhukJp1Bv-iUp5c1bldjanb3o9v7wY_d8iyJTmgLyO1mvcN-yvDBFFZVk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6LsmKRNPDFy_zbDnIiit1Q&_nc_tpa=Q5bMBQLf0LVJXzBiwcu4EMZf1C0TnzqwUpYj4pf5-uheyjzc8ed3cIZu73H56cgGvlHhSpdGtwrVjtWriQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUcSwqNtDquWgRWlD5peemWg5w1BDcqSbAnd7SDkpC0xA&oe=6B28A71D",
-  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=x1UcUdNQm6EQ7kNvwHhWFln&_nc_oc=AdoJ68E8jwGYUDFV4fquHbi1eB3dyfToMGpiN4qd4pchRrXMxltyQLtM1WoRdypp8EM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=xSawwNXuTn1wPURnhEpRDQ&_nc_tpa=Q5bMBQLMToIqkqAEI7kruYcFTva-hkJNwqo95FCmA_CNa1VOLWkLFd6hQaurncvAXOwJBPtX63k32aMKug&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXWP-DhGuLBHyl0Ty3YFzBNa-G_Bf-U3kEWWzLl6bXg4w&oe=6B28B9FE",
-  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Qpd_c09lZiAQ7kNvwFu7A3n&_nc_oc=AdoctN1F-jKz4jL7uqDwPZBh-nDpSpAx-rA5ggyvDYE6Gn0xitWjTgXupvsOqa3-kec&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=mpW6sJOjvWshVqBfbB-z5w&_nc_tpa=Q5bMBQKuohKAWPlIqdL9DrTzPmILZBg927_PvIjVsBsdrQndgbLI1m86h6BcAClNMX4B6BTSg_g_EFAXOQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUOxgqIhmGS50ROD3mq_ESF4VoEyVT1SzntnQPsyqd6hQ&oe=6B28A61F",
+  "120251599858850272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wqRmxNOqpAgQ7kNvwEsVPqG&_nc_oc=AdqazS1DX3xkcyhrDK4SMBTXkE79YN3AdeoshCNAPiKZyZW_ASltbGz5aegBEYBH3Eg&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=J8EVqeaOUd0LjMAVbmIo_Q&_nc_tpa=Q5bMBQILvZl5lvxHftloSjlBZv2tBOTihXYUezDbTCNbRmJtlYO89SehjgEz5sz6hK5Q1FpwRzxbBShixQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUKUeMnK2tLZj5jblVALJEku1H-0OCr-gnTdx7ZIu9w4g&oe=6B28B536",
+  "120251600011560272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oQI7VKEFJFAQ7kNvwEPPvoP&_nc_oc=AdqUBAHSlxs16F0lhPSVavgmIW2iFOGkRC4NKCtq8SCV0pk1DOEhbFpljI2l4KoD9kc&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=FSj6dC176D2igEwAcSXeSQ&_nc_tpa=Q5bMBQLDJsMkxU6hSm1gE-oPQ9mxYKPbc8Z5XeJ5tRzxQacBN4wgX5ZLFgcekA06aaoKuTUI4Gi5H878nA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVeoxvsdqMABD_hxqYxwWVThSJfsOT5H6TfStXvE3FhEA&oe=6B2896B3",
+  "120251600053410272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=r4MNlkko_JgQ7kNvwG3Ck6v&_nc_oc=Adr451t_8nUhukJp1Bv-iUp5c1bldjanb3o9v7wY_d8iyJTmgLyO1mvcN-yvDBFFZVk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=SiZT3H7eL08-bBzkIYylfg&_nc_tpa=Q5bMBQLwr1mmgEHWi9MBDiRt99dpXrpLc9rwix8aDIxJQq8-1LW3giVBFJRDOhMPywWVw9GsD2z02RaCcA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV-R2jf3S4ESHNHU75N_ItemvFYqI03bfJO7Cp7ShwNKw&oe=6B28A71D",
+  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=x1UcUdNQm6EQ7kNvwHhWFln&_nc_oc=AdoJ68E8jwGYUDFV4fquHbi1eB3dyfToMGpiN4qd4pchRrXMxltyQLtM1WoRdypp8EM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=L7sW5QbFZwDDYHkbBonTmg&_nc_tpa=Q5bMBQJhXbL8XlahkH6G7iroHOI9nJeqocyzpRyi97szs9Ka_XfbM6FOGWNva4Z4QOr0B9vkyTx2dqlBsQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXxbPrLOjclkBrXPoJ0kx2eTP1_BUF6zKdKsHxTnIBfjQ&oe=6B28B9FE",
+  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Qpd_c09lZiAQ7kNvwFu7A3n&_nc_oc=AdoctN1F-jKz4jL7uqDwPZBh-nDpSpAx-rA5ggyvDYE6Gn0xitWjTgXupvsOqa3-kec&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=WMpsRZ28Oe_H3IRa1pm25g&_nc_tpa=Q5bMBQKK5LPXbvrR13iQjlPAGivlRbmd2RlFUtsqrIzLT7OzBTgcuNFk1DpopIQX7pADP1HZSENSgOxBDA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQU-IKjRXrz7E2GuMM-VHZVpl4PO6A7ZkINdm3XkZD98SA&oe=6B28A61F",
   "120251600142580272": null,
   "120251600142590272": null,
   "120251600142600272": null,
-  "120251600142610272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=TYT-mwABimsQ7kNvwHJUVNe&_nc_oc=Adpa62xy1YV3PwY0b7AQiOtZHqYhtqm4d1vWlV83RSPyyC6zZ_syxgs_HjabU8jtJEM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=atoIxjs6LaNS-yBIQtcchQ&_nc_tpa=Q5bMBQLkTHW-niNjKJetRAEhCPAXC78k4visiJj7bknfrrqDofZNFfns5q9cvtivLOlP_p19jzlR5Whicw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUSkYGZYF4wQYEItEtKExiTLv-1gHJ3qJTAWlxEaZsjEA&oe=6B28990D",
-  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=XAPh9Q7MOUMQ7kNvwH_8vRw&_nc_oc=AdosQph3Q_9J7kJDjIOOJUitA53NsSbCsIjKdndb9Yz6_IUnFdwEcOqOaUSa_znELgI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=ccn1S9chNV4vEOkrPM7zmA&_nc_tpa=Q5bMBQKUJe-CV-jUUj2QmoRwEy_GxlmXLdv9sTo-r30rYXDvLwtGN5n1NyCcKkdjdCX_IXSQYhcXBsiDOQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVa1eEJL4DT0ptm6lkZFk0CC0uKnNpaP6lZrEePacdDTg&oe=6B28A0DE",
-  "120251600142630272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hn6U7m3H3cQQ7kNvwHs20RD&_nc_oc=Adpy5Y_9e2IJJ97D4Unp7cK4yvmqm-R5Nta-2FqmNTUzZZcDKEMUqfLD-CNLNz7Ucv4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=JC1AJF7DAlSADY9cpfXFaQ&_nc_tpa=Q5bMBQIiy-hdNPQZfOf0-p7Qteu_nOWpJC16o-FOq05VdHeFwTq8MaYbZ7N1nrgxXNujkPonYtIZBPfjDg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX25KZ8etuHb32b-hUd6cmPKagPYyRYzs7Jjrpwo-zBvQ&oe=6B2895BE",
-  "120251600142640272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=u08njbJvc7QQ7kNvwETbAHk&_nc_oc=AdrDJDr5Sa9mcEdWzTrSVdtmdUl_vDCIN7jD4pY-zzmurvpa3Y8ycVm5Bqcx6E2N4Ew&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=LeZuOFtOT33nGZrSMoyeBg&_nc_tpa=Q5bMBQIJq9RK1BjLisLX2kqHZ1VOOx0tJcsOpRjFm_9bgWJYbdxwZQcZIEiN2IX1iMJ8ct22EsOqqSmpUQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQW9HwphCwbUWYZPaR-rj67HsPTiJLvNti_GzMtkA0EmeA&oe=6B28AE82",
-  "120251600142650272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=iV4uMJdDamIQ7kNvwEg7g5s&_nc_oc=AdrH3ayk3D9PrqlN_0_F3a1jGOKez6um6Q6F1mYYHopBzPqe4HhBzVJqnErAtEp8tnM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=HfQTZkNyxwXMeuVXPda2JQ&_nc_tpa=Q5bMBQJ7P2wjykal7oEr0bC5yQjE5-j5q9tPCe2b3wmZyGMFNLFKjaSzbfJUgDgvAhm-2vKCG66BnROxIw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXfF0e8qoKg-BKbH_nCr66gd3tb3gA6CQz_e0uyVTqzjQ&oe=6B28987C",
-  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=bfeZ31S8ELagJvuj2hozwQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJoz5PilDeWtuClWng-lZrcDHJJHz-_4765al1IvhIF1SU9-FCNjGn1qwhfz9oKkio9lbBVvbZqsg&_nc_enc=U9nJxl1AIwwyoj7pkmXbPdJ_5myQmqrP7VJ8w0cJocxWt94j28gGsDRtAwqJXV6Ja0ycXblSNBYAFhzI4LwdDx4OuZ-ehNw-HaViEpQGQE3Ibwg&oh=06_Q3_GAefDkSpg6YtJEXMthcfyaQzE1KblO_esbmZDvshke5md&oe=6B24CF3B",
-  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=v7ze6UEJaGhZ9_TGu5DIaQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJlLD12LrMq9El02FDpjO8WCM7bnMxNDikWnhJyFDYkTbqEFDruNelerdZZVfxk_ihu7lLIZ_nMaw&_nc_enc=U9IN8Rn7L7DkNvsci4mutoGDaZPTbZc2WhQDgZGOEvYYQSQxoKy5WVdYW7PZ-N7v0OLFgacD2WeBey3fvKJ3TLtm-Sg3_e75UUGkG-Arj5OvyXQ&oh=06_Q3_GAW9GfyaDK9_iIUjdE28jrWg8rAAmKLTy3XNZdbZBINRP&oe=6B24C512",
-  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=An2vpiNIm_U01djGuDBBig&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLvy5CBxyGi0FdEfqSN52fbul-3x1davncedAUPNEX1dyNjP2KWUcMAL0tnGAUuCa5xiNJYIqlFGg&_nc_enc=U8Z_ZuMFZyC0pQ63mdvixRfnRuWHhESdi2WVFu9Rz06w0hN3QQEuO4zCmQM4SeT9XsOALom001njwFAKOIVdAVe0VeddcsWqA37tneIYJCPufa4&oh=06_Q3_GAZhy_jr5y1nfyqsyWA-NXi8CLssnQINBoQ1j5bm3Y7-w&oe=6B24B4C5",
-  "120252565817210272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=uurfcK7wE8T_nwXU0sR2JQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLopmee6cZmKbU7Puod083oqNp4rqL1qHrgftmbFYGXTrZaI5zqsPxg-Bv-BrlqAxBNWCYp8QugTw&_nc_enc=U27ccTHJFy2Rcj7NcUKp6O2RPeRuz3OGiwtJRiYE2xp1t1aZyVWAAdFeJ5iKngDmxhDzpFQ9Y9cy3Nezb2ZFV7-FIn4J3YplnjrO6UtHPAvxnZc&oh=06_Q3_GARNJ0hQFSt8QCUbwDYcTo5U6gwhFXxO_HuQuF5WGsy9c&oe=6B24BA7F",
-  "120252565817220272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=RqssAF-5HtT7J7VlmnLGpw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJC2Il8ZbIkUhf69gQH8z2NokFtzG9k28PWdV4UylLYZYpIdSb-Yur7wdcfFZnnFn3gnNR87pw93g&_nc_enc=U6PD406dY-syTHelN3lhl58F_GfeJLbTwIQ6sau0XkJ3hgfBXyVfNe-GaZsbtOXW5h8d146__EM9MiZBZBSquk6-uB5X_EC3XTo6YSUqM65Usq4&oh=06_Q3_GAafGA9Wr7_zVE-Dj5-0lZNTID0B0yoesE5ZJjC2lCKgp&oe=6B24BCC1",
-  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=EV3rzTB3CVw-Gj3DGiQH2Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ_ZploKtIy07cDfqt2kF3fz2LM9-_IauIy2S9FpU3ZXnVc_sSG9MlL0A54f6c0DyM3GgnivwRQ5g&_nc_enc=U554MC_vUYeQw0zZi2O0GSyc8bcB0xilUg-PoNO8gm1HoLKpv-QXHqvCCLU0QFbAXEQ-yRmkGdPqVJ6CDFKZBcwv9Crd7m5xgRtNYuoq0GS-R4g&oh=06_Q3_GAcoET0U61AkGfLVgSAxuvvCmaQMInyaeymdkHE-25Sm6&oe=6B24A99A",
-  "120252611911620272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=LHdQ0GQI2roHDpE7NJGhnQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ1sZKHINcDa-LMKt6fnR4stjVlLniGeih4rFDJjTiod2D7NwrK36L1zkfZh0Zi7LQHsrCofeenqw&_nc_enc=U5856qpZarB0ls0yEHjXombM8J1uZwQRxdsscQ8MF-k2HV2Vrj_-E9QTTJqZN8SV-DqXrVWEIGHmcb3NH_oR7CbwAyg3Ik20Kl2ctEEW09krNbQ&oh=06_Q3_GASyik_4JHwKJ4f2Iqoxxg17D4lv05oP4HYw1rgTrogpZ&oe=6B24C1DB",
-  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=33rZHFQjXmQ0Giq9B8J3hg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJc6_J8JbirTKB2cbGm-7uPnu1qS9b8Sk12KrgDn7W7KbJ8IP0nwIyWhX2LjUbynm2_T6eal-VYWQ&_nc_enc=U61wyxmpI5D_3BuWIb4s0YaYWjxpDK9ZuUmZmCV77J6vTMiuge9DPQhjdZ83h6y-CjBGFpDXztd1McI43zLanPAp1zoqSs-z1Og6RPybni4af18&oh=06_Q3_GAcLiTS_j5-Gw8Xl-urQUdmRCgCySUC7GrMxxc9ajJkfU&oe=6B24C88F",
-  "120252614153990272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=0f4eNyr-y_RqA1z2SK90kg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJgPAxLHSLQ5RoY6u7mq0veIfCpPAbRiULSX9CcmR-nSZB3ugOHHgIh6npqqA8Vbi8QaESd4TJHHA&_nc_enc=U80PEYX07vjOZRF8Ux0gsQmIujNDlHzeUa-VkR58RoUfdbWWgIg3BhpNNJP5lKOQ1RUbrRYPt6JU9-Kbjnu9BOmzYv-02aLuPPLSRSJVuEzj2Uc&oh=06_Q3_GAWYqmilVVc4elJibya4iefwQjW3nGwB1ICF1mDw-B-Gb&oe=6B249F52",
-  "120252614311940272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=uGtAXRxKFtUplzmM_h8W-A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJq_LNsG6booxjyWdQw6wm-JBCpbGlvV41Yhm-COTXRDO1f2j2ntiDCYZUF1RYAj6WYicoAdRgvKw&_nc_enc=U0HVFj5pNyt6yvmgB9ResNG8BGjvj8UaodrbEfGrh1iNNgBWqIOvePTElbszabKpWOGKlD1JUHIroD2Jq_2wwgBSrgc1jULJC6RU6nXYPcDV3Ms&oh=06_Q3_GAQIzRtMQwMh8rNJhzesCWlTgNGwfBSEy1PnLpivL4qoD&oe=6B24BCBB",
-  "120252565817230272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=7uoW7DzTjaiAOU_yvoFOcw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIqlZo4-_RY-wjueZxRjm4sFCw1F3Ip6jn_urHe2E0vSm49wDJlwmJMqsUN5AdIFZNg4MMAIQTX3g&_nc_enc=U4DGRJXZ-NL6obj8RhStsrLy3yXQDEdNGmeb2ztscqVN5U-hUh3x5yNHzSmRkvRMCnWux-7Ord8cit38K3k9n0smWCQuUENbbcKD74uipHGQGF4&oh=06_Q3_GAdgBWMKDO-qe4jUbZmDnQG_2AQ3ekQ1bP486suvJ3HQ6&oe=6B24B3D6",
-  "120252614266610272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=qmSVGDUn7NpSVNoJpkIOtQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ9SzjoPLnaIG8Oeh1OgdJaOUctLTPASNpk3XC893ztE-iGAvppcuUwajpxYc4YG22n7sUaF5TGoQ&_nc_enc=U8sBcqiD65h5ZqEO0kTrSLJ5ZBUdGshRm9HwJz1gv_8KyvMoe6FbHRIGMjPZQWqW_6Fl1ZJIC48oAD1ntQD60QAIG-ppXS6cefqNCpczX4auHy8&oh=06_Q3_GAXKx18kHSH2gCTH0TZaak_Vitb0ob2sSDtqmONg6ABor&oe=6B249B21",
-  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=102ZQopCTwtZLneGfLhtSg&_nc_tpa=Q5bMBQJLk17AbYuhwij9USfk7Om-qfOo7s74-2Ch1MB2SsYfsNICEILPVTmySdtwfkiLHwNvlYYBMHLshA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV62wlFmWaE2HJrXwOjVTsD1Ca9yo2AuCQz8DAACqSqrA&oe=6B28A1E4",
-  "120251842391040682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=Xei-bL8EJje8Jz1njUERGQ&_nc_tpa=Q5bMBQLN7YIxECHO3I3DoU_IayvxY1X6ex9pmAsGHCEBe181iB1T1II2PNa7qVrmyPCUxcreQgNBfAtlhQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWcQTpf64L1n6hu3WkH_NpyBQCzL5ARmr6XSs7cTKnEZg&oe=6B28B990",
-  "120251842414280682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=l_FA5cUwwGnMZVLZfhMdzw&_nc_tpa=Q5bMBQIkBIchasjBE4hvFkav0d2PZgZsXxbfg8KxMyxh6u5OLBesbDVNURvfqKck9wb6FVy7q3Aii5UT9w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWg5DLfiwwvFBQn0YELUSeKueuxRWhm9RXFRfWV9FVMZQ&oe=6B2898DD",
-  "120251842419820682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=tKUzvZlfjXJtVvJEmPg9rw&_nc_tpa=Q5bMBQLlWX1Ee-pT9gG5AV_Km__b_zPJrS2BWjZy_iQEkB3kCONOFpOKYfyYCXEJsWX20fxpeOtVSP1DBg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXfJQxqx3H-NUkorJHmaXpBZeBAo7fbmva7c977a_F1yg&oe=6B28B56C",
-  "120251842422120682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=LB1VhUAJSZwWRDk27m1pwQ&_nc_tpa=Q5bMBQIynmSJm4lOvkTmdN8wRO7M-eehTsYElYA6BE2UM8rzYfnLo2otVxNDX6sPfTDq6VV2lF490iloyQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQU5iWEfh563dJCE7wqX7QrOXzm23vcZ9oPJOKYXDKmEdA&oe=6B28C3E4",
-  "120251842427370682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=S1egc0eC6ir4KmU3jhMigQ&_nc_tpa=Q5bMBQIQdJIzyFJRQug21v8UP8y9hppJautV_QDpmWr2fqKZkePQCq32p9JbqtX1-gAmqePPv1MAy3Hgig&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVOZ2As2rnzS77ENQnFpZZQG-0kQLFpdlHWkUI_74T_ww&oe=6B28B86C",
-  "120251842486570682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=MySiABBpCdP_KOgVi9OsHQ&_nc_tpa=Q5bMBQJJM5K6QqxmbkB5N1RZg3NAHDnuJQO4So1TG_JxSfjXq6zKwxbxS10RSEAVui4eCCrXf4n4oRzgfw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVJ_mmuDBhUg_fOjxAosR7wuN2de6XeIlzfZ51CvCUhuQ&oe=6B28B56C",
-  "120251842486580682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=nKcu2JTPOTc6fnOV78unNw&_nc_tpa=Q5bMBQKHJ4sVBhmMsrrnMeeFA6PHagpGkmpDwNtFIF60Ts-2XeEIUMWpU4S_ivKQtl74MsiZEoptgDQitw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXJu9GsgXNiVxVyDtz4imace3dtbsuJiauOVP1lTmDfYQ&oe=6B28B86C",
-  "120251842486590682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=u8ziTx-kd-ET1lffjQ_emA&_nc_tpa=Q5bMBQLBl4e8fyvj-LUW9Ua3v2CJ4Pqph5QlIcKAK7GCA4IinyAaLBtnNipx_Rpk6WyLbSA57IWDvENWkg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXW3HLK37Rjs7Emf0h6aiOoOOGonrNdnZekoIQVIx5KCw&oe=6B28C3E4",
-  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=cWVD7w6gjjKVCrcMbiBZKA&_nc_tpa=Q5bMBQLsLw6FqMrajZQ7vDhMpFs7uHrWM45QNjjIOcM126UdhPrq-XSPmhZe3CzDdq0t1dnwCp_Yx3KF3g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXkLIYRZSFwQfU63ULbL1ApCm9I6meck9mAezSHsYzxPg&oe=6B28A8AE",
-  "120251842486610682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=g4EO4pgxcleSS_sSzKKMGg&_nc_tpa=Q5bMBQIRsM24GBhDao0j0smleK3xHEJE-pWKwvvXRDdVXZx7jGsCYXyrG9X93YGRs4-mS0tcw3vXpRezxw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV3EqiiH2SeoGeaItlCYaOHbJf1i9MqVVsupnYpOfquyw&oe=6B2898DD",
-  "120251947868090682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=0e6nHj0082kwNpnVQwzwIQ&_nc_tpa=Q5bMBQLJbQpm1cADeH2rTUN9WLx29f2ZxQhAVJDm7lg326skW4l-bliF_zThZJ6bZTw-0vMi7K1xp5v-HQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVFWiTH3xpazExt6gaMlfdT5cYqjtBWNZh1Xd3-4jTJlw&oe=6B28B56C",
-  "120251948038250682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=s2bPnp87Xf-uxM3Z64bEMg&_nc_tpa=Q5bMBQJYEZ2QvxNFuqx2YXlDxJOv6Mzk6SYY2Sie7EPfeVo-4YoUtXhTpRQmdp5Q4meL6urWc82JOb6WyQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUUTyTYXg1DMEx43Yoa8dtPnDtxivDRj0fD86G2QeFeMw&oe=6B28C3E4",
-  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=kP3V29RvPwbk52V-8piWhA&_nc_tpa=Q5bMBQJDlSguTDbVvYLE3QDMtcLv-qbMpkTkdUCzGMfWY1qVTf7G0XqCqlJhln5p2fEOo3TC7ga05y7hCw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVR_RuYGlfisiFsjtnUAM6lqRcOLKxCufXvGFWrrTTzvA&oe=6B28A1E4",
-  "120251948078080682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=0nh4X1KHAQTMmWuSIna6DA&_nc_tpa=Q5bMBQIdF7LxbXcdB3n3H-QUd8qyW8D1POzMo2GKritOkZkGpcBEwdyZk1mMlxLJoeHR9URYwQvbWIGiaw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX9lAVkzNAZmOj_2929dT09Gl_woAdSGRW6B6G0xSNstA&oe=6B2898DD",
-  "120251948064680682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=lAePfp0d-G6kh7WyyWce6A&_nc_tpa=Q5bMBQJPzOUvIslsvA3ak_zXKMl94og_1riVCM4vTekiL_tbYnqPIDFsMEvb06-MxQka8GF0T8KZaZ3mRw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXDwxkejTd5vaJNVaNVrrdU3z3WAlcb8e2xqU936OpDiA&oe=6B28B990",
-  "120252127111650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=JhWGf635NlHZQnvNq5_xwA&_nc_tpa=Q5bMBQLLgzgb1keG7263F-DRtCEOS9GDv2ZbNFnGIbvrYWDbEwNvtGv4pA40BF3VS3-y2v6uVQOEW743Mw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWc1gJonH5IJ9V3rfAjVGsOcd4N_80KiyoD8pihjP6QXQ&oe=6B28B990",
-  "120252127111670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=Yl6Uem95i-FkWMI9dq44nQ&_nc_tpa=Q5bMBQLJ_9Cqf34A8Ci6W1bmd9jJIfwUwfBd2dJpVGoGWiyi-C9-aHrjFcYDaI9S288zj4vSzAbm0jJE6w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQU48hdX8qvmwhTAomlUJjV2x1Tqp0J-fd_wl0OAsNeJQA&oe=6B28A8AE",
-  "120252127111680682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=X6mTx_OgX7egpxAL8FLdnA&_nc_tpa=Q5bMBQKoTaCBNRnlmg9-a5Do7m5se1I9Yody6Q71rILErwavrC8D1mjICyTWa5iAIjBLZ08LS1k270wqnA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX8Pjyd9x5TQbAny2OB-uhJCFSy_b5y5m7jE4LVANmh7g&oe=6B28C3E4",
-  "120252127111690682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=NLBLRWRlpwNDVAzZSYgSGA&_nc_tpa=Q5bMBQK1O3fg4-CEAlr6APNEa125kzfayi-VRAW08ha_M89Czs2vsijKkTYT_tLogR45f3kk4FvqyT3eQw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVzLU0Wb4OVlV2WaYQTeCFIe9o5PF9Ko9PL_5hNF9H7dw&oe=6B2898DD",
-  "120252127111700682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=786icrsMFH93jxAd18Onyw&_nc_tpa=Q5bMBQJlGwWbt45w5mRHptJpZ1OIwdcmxSl9d87WEX6yGmlJwlKCpnt0mQQwhxc--aIbnRwLCehOot4Zpg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXPFG2gaMbb9dTAikwkLHU17YH_yXOxHa9htqDYWWfI7Q&oe=6B28B86C",
-  "120252127412860682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=s1ZjRMVXtBDRwxiJvtpSzg&_nc_tpa=Q5bMBQJNuqu7diTXk-vbmhtuaedSsYlBcVx6u7ukmLM-9OSCmsKtpfp2DKyf8mBgZ4mKPj5lrBZwgzqEfg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVGnt7YeaTH07q4YUWRnOi2FzqwCt96BldVAkTwe_GiIw&oe=6B28A1E4",
-  "120252127412870682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=yyv-X3aQo6mBtbDR2rSIaw&_nc_tpa=Q5bMBQIA-wVoisz34xjj7WC8-bxOspnJjpUMiC6O-ErQ4krf5lfUG0Hl59bV7ormNM5e34SgeiP8qtu_6Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX9QCUjlVhXDzc1jAHxEQUyB3gGr-cvHBbbPBw0CR_4QA&oe=6B28B86C",
-  "120252127412880682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=QpBe6zP7RjupGVU_bwjb8A&_nc_tpa=Q5bMBQIkpRaj9VaEan2lbpV-E0X99jcpqa2b9An2WhKIUrifKLF12xhAt--1BaXG5z-plTnRg0AHqxwjBg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUB_jVMDm349qKHZ9tjNn2GxHSRh-46-rNj-LSP_kqQuA&oe=6B2898DD",
-  "120252127412920682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=eUjs9AgMBFPPjDkITvREpQ&_nc_tpa=Q5bMBQIVGYcbe9W-MkqXBkOgt9_6lFtkpH_daeDL_WixWX2HrJv6xbX5VwMT06tZCCjlSQ-iR4QV5p87RA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUUfLn4pruLwEl3fZdHXgo2QfW3BJIeAcXL65CbtDRFSg&oe=6B28C3E4",
-  "120252127447650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=TGdjRyXYzmCZLWlkMjsfjg&_nc_tpa=Q5bMBQISJBMNH5onRTPE3mE7EIw3eaV3nOm18Lm-rHlxeub7nOVxltCVzyjovOt91ItYYpihwXMUt8ARfg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVW99ajd6VwLW9fvtIztTEMSfepAPSF6hS2U3-ulqXqcw&oe=6B28B990",
-  "120252127447660682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=Xvvd3PgeAfSbe2FeJL18Xw&_nc_tpa=Q5bMBQImVJFveNkqrKY9hMj8XElvKENCMfYBuu_GKTRY3jqhHq-A3ODLAXE4y2-lYbSWL02LLohC97O53g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUONpncQgXyAgkM17g-6RSoMiioA30Zu-ThE9aK5ZIt4Q&oe=6B28C3E4",
-  "120252127447670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=r8MPTLZN4C4b64Huz3dSTw&_nc_tpa=Q5bMBQJfoyhrW9GtcgtO1fZvp4ba80RlhdtB3ah7stRvHRyE0Mruo9FATMmRiflDpM4cP1VPqkDpS-i8rQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUxJ0_dPD3xZCIJEOJLEkIGnGmm4nCm5dmUmkABocqhYg&oe=6B28A1E4"
+  "120251600142610272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=TYT-mwABimsQ7kNvwHJUVNe&_nc_oc=Adpa62xy1YV3PwY0b7AQiOtZHqYhtqm4d1vWlV83RSPyyC6zZ_syxgs_HjabU8jtJEM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=GFKTH7ek3YaCxTIr7Ss-CA&_nc_tpa=Q5bMBQLI2LCWZkJUKb-T7H_ULi2jcvZqW2gWjksorl9nAoOuWHUY0sW0_8WcXU8nLVQvTje3JfzcePHUMw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXMN4pV6XvqPxo6MsBwZTlHpHgxHHRywhm0Dk5poww0RQ&oe=6B28990D",
+  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=XAPh9Q7MOUMQ7kNvwH_8vRw&_nc_oc=AdosQph3Q_9J7kJDjIOOJUitA53NsSbCsIjKdndb9Yz6_IUnFdwEcOqOaUSa_znELgI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6uaqMm9SOay1G4ETUl-Qqg&_nc_tpa=Q5bMBQJnx3nt9GIfQjtGDLXAONoGHUgz-ZvM7o1M7tZABAjpTvS_sHAO4pMhhwOF5vMXFxkXffq-o2uqeg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXEY54axDY96qEmwT2QmgkO36ATkJn7A0FVRql9TdraAw&oe=6B28A0DE",
+  "120251600142630272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hn6U7m3H3cQQ7kNvwHs20RD&_nc_oc=Adpy5Y_9e2IJJ97D4Unp7cK4yvmqm-R5Nta-2FqmNTUzZZcDKEMUqfLD-CNLNz7Ucv4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=rvGAq3nvS5bIYewRQiJbkA&_nc_tpa=Q5bMBQIscs4-ecBmNBz2t5KT85_2HoExXlnahlZ7RiBI_C-Le0uRJpWgbWKugaJ33sFCM8nQmqTTMn1wDw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWUKxzMX5Bh8KX5K5iVmnvbMoa0hEqysMBYqwFDjPiIWw&oe=6B2895BE",
+  "120251600142640272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=u08njbJvc7QQ7kNvwETbAHk&_nc_oc=AdrDJDr5Sa9mcEdWzTrSVdtmdUl_vDCIN7jD4pY-zzmurvpa3Y8ycVm5Bqcx6E2N4Ew&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=_0t_YriUyx5dBE1B9ksyEQ&_nc_tpa=Q5bMBQKoCTSXwaqXoul029QC2BWxlEsI3GPc1kFCj9oZBMDXRpwsxtdftAKbmpAEHaNESSaM8bURbVXciQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUCuU2K1yNeugL2bNDXNuzIw8-F7iL4nVJFrkRpPB7vXg&oe=6B28AE82",
+  "120251600142650272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=iV4uMJdDamIQ7kNvwEg7g5s&_nc_oc=AdrH3ayk3D9PrqlN_0_F3a1jGOKez6um6Q6F1mYYHopBzPqe4HhBzVJqnErAtEp8tnM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=UVxy5DcCGimBxo7ggB26-A&_nc_tpa=Q5bMBQI9NCdjYz7Tj4Q4iVZtOxetv-8R4zmLYStSZvjmqVwAQJk1JOQi4YUi5qTTDdtJGWyPMk9PG3nheA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUEpX1jRA6ffqoa5W0rWZ9P4EcnqR39al3SZbH43PmNgQ&oe=6B28987C",
+  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=N7CFe9q-AdMLvGHJ_q30lw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIk5MVJdm-iDYxLerClxzWyI4R6E9GH43f3o7nsSSICVI-VP-5pfjWFqCovWayurRkwUud-bnw0Gw&_nc_enc=U2gIfNpnpS5ZNTpBcgCWg7qPRd0avBCGBnXKvzBWxcuQueI8w7CtVtD1I-g9crfUTshg393vYrgt9G47oV8NdOncKL7qK9l4-iM4dJnhZoa9yvs&oh=06_Q3_GAZtLDVW0mOJacClh7sU3Z6Oqeb7mx4JGF1vKcpzjl0XC&oe=6B24CF3B",
+  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=2V66s-6VzevDZVLQcaciUg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKy8XHIb9_yTropic_iocYymR2VOWfU5n5LME1uJ_ORH0ZoCugkzW7PH38KXEUVLVcEAaTvbOk7Jg&_nc_enc=UxkvZppEzRLu0AmTz2jwElv9-Dh2rzPdrZC-KRxTDpeg-BuC39f_8TMfkqLWsm1tjIRTFXAGlgbw9O44L10AwBylerGJZb1JDyMbacVYwvgBMCg&oh=06_Q3_GATq33RJoEw3dq2zuHQk4Fq0K2Yc_nc0R55rrx2bzElZ-&oe=6B24C512",
+  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=wKeHvl2453h9UwEMtJwhrQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ55vLxJISQgudOVzx1kp7g2OoIOe9LX1-KiBNLv_oeqy59UjcrARHdA5xp2Hj7H_dVNIiCjTvNNw&_nc_enc=Uw4jWsDuPJu62uU8AQ5MOfXZe56p4fwMVapRjYxzWNoLsO6-N8yXPJdj18uzYSTAB5HfTPf2AaKYZg-_i7E-ZST5blxUUI-M3X5V2kXd5Q7rbxE&oh=06_Q3_GAVaLcR85nnY6D2nsAot2dfX6I2sW2yN5b-tzE-tfykpE&oe=6B24B4C5",
+  "120252565817210272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=u8S8NPbtDUY9-AXSRN8d8w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIjP2-eNqoaKNcQ5X-3Xohc2LZ4w1FCtf3t33O9SZu520n0j3T8uvmdwaP72Eeopw6tGwhM_fWYTg&_nc_enc=U6ln2ziqjD1VUmXf2mx97m-wJOYmvmhXuQU2if_TpLOUMyn5xb_lYyhNWx3dTDDsSGzvITeosdA1KdI3rqOyL9C7eAIv6KsvFJWciKzZQ6dOfMg&oh=06_Q3_GAS8W6kn6S1CRyxpc-7a-aEjs_CO5T5BkVUAqg1sDwYGq&oe=6B24BA7F",
+  "120252565817220272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=T9iZHYuTnskQ3f6xXEmR4w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJWpxLr5rQcX2h-_kZhroxcOs2wGuGf8Wr5tJYPw-_iC_iN_oOuk2ukvedHwAZZhrFzUxWFkpu-3Q&_nc_enc=Uy7fdp2wBqOb14ZVfr4f1YGzTzXwNXpe5buPvAHLptXiI7nKZPbOWbRr7H1cqSr2gURYh1RWXQCSElXCAlMdIfVQyX6Na6osbolbtgftdhySXvk&oh=06_Q3_GAdn4c1O3leEOqrcN2-Aa6dnl4aOxzj7ngv-HXmJOWeAc&oe=6B24BCC1",
+  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=AGZgULzK8hOeL6QZq8bu7Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIgVchwEk7k22tmdeDO22Wkfg1o7A8JolFcfWQoxjz9b-6Tfn4Kcs1oMhLpWPxGLoBf20D7xosgaw&_nc_enc=UxO5Lv_N8gN9uHKF_m8X679sa8Gghqo5dMDqRCaROm7EQgLO6YAG9cc2dwk7rE-eTT8HsaldA4PCIpORQILzcwwSP-Qs96S18_zRBQJ2p1D1axc&oh=06_Q3_GAay-1BTD7qwOsDgMW4o-e9cC5-fFrQhLkanFHpQ_xKGB&oe=6B24A99A",
+  "120252611911620272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=vUXfWi8saFbayApPrNoZyw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKDWMa9bDIOsLHnw9sXPCy28Fhzzza6w0cwo5kV8JNVZl-f4JeaIRaCv6cEKqN9a8hhyIUu6pHgRA&_nc_enc=U-BOT8YJ6Igl7bnkXfWoDozkFNgKtsTAYbUzyhAmAUs6rU96_0oMXgUPWJmhgUy6yxtI_QgmCf3WE2qhCPGBvA5xDRAZWbqrYQwjsWsFOOG3fCE&oh=06_Q3_GAf3ubv8dvzSFp1AbH5Kpf4q_2mraLOpu5CxgYrYczB14&oe=6B24C1DB",
+  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=fDcrwIRwXdFv5_IcnoSG5w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKpsVX988cIk_8VnvDn1ko_TfU5LTKp27yU33nQfDjbQm3XXEv2rA6y0kTN0Wj9Ftl3qOiqvXd5Hg&_nc_enc=U3AtZa7jj8Y4_ABIMZN--4YxbQqoEdT02usak-0Yxe3V6Z2w19GrJtfnv4aCfr3mvL5geFsh_AMHAZWS2P_z1hz9XHYWRUHLDFHcQQOknYjGX0Y&oh=06_Q3_GAdiZC0T2xETe4wYCrQ24wqljhmP0lLXOOvkR-MpsZVgz&oe=6B24C88F",
+  "120252614153990272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=zUxxSy8W3Cdg8csfcFbVkQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLAEpWQjGGyI61XHB24XaWqFHEUs56QFqKYPc4mwamZGTlUfZnTeEHJS5Pejd1z8Nd2ATto-11MOw&_nc_enc=UxoQHO18eKPvBs4t0r7Hy3ePM3snAh45Dr58-WTDPFllh16D8syA13q1xi4Z2kNaSwF-YKovIFrOD-eiJJi-0ACFDvAWKGKcFS5hIoCBkty7G0U&oh=06_Q3_GAdQoyvuKc9Q029mJMUpd4ZPT3bveRuvH5jz9yFfC8pnB&oe=6B24D792",
+  "120252614311940272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=To-_1S6GZwdXQCTNGFlTAQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIfDCQjw52oWvNkfWBrcOSJkz0WoB8y3Ropa-3_DI6tHoOUe_sVSyjzpL7C9vEkmdDEnC_iByj-dA&_nc_enc=U1gL2M4FMwYIzoPgB8iM7J1ICkPraFdCwZlfJdNv_zsS7y1cJ-HZ1CQdA4-agUqpJJVonFQVT1lZXUOXsLxc0VG2cAaiJTmHo5pQuDmg6vX4hOE&oh=06_Q3_GATdZ-wVUG-hYLd7_hm_RiJ3c_BMuEAoa-bsuFmJSJJh3&oe=6B24BCBB",
+  "120252565817230272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=hwl43ZBirMyZckLpBgEg7g&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJHbk2tfSTkZeB4ND1nf3vHX-N_xXzqKUCLkQ-7P_ydl-CoI0B7Ct786C6pQ17ZXHWjZASEV4l0_g&_nc_enc=UyyAlJk8TX3MyovQFOjcWOwEU7Nu45Lxv5bsHU4AI4lH3falbehJskzlZiV71tNTxsvikmaOkRoJLrBLNaRdxvsthzAvvAXMruEZtRQizRm0_zE&oh=06_Q3_GATVYVvNbqPOKCA0BR7fcvqEcPNEiJrzvsdqKDadkuYpM&oe=6B24B3D6",
+  "120252614266610272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=JKJvxTtTfyD8NkOu8N49_Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLGvevacBK6otOQFYj3KHsk88HYUqK_m6uhP9U6stwc_t_ZLpkSS_yRJLkJpJ7uIcsfBuPGDe6R8A&_nc_enc=U-X2MhuO9SuaMgElP3nWgT_0nkwl2pSoZqe6thg9XAezcbBPykAM51daCiHTbmNWz0aNZpZ-CRTsgaAA19Y-tRU1QAjyLA3AhgxmznjSFzanh80&oh=06_Q3_GAYdGQjZ5SQO_y345TtIPdEGNxSxXbJiVf4XB3c0EdsvX&oe=6B24D361",
+  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=bvUSLw6c4_ycf_e4anBQkg&_nc_tpa=Q5bMBQLoVYJTtrlVLWIQwk8wxphEdibHJonn4MCkUBJEmvmP3WE2khrFbpghWt8SEw_jl3l9FkkPR64vwA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWNMCoiA_cToSyWGmr9snAkszHj9x_IwzzRmUnca0j4qA&oe=6B28A1E4",
+  "120251842391040682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=YzznhSyF_AgZoMGcrLpEhA&_nc_tpa=Q5bMBQLpOZ9NjNRhpDUK2nkZcTXe3_EkA2U8B4LSn68MGgkFLpM5IsqMdJ1pg-IKL1ojpZ9_ZT6wzABZpw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUYU2dMhtCc3QbwvpvpzVk-DLnP0J4t-QwZVgu2YWN6Nw&oe=6B28B990",
+  "120251842414280682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=-yi7jHXrdzsYMZ37icXdGg&_nc_tpa=Q5bMBQIf-YTO5e4sAYuu4-tpFMnQpWf2TJFnkXoXVjXrzuta-eImP7rNvjbrIGFAIPGoESUGXVBVdM1Tdg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUHdxQmCWJlMnl7-tvd7cVUhRsY46LdF92F-mPFGWiFqw&oe=6B2898DD",
+  "120251842419820682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=sF4auUguqemyrpcm-Ac_Dg&_nc_tpa=Q5bMBQLo2M-CU-EyYbI_nz4onUIMicirhDJL1PLZ-zZTuHnnp0R7QslE3q-cf-5N0v-K1Pxzns9SFwtOxg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUlKmE_OZ3hpWmRJKrumT1RpFywNU08IKAdtyxwm706Ew&oe=6B28B56C",
+  "120251842422120682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=HqM8teWH1uRjJEg-d99a1Q&_nc_tpa=Q5bMBQL7Dx6EYTL3LfLksSopYZURiC3uhJ90qdYhBzRlvnoAOwraRKuIc9H-kU_EJQGSEYuX4qI-xJ817g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXtJ5iORkjrK1a0q8SR1_Sb1y_dMArP9Y7FG7RFPRlTug&oe=6B28C3E4",
+  "120251842427370682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=7ndVUJDfHzO5h4P6B_hwog&_nc_tpa=Q5bMBQI3UK206NAsPzLYq8lQc8oYjE7tMTW2dEAkxb2bNOhpuHPLBSScPPx4PCYgIRWaWQCRaXYWiLJ3yg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWHmxFprJsojQWKeyJxcX1W0ORLcqDIJlPoHN8taniw9Q&oe=6B28B86C",
+  "120251842486570682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6HCU6xDFJXOZdRRNViM3og&_nc_tpa=Q5bMBQKwXxqngaalfCkEBrFD5k7OgQBQdD94y0xMEfZ7QClSHdQIGQOrI-DwQUEVNEesPbp6Jqz0_t4Hyg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVWCTWadobg_3daio50I0KBsfbcr6GwcnC6pVeOL4dwPQ&oe=6B28B56C",
+  "120251842486580682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=_DDoDfwXM45ZXIiQcZiRdg&_nc_tpa=Q5bMBQIqSBOFsWCbgF369zcFA5MDfZVEB4G1S5Zq9cd-u8kTBMkJd5dDv42Xa4LD0f8ooLqew22XLgkgwg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUQE0myNmuCxCo6JPuxwmQ2zC3RgAR5NoqW_-hvlWsLlA&oe=6B28B86C",
+  "120251842486590682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=PgIZXIVLp4NQCj0RFeQMzQ&_nc_tpa=Q5bMBQLs9OKOT2RSJVTWEEiN8cSz8SLMwoEhxp1bUbthG2DE2I-8W8Ktt6rSWQ6H-cnvHiV9ueVCogNpDw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUwalN-WALL8za7turu0AN0GmKQALNXwSJNWMwhvjWUYQ&oe=6B28C3E4",
+  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=YZhdhXu4nq8WzNaeI0gnsQ&_nc_tpa=Q5bMBQLfX7pzGIQTEQ4aRAewH6g8vcEHjjaXcd3naZrchpgPQfx9OEnbmAULt70qWuh60PvjIGQZS6Uslg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUMdnB39aeyJ0HFOr6hgRcHWAWAovBNekK5R1ibeJgk0g&oe=6B28A8AE",
+  "120251842486610682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=lXO6si_TAq6KZNr6d8OxaQ&_nc_tpa=Q5bMBQKq02JlhRMx4l29W4iQ-XbkC11SvzazTRhy8OT8nIPBXe8Jrc0MSCCZ_pcnp84ydAJdEgAawn_YPw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQURQiSaHApw4jD9YPYXYjvt5c7Rx3WdNCQsjsmtPu6Enw&oe=6B2898DD",
+  "120251947868090682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=TT5jcR8ieZDg2kSzVcIRww&_nc_tpa=Q5bMBQL7S5fEpK9CsnW1rc-pXrR8B-kOBaMUKv2nZDCtKI0avgWtZeGuRtxm5LL3AxLTFQP1n60K5zJpEQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVSwJIyG0_25UcAZhOoYhVNFGm0OtGoBNiMsR8CGRT9Xg&oe=6B28B56C",
+  "120251948038250682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=ACRGq-ciMG4_IWS6btpR-Q&_nc_tpa=Q5bMBQJmwyC7uPAAvocLCYQ1cRrHndjB1QNeBtj0klxZkku1137PQvUBT83yWLgUvGMlPpNrHArN7m1VBA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWj3kGeAofHLW5sXONJK9PYyOwjaaXjocl8oj_ggXGA2A&oe=6B28C3E4",
+  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=X2_WK1oDuQq91hV_y0GjdA&_nc_tpa=Q5bMBQLbhh1bxI-HBaZmrXaLykCvBzcZECJrHdgnVZeUFAgzYBsiabB9Z2AGNtpzleJ3LX1y1eiCmGEkAA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV987tI2NG6xjV0DZPkghNAcyzE6Q2SbC2FeSDIKjhFjQ&oe=6B28A1E4",
+  "120251948078080682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=iJWSAUCtSlyjRfmRex3T5w&_nc_tpa=Q5bMBQI31c17kc-9K5icD8muFlnSXY5pPm81sxSd-mtpMWELdWIUwAa6OdEx57RgvOXmVggAFMAZAvZJ8g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWDDRlASfyJX5-VRFS_KuRJZWf9t79q012hcizgF1IvWQ&oe=6B2898DD",
+  "120251948064680682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=b73Y0t9mQz1ivgIuAcBitA&_nc_tpa=Q5bMBQKB2luZSlCmL4Dhl0ffdR72KUxSZOAIgGqu0198rZKiLP9C7VsOH3-CRzG0F8Ajvwe-B-LvZNg-0Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWz4OOng_1UPS10OGTtd745_mYavjCEjaVClY7f1FxmKA&oe=6B28B990",
+  "120252127111650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=hLH4J1TwuzIoxwkzx89ZTA&_nc_tpa=Q5bMBQKGSM6WQUlL8SgJi6fbs8paamK0keBD0bSWoTJBw8FgCdDRT2s1j3FJxSyNhF4LA8nh4_UrLGhb6g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWPNi-Tq6ktVB1TIYeMWTm_c2eJZjdKCOzjcnP43AypdQ&oe=6B28B990",
+  "120252127111670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=Gn90pBbiB5qmabsbxNyyzw&_nc_tpa=Q5bMBQKMpOihzdzfk8N8bf_ys51O-3nuNlRcI00TiVHmKOm5AlaJUcwK0Ppcj2GG4cY_VI4ahhrcm3iU9w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVcKRa4sJFCh5U0flSS906DQ6hIXN05zlnM59Jh-sk1EQ&oe=6B28A8AE",
+  "120252127111680682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=h_Iwsgi5LqB5w7QLsVIstw&_nc_tpa=Q5bMBQI0kKORUrRFM50ehdXX87WVN2wM9kgK9FaWV0vGNU3QPlo0Jn6CvW5DBW6lgZR0DplNibYXuXV2hQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWAWsk7pAvedpg5HNGdXi23lOb6OFmZxmSqGe_ZokQjRg&oe=6B28C3E4",
+  "120252127111690682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=v7tIWIRoj3_NMyGuPQYD-Q&_nc_tpa=Q5bMBQIOcbF9CSti7YllBdoghjE5CI3jfk8LZxJoOVx-vIPFFSCjRvBT5QdLXcE7pypukG6eT4GNmupFVg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWI9VQOFbrnTykjlnS-G2Pz0GT6tBkJrk-Ohf4oa7NJXg&oe=6B2898DD",
+  "120252127111700682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=LY7HSpPdF-G8IDBp3sIlfQ&_nc_tpa=Q5bMBQIjoYmNR5yajK5TVsJIPrVsiYCIr5hHZxkBlybHjFsXpO3uggdpn4Ub3asSrk4kBcL0XpXqiA5btA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXm_DSta8zh5gdUr0AP-v9Yhvut-2Zx1FZUz4NcQWK-tA&oe=6B28B86C",
+  "120252127412860682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=kT_Scqpix4PxqnN5hkAFNg&_nc_tpa=Q5bMBQJ9PxxXWms-G_djsY1ybun-ZP4AA6ipcWoHmQLQoC9VE7zeQZ13J-EZ-LR3Fb8nvBF48nYvw5ptUg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUIm_VqOny34rt7X7Qkhv-cltcV7frT61SlhPKEDPT-ew&oe=6B28A1E4",
+  "120252127412870682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=NLdwze94d0kcS4UGEUqkNw&_nc_tpa=Q5bMBQLvEOF3pHRuV5X_NpwFgsL7lK3iLhh_dyqyZ4iXgs2vuc-LUpsQvKcKD1u3SsOg3Me03R8m-nUnZg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWjN_noS1IvTCRqEGnkUpPJZDsS0isPkmz-TNIsZoqGhA&oe=6B28B86C",
+  "120252127412880682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=lQdppIdQx08OGsOHaJJV4w&_nc_tpa=Q5bMBQISLuNaPIh-u3d56rrv49PzUD-Oq9QZFybZpYqgRIzh0kF6znFxzr6bA9u4ymx5GfggsnKN4uc_fg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVHoWvgteDH-nu_8cltNVFKoV5BehENAeSStPyYqjgGew&oe=6B2898DD",
+  "120252127412920682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=K2XwJQj-N8wo5qfckvZVaA&_nc_tpa=Q5bMBQKDmezoudkFzWMp56YpmSSTrAk6OvzQb4b7dSka2r_oVGBN0uBXVmwp4yCE21ATp3PxoPuwafOCUA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXkWSoQXrRGbkA03t8edvuEk6OcAH2mHFyh_TZ3AYbWQA&oe=6B28C3E4",
+  "120252127447650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=UqjLHAxIEIy28Ac3ySD6gw&_nc_tpa=Q5bMBQKt7Yq2uArkw-LSEBzXpwHbY8nGxvindRhTvRmxDrwX7DVkGdfWJPp9qcYqxUH_Sls-vL6CcQ2o_A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX_qS8Zdq_INm_0pvYPcsRKtXDPWEkYfNW1qOuyjyusIQ&oe=6B28B990",
+  "120252127447660682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=NqSqbVFph5jM7tiCFxySzw&_nc_tpa=Q5bMBQJoj0DyApCFuc1lMhMe1T4X_YDG8q-_oLmsvEa6HZoc0qlaPZB1xzx47Lj7xRqlWjB0osBNMeEjCA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX34Xtn1O3OHybyZ5deLaA5-vGgjz3a0dyYiHEVZQEEEQ&oe=6B28C3E4",
+  "120252127447670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=ibAXTjlnjwRHzF6S8EppNw&_nc_tpa=Q5bMBQIrsOm4uGOi2d5cCJN60QrWVq_w6aXscfzJoJyPpkdjLNhrdsdKZg9V7oqnJCrv7ZgzBbppEPYcKg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWHoQlEjrYZUqIElOguy1fhcSQIeI-zlhi9CCEuuxpPdA&oe=6B28A1E4"
  },
  "meta_geo": [
   {
@@ -71536,15 +72071,15 @@
  ],
  "clarity": {
   "num_days": 3,
-  "sessions": 335,
+  "sessions": 339,
   "bot_sessions": 1,
-  "distinct_users": 315,
-  "pages_per_session": 2.05,
+  "distinct_users": 318,
+  "pages_per_session": 2.06,
   "total_time_min": 153,
   "active_time_min": 59,
-  "avg_scroll_depth": 95.5,
+  "avg_scroll_depth": 95.6,
   "dead_clicks": {
-   "sessions_pct": 8.96,
+   "sessions_pct": 8.85,
    "count": 105,
    "pages": 40
   },
@@ -71580,7 +72115,7 @@
    },
    {
     "url": "https://futures.scope360.io/settings/plans",
-    "visits": 58
+    "visits": 61
    },
    {
     "url": "https://futures.scope360.io/journal",
@@ -71588,19 +72123,19 @@
    },
    {
     "url": "https://futures.scope360.io/dashboard",
-    "visits": 37
+    "visits": 39
    },
    {
     "url": "https://futures.scope360.io/okx-referral-plan",
-    "visits": 27
+    "visits": 28
    },
    {
     "url": "https://futures.scope360.io/settings/billing",
-    "visits": 27
+    "visits": 28
    },
    {
     "url": "https://futures.scope360.io/settings/profile",
-    "visits": 25
+    "visits": 26
    },
    {
     "url": "https://futures.scope360.io/settings/connection-manager",
@@ -71618,7 +72153,7 @@
   "by_device": [
    {
     "name": "PC",
-    "sessions": 252
+    "sessions": 256
    },
    {
     "name": "Mobile",
@@ -71979,12 +72514,12 @@
   },
   {
    "date": "2026-12-16",
-   "sessions": 335,
-   "distinct_users": 315,
-   "avg_scroll_depth": 95.5,
+   "sessions": 339,
+   "distinct_users": 318,
+   "avg_scroll_depth": 95.6,
    "active_time_min": 59,
    "dead_clicks": 105,
-   "dead_clicks_pct": 8.96,
+   "dead_clicks_pct": 8.85,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "quick_backs": 0,
@@ -72018,9 +72553,9 @@
   {
    "url": "https://futures.scope360.io/settings/billing",
    "path": "settings/billing",
-   "sessions": 27,
+   "sessions": 28,
    "dead_clicks": 14,
-   "dead_clicks_pct": 18.52,
+   "dead_clicks_pct": 17.86,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72029,9 +72564,9 @@
   {
    "url": "https://futures.scope360.io/settings/plans",
    "path": "settings/plans",
-   "sessions": 58,
+   "sessions": 61,
    "dead_clicks": 11,
-   "dead_clicks_pct": 6.9,
+   "dead_clicks_pct": 6.56,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72040,9 +72575,9 @@
   {
    "url": "https://futures.scope360.io/settings/profile",
    "path": "settings/profile",
-   "sessions": 25,
+   "sessions": 26,
    "dead_clicks": 8,
-   "dead_clicks_pct": 8,
+   "dead_clicks_pct": 7.69,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72093,11 +72628,11 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/connect-account?source=okx-referral&redirect=/journal",
-   "path": "connect-account?source=okx-referral&redirect=/journal",
-   "sessions": 6,
+   "url": "https://futures.scope360.io/settings/journal",
+   "path": "settings/journal",
+   "sessions": 20,
    "dead_clicks": 2,
-   "dead_clicks_pct": 33.33,
+   "dead_clicks_pct": 5,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72115,11 +72650,11 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/settings/journal",
-   "path": "settings/journal",
-   "sessions": 20,
+   "url": "https://futures.scope360.io/connect-account?source=okx-referral&redirect=/journal",
+   "path": "connect-account?source=okx-referral&redirect=/journal",
+   "sessions": 6,
    "dead_clicks": 2,
-   "dead_clicks_pct": 5,
+   "dead_clicks_pct": 33.33,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
