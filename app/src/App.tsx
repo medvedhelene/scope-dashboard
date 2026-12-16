@@ -392,7 +392,7 @@ function CohortTable({ range, cohorts }: { range: Range; cohorts: Row[] }) {
 }
 
 // ---------- приложение ----------
-export default function App() {
+function JournalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
   const [D, setD] = useState<Row>(DATA as Row)
   const [updatedAt, setUpdatedAt] = useState<Date | null>(null)
   const [refreshing, setRefreshing] = useState(false)
@@ -1003,7 +1003,10 @@ export default function App() {
         </nav>
         <div className="min-w-0 flex-1 text-[15px]">
         <header className="flex flex-wrap items-start justify-between gap-x-6 gap-y-3">
-          <h1 className="text-[26px] font-semibold text-balance">Scope360 — аналитика продукта и продаж</h1>
+          <div>
+            <ProductSwitch current="journal" onSwitch={onSwitch} />
+            <h1 className="mt-3 text-[26px] font-semibold text-balance">Scope360 Journal — аналитика продукта и продаж</h1>
+          </div>
           <div className="flex flex-col items-end gap-1 pt-1.5">
             <button type="button" onClick={refresh} disabled={refreshing}
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-1.5 text-[13px] text-foreground transition-colors hover:bg-accent disabled:opacity-60">
@@ -2283,4 +2286,85 @@ export default function App() {
       </div>
     </div>
   )
+}
+
+// ---------- выбор продукта ----------
+type Product = 'journal' | 'terminal'
+const PRODUCTS: Array<{ id: Product; name: string; hint: string }> = [
+  { id: 'journal', name: 'Scope360 Journal', hint: 'Торговый журнал: регистрации, подписки, оплаты, реклама, А/В-тесты' },
+  { id: 'terminal', name: 'Scope360 Terminal', hint: 'Торговый терминал: подключается — данные появятся здесь' },
+]
+const PRODUCT_KEY = 'scope360.product'
+const readProduct = (): Product | null => {
+  try { const v = sessionStorage.getItem(PRODUCT_KEY); return v === 'journal' || v === 'terminal' ? v : null } catch { return null }
+}
+
+function ProductSwitch({ current, onSwitch }: { current: Product; onSwitch: (p: Product) => void }) {
+  return (
+    <div className="inline-flex rounded-lg border border-border p-0.5 text-[13px]" role="tablist" aria-label="Продукт">
+      {PRODUCTS.map(p => (
+        <button key={p.id} type="button" role="tab" aria-selected={current === p.id} onClick={() => onSwitch(p.id)}
+          className={'rounded-md px-3 py-1.5 transition-colors ' +
+            (current === p.id ? 'bg-primary font-medium text-primary-foreground' : 'text-muted-foreground hover:text-foreground')}>
+          {p.name.replace('Scope360 ', '')}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+function ProductPicker({ onPick }: { onPick: (p: Product) => void }) {
+  return (
+    <div className="min-h-dvh bg-background text-foreground">
+      <div className="mx-auto flex min-h-dvh max-w-[860px] flex-col justify-center px-6 py-12">
+        <h1 className="text-[28px] font-semibold text-balance">Scope360 — аналитика</h1>
+        <p className="mt-2 text-[15px] text-muted-foreground">Выберите продукт, по которому хотите смотреть данные.</p>
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+          {PRODUCTS.map(p => (
+            <button key={p.id} type="button" onClick={() => onPick(p.id)}
+              className="rounded-2xl border border-border bg-card p-6 text-left transition-colors hover:border-primary hover:bg-accent">
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-[20px] font-semibold">{p.name}</span>
+                {p.id === 'terminal' && <span className="rounded-full bg-amber-500/10 px-2 py-0.5 text-[10.5px] font-semibold text-amber-500">подключаем</span>}
+              </div>
+              <p className="mt-3 text-[13.5px] text-muted-foreground">{p.hint}</p>
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
+  return (
+    <div className="min-h-dvh bg-background text-foreground">
+      <div className="mx-auto max-w-[1400px] px-6 pb-16 pt-8">
+        <ProductSwitch current="terminal" onSwitch={onSwitch} />
+        <h1 className="mt-3 text-[26px] font-semibold text-balance">Scope360 Terminal — аналитика продукта и продаж</h1>
+        <div className="mt-6 rounded-2xl border border-border bg-card p-8 text-center">
+          <div className="text-[18px] font-semibold">Данные Терминала ещё не подключены</div>
+          <p className="mx-auto mt-2 max-w-xl text-[13.5px] text-muted-foreground">
+            Здесь появятся пользователи, активность и оплаты по Терминалу, как только подключим источники данных.
+          </p>
+          <button type="button" onClick={() => onSwitch('journal')}
+            className="mt-5 rounded-lg border border-border px-4 py-2 text-[13px] transition-colors hover:bg-accent">
+            Открыть Scope360 Journal
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default function App() {
+  const [product, setProduct] = useState<Product | null>(readProduct)
+  const pick = (p: Product | null) => {
+    setProduct(p)
+    try { p ? sessionStorage.setItem(PRODUCT_KEY, p) : sessionStorage.removeItem(PRODUCT_KEY) } catch { /* без хранилища просто не запоминаем */ }
+    window.scrollTo(0, 0)
+  }
+  if (product === 'journal') return <JournalDashboard onSwitch={pick} />
+  if (product === 'terminal') return <TerminalDashboard onSwitch={pick} />
+  return <ProductPicker onPick={pick} />
 }
