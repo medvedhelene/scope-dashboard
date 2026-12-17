@@ -2424,11 +2424,6 @@ function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
             <Tile label="Подключили счёт" value={fmtN(mb.connected) + ' из ' + fmtN(mb.signed_in)} sub={mb.med_connect_min != null ? 'медиана ' + comma(Number(mb.med_connect_min).toFixed(0)) + ' мин. от входа до подключения' : undefined} />
             <Tile label="Live: стопы и тейки" value={fmtN(mb.stops_live)} sub={'выставлено или передвинуто · паник: ' + fmtN(mb.panics)} />
           </div>
-          {mb.top_demo_share > 0.5 && (
-            <Callout>
-              {comma((mb.top_demo_share * 100).toFixed(0))}% demo-ордеров из Terminal сделал один человек (CEO, он же торгует и live). Остальные пользователи пока почти не пользуются demo — цифры по demo отражают в основном одного человека.
-            </Callout>
-          )}
           <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
             <Card wide title="Кто торгует по дням" note="Уникальные люди с активностью в Terminal за последние 60 дней, отдельно live и demo.">
               {mbDaily.length ? (<>
