@@ -2426,7 +2426,7 @@ function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
           </div>
           {mb.top_demo_share > 0.5 && (
             <Callout>
-              {comma((mb.top_demo_share * 100).toFixed(0))}% demo-ордеров из Terminal сделал один человек. Скорее всего, это тестирование командой, а не реальные пользователи — стоит уточнить у разработки и исключить их аккаунты.
+              {comma((mb.top_demo_share * 100).toFixed(0))}% demo-ордеров из Terminal сделал один человек (CEO, он же торгует и live). Остальные пользователи пока почти не пользуются demo — цифры по demo отражают в основном одного человека.
             </Callout>
           )}
           <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
