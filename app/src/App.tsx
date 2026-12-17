@@ -2475,7 +2475,7 @@ function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
                 </tbody>
               </table>
             </Card>
-            <div className="grid grid-cols-1 gap-3 content-start">
+            <div className="grid grid-cols-1 gap-3 md:col-span-2 md:grid-cols-3">
               <Card title="Скорость размещения ордера" note="Полное время от нажатия до ответа биржи, миллисекунды (медиана и 95-й процентиль).">
                 <table className="w-full text-[12.5px]">
                   <thead><tr className="text-left text-muted-foreground"><th className={th}>Режим</th><th className={th + ' text-right'}>Замеров</th><th className={th + ' text-right'}>Медиана</th><th className="pb-2 text-right font-medium">p95</th></tr></thead>
