@@ -2355,6 +2355,12 @@ const TERMINAL_EVENT_NAMES: Record<string, string> = {
   terminal_timeframe_list_changed: 'Изменил список таймфреймов', terminal_active_account_switched: 'Сменил активный счёт',
   terminal_risk_confirmation_answered: 'Ответил на предупреждение о риске', terminal_signin_failed: 'Ошибка входа',
 }
+const TERMINAL_ORDER_SOURCES: Record<string, string> = {
+  terminal: 'Из Terminal', okx_app: 'Из приложения OKX', api: 'По API', system: 'Системные',
+}
+const TERMINAL_REJECT_CLASSES: Record<string, string> = {
+  exchange: 'Отклонила биржа', validation: 'Не прошла проверку', confirmation_required: 'Нужно подтверждение',
+}
 const TERMINAL_METHOD_NAMES: Record<string, string> = { okx_oauth: 'OKX OAuth', okx_api_keys: 'OKX API-ключи' }
 
 function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
@@ -2373,6 +2379,26 @@ function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
   const since = sm?.since ? sm.since.slice(8) + '.' + sm.since.slice(5, 7) + '.' + sm.since.slice(0, 4) : ''
   const dailyRows = daily.map(r => ({ ...r, label: r.d.slice(8) + '.' + r.d.slice(5, 7) }))
   const th = 'pb-2 pr-3 font-medium'
+  const mb: Row | undefined = (D.terminal_mb_summary ?? [])[0]
+  const mbModes: Row[] = D.terminal_mb_modes ?? []
+  const mbHyp: Row[] = D.terminal_mb_hypothesis ?? []
+  const mbLat: Row[] = D.terminal_mb_latency ?? []
+  const mbRej: Row[] = D.terminal_mb_rejections ?? []
+  const mbRet: Row | undefined = (D.terminal_mb_retention ?? [])[0]
+  const mbDaily = useMemo(() => {
+    const byDay: Record<string, Row> = {}
+    for (const r of (D.terminal_mb_daily ?? []) as Row[]) {
+      const x = (byDay[r.d] ??= { d: r.d, label: r.d.slice(8) + '.' + r.d.slice(5, 7), live: 0, demo: 0 })
+      x[r.mode] = r.users
+    }
+    return Object.values(byDay)
+  }, [D])
+  const modeSum = (mode: string, f: (r: Row) => boolean = () => true) =>
+    mbModes.filter(r => r.mode === mode && f(r)).reduce((a, r) => a + r.orders, 0)
+  const latOf = (mode: string) => mbLat.find(r => r.mode === mode)
+  const hypWeeks = Array.from(new Set(mbHyp.map(r => r.w))).sort().reverse().slice(0, 8)
+  const hypCell = (w: string, mode: string) => mbHyp.find(r => r.w === w && r.mode === mode)
+  const pct = (a: number, b: number) => (b ? comma((a / b * 100).toFixed(0)) + '%' : '—')
   return (
     <div className="min-h-dvh bg-background text-foreground">
       <div className="mx-auto max-w-[1400px] px-6 pb-16 pt-8">
@@ -2390,6 +2416,111 @@ function TerminalDashboard({ onSwitch }: { onSwitch: (p: Product) => void }) {
             <p className="mx-auto mt-2 max-w-xl text-[13.5px] text-muted-foreground">Проверьте ключ PostHog Terminal и запустите обновление данных.</p>
           </div>
         ) : (<>
+        {mb && (
+        <Section title="Торговля в Terminal" right={<SourceTag source="Metabase" />}>
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+            <Tile label="Live: ордеров из Terminal" value={fmtN(modeSum('live', r => r.source === 'terminal'))} sub={'реальные деньги · ' + fmtN(mb.live_users) + ' чел. торговали live'} />
+            <Tile label="Demo: ордеров из Terminal" value={fmtN(modeSum('demo', r => r.source === 'terminal'))} sub={'учебный счёт · ' + fmtN(mb.demo_users) + ' чел.'} />
+            <Tile label="Подключили счёт" value={fmtN(mb.connected) + ' из ' + fmtN(mb.signed_in)} sub={mb.med_connect_min != null ? 'медиана ' + comma(Number(mb.med_connect_min).toFixed(0)) + ' мин. от входа до подключения' : undefined} />
+            <Tile label="Live: стопы и тейки" value={fmtN(mb.stops_live)} sub={'выставлено или передвинуто · паник: ' + fmtN(mb.panics)} />
+          </div>
+          {mb.top_demo_share > 0.5 && (
+            <Callout>
+              {comma((mb.top_demo_share * 100).toFixed(0))}% demo-ордеров из Terminal сделал один человек. Скорее всего, это тестирование командой, а не реальные пользователи — стоит уточнить у разработки и исключить их аккаунты.
+            </Callout>
+          )}
+          <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+            <Card wide title="Кто торгует по дням" note="Уникальные люди с активностью в Terminal за последние 60 дней, отдельно live и demo.">
+              {mbDaily.length ? (<>
+                <BarChart data={mbDaily} xDataKey="label" aspectRatio="16 / 5" margin={{ top: 16, right: 52, bottom: 36, left: 12 }}>
+                  <Grid horizontal />
+                  <YAxis orientation="right" numTicks={4} formatValue={v => fmtN(v)} />
+                  <Bar dataKey="live" fill={C[2]} lineCap={3} />
+                  <Bar dataKey="demo" fill={C[0]} lineCap={3} />
+                  <BarXAxis maxLabels={12} />
+                  <ChartTooltip showDatePill={false} rows={(p: Row) => [
+                    { color: C[2], label: 'live', value: fmtN(p.live) },
+                    { color: C[0], label: 'demo', value: fmtN(p.demo) },
+                  ]} />
+                </BarChart>
+                <Legend items={[{ label: 'live (реальные деньги)', color: C[2] }, { label: 'demo', color: C[0] }]} />
+              </>) : <EmptyNote />}
+            </Card>
+            <Card title="Откуда берутся ордера" note="«Из Terminal» — отправлены через сам терминал. «Из приложения OKX» — сделаны в приложении биржи и подтянуты в Terminal.">
+              <table className="w-full text-[12.5px]">
+                <thead><tr className="text-left text-muted-foreground"><th className={th}>Режим · источник</th><th className={th + ' text-right'}>Ордеров</th><th className={th + ' text-right'}>Людей</th><th className="pb-2 text-right font-medium">Исполнено</th></tr></thead>
+                <tbody>
+                  {mbModes.filter(r => r.mode === 'live' || r.mode === 'demo').sort((a, b) => (a.mode === b.mode ? b.orders - a.orders : a.mode === 'live' ? -1 : 1)).map((r, i) => (
+                    <tr key={i} className="border-t border-border">
+                      <td className="py-1.5 pr-3">{r.mode === 'live' ? 'Live' : 'Demo'} · {TERMINAL_ORDER_SOURCES[r.source] ?? r.source}</td>
+                      <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.orders)}</td>
+                      <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.users)}</td>
+                      <td className="py-1.5 text-right tabular-nums">{pct(r.filled, r.orders)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </Card>
+            <Card title="Гипотеза: открывают позиции в Terminal" note="Какая доля новых позиций открыта через Terminal, а не в приложении биржи. По неделям, последние 8.">
+              <table className="w-full text-[12.5px]">
+                <thead><tr className="text-left text-muted-foreground"><th className={th}>Неделя с</th><th className={th + ' text-right'}>Live: позиций</th><th className={th + ' text-right'}>в Terminal</th><th className={th + ' text-right'}>Demo: позиций</th><th className="pb-2 text-right font-medium">в Terminal</th></tr></thead>
+                <tbody>
+                  {hypWeeks.map(w => {
+                    const l = hypCell(w, 'live'); const d = hypCell(w, 'demo')
+                    return (
+                      <tr key={w} className="border-t border-border">
+                        <td className="py-1.5 pr-3">{w.slice(8)}.{w.slice(5, 7)}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{l ? fmtN(l.positions_opened) : '—'}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{l ? comma(Number(l.terminal_share_pct).toFixed(0)) + '%' : '—'}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{d ? fmtN(d.positions_opened) : '—'}</td>
+                        <td className="py-1.5 text-right tabular-nums">{d ? comma(Number(d.terminal_share_pct).toFixed(0)) + '%' : '—'}</td>
+                      </tr>
+                    )
+                  })}
+                </tbody>
+              </table>
+            </Card>
+            <div className="grid grid-cols-1 gap-3 content-start">
+              <Card title="Скорость размещения ордера" note="Полное время от нажатия до ответа биржи, миллисекунды (медиана и 95-й процентиль).">
+                <table className="w-full text-[12.5px]">
+                  <thead><tr className="text-left text-muted-foreground"><th className={th}>Режим</th><th className={th + ' text-right'}>Замеров</th><th className={th + ' text-right'}>Медиана</th><th className="pb-2 text-right font-medium">p95</th></tr></thead>
+                  <tbody>
+                    {(['live', 'demo'] as const).map(m => { const r = latOf(m); return r ? (
+                      <tr key={m} className="border-t border-border">
+                        <td className="py-1.5 pr-3">{m === 'live' ? 'Live' : 'Demo'}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.n)}</td>
+                        <td className="py-1.5 pr-3 text-right tabular-nums">{fmtN(r.p50)} мс</td>
+                        <td className="py-1.5 text-right tabular-nums">{fmtN(r.p95)} мс</td>
+                      </tr>
+                    ) : null })}
+                  </tbody>
+                </table>
+              </Card>
+              <Card title="Возвращаются ли люди" note="Когорты по первому дню активности. Выборка очень маленькая — это ориентир, не вывод.">
+                {mbRet ? (
+                  <table className="w-full text-[12.5px]"><tbody>
+                    <tr className="border-t border-border first:border-t-0"><td className="py-1.5 pr-3">Всего в когортах</td><td className="py-1.5 text-right tabular-nums">{fmtN(mbRet.cohort)}</td></tr>
+                    <tr className="border-t border-border"><td className="py-1.5 pr-3">Вернулись на 1-й день</td><td className="py-1.5 text-right tabular-nums">{fmtN(mbRet.d1)} ({pct(mbRet.d1, mbRet.cohort)})</td></tr>
+                    <tr className="border-t border-border"><td className="py-1.5 pr-3">Вернулись на 7-й день</td><td className="py-1.5 text-right tabular-nums">{fmtN(mbRet.d7)} ({pct(mbRet.d7, mbRet.cohort)})</td></tr>
+                    <tr className="border-t border-border"><td className="py-1.5 pr-3">Вернулись на 30-й день</td><td className="py-1.5 text-right tabular-nums">{fmtN(mbRet.d30)} ({pct(mbRet.d30, mbRet.cohort30 || mbRet.cohort)})</td></tr>
+                  </tbody></table>
+                ) : <EmptyNote />}
+              </Card>
+              <Card title="Отклонённые ордера" note="Почему ордер не прошёл.">
+                <table className="w-full text-[12.5px]"><tbody>
+                  {mbRej.length ? mbRej.map((r, i) => (
+                    <tr key={i} className="border-t border-border first:border-t-0">
+                      <td className="py-1.5 pr-3">{r.mode === 'live' ? 'Live' : 'Demo'} · {TERMINAL_REJECT_CLASSES[r.reject_class] ?? r.reject_class}</td>
+                      <td className="py-1.5 text-right tabular-nums">{fmtN(r.n)}</td>
+                    </tr>
+                  )) : <tr><td className="text-muted-foreground">отклонений нет</td></tr>}
+                </tbody></table>
+              </Card>
+            </div>
+          </div>
+        </Section>
+        )}
+
         <Section title="Ключевые показатели" right={<><SourceTag source="PostHog" /> <span className="rounded-full border border-border px-2 py-0.5 text-[10.5px] font-semibold normal-case tracking-normal text-foreground">с {since}</span></>}>
           <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
             <Tile label="Открыли Terminal" value={fmtN(sm.visitors)} sub="уникальных людей за всё время" />

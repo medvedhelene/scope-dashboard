@@ -798,6 +798,59 @@ def fetch_terminal():
     }
 
 
+TERMINAL_MB_KEYS = ("terminal_mb_summary", "terminal_mb_modes", "terminal_mb_daily", "terminal_mb_hypothesis",
+                    "terminal_mb_latency", "terminal_mb_rejections", "terminal_mb_retention")
+
+
+def fetch_terminal_mb():
+    """Продуктовая аналитика Terminal из его Metabase (БД Terminal Postgres, схема analytics): demo/live, ордера, позиции."""
+    import mb_terminal as mt
+    if not mt.configured():
+        return {}
+    q = mt.query
+    summary = q("""
+        SELECT (SELECT count(*) FROM analytics.terminal_activation) signed_in,
+               (SELECT count(connected_at) FROM analytics.terminal_activation) connected,
+               (SELECT count(first_order_at) FROM analytics.terminal_activation) ordered,
+               (SELECT percentile_cont(0.5) WITHIN GROUP (ORDER BY minutes_sign_in_to_connect)
+                  FROM analytics.terminal_activation WHERE minutes_sign_in_to_connect >= 0) med_connect_min,
+               (SELECT count(DISTINCT user_id) FROM analytics.terminal_orders WHERE mode='live') live_users,
+               (SELECT count(DISTINCT user_id) FROM analytics.terminal_orders WHERE mode='demo') demo_users,
+               (SELECT max(n)::float / sum(n) FROM (SELECT count(*) n FROM analytics.terminal_orders
+                  WHERE mode='demo' AND source='terminal' GROUP BY user_id) t) top_demo_share,
+               (SELECT sum(panics) FROM analytics.terminal_protection_daily) panics,
+               (SELECT sum(stops_set_or_moved) FROM analytics.terminal_protection_daily WHERE mode='live') stops_live,
+               (SELECT max(occurred_at) FROM analytics.terminal_events) last_event""")
+    modes = q("""
+        SELECT mode, source, count(*) orders, count(DISTINCT user_id) users,
+               sum(was_filled::int) filled, sum(was_canceled::int) canceled
+        FROM analytics.terminal_orders GROUP BY 1, 2 ORDER BY 1, 3 DESC""")
+    daily = q("""
+        SELECT to_char(day, 'YYYY-MM-DD') d, mode, users, events, users_who_ordered
+        FROM analytics.terminal_daily_activity WHERE mode IN ('live','demo') AND day >= current_date - 60 ORDER BY 1""")
+    hyp = q("""
+        SELECT to_char(week, 'YYYY-MM-DD') w, mode, positions_opened, in_terminal, terminal_share_pct, users, users_in_terminal
+        FROM analytics.terminal_hypothesis_weekly ORDER BY 1""")
+    latency = q("""
+        SELECT mode, count(*) n,
+               percentile_cont(0.5) WITHIN GROUP (ORDER BY latency_total_ms) p50,
+               percentile_cont(0.95) WITHIN GROUP (ORDER BY latency_total_ms) p95,
+               percentile_cont(0.5) WITHIN GROUP (ORDER BY latency_exchange_ms) ex_p50
+        FROM analytics.terminal_events WHERE latency_total_ms > 0 AND mode IN ('live','demo') GROUP BY 1""")
+    rej = q("""
+        SELECT mode, reject_class, count(*) n, count(DISTINCT user_id) users
+        FROM analytics.terminal_rejections WHERE mode IN ('live','demo') GROUP BY 1, 2 ORDER BY 3 DESC""")
+    ret = q("""
+        SELECT sum(cohort_size) cohort, sum(back_d1) d1, sum(back_d7) d7, sum(back_d30) d30,
+               sum(cohort_size) FILTER (WHERE cohort_day <= current_date - 30) cohort30
+        FROM analytics.terminal_retention""")
+    return {
+        "terminal_mb_summary": summary, "terminal_mb_modes": modes, "terminal_mb_daily": daily,
+        "terminal_mb_hypothesis": hyp, "terminal_mb_latency": latency, "terminal_mb_rejections": rej,
+        "terminal_mb_retention": ret,
+    }
+
+
 # Начало реальных трат в рекламном кабинете Meta
 META_START = "2026-03-01"
 # Название результата рекламных кампаний (objective = COMPLETE REG)
@@ -1591,6 +1644,18 @@ def main():
             prev = json.loads(data_path.read_text())
             for k in ("terminal_summary", "terminal_daily", "terminal_funnel", "terminal_events", "terminal_countries",
                       "terminal_devices", "terminal_utm", "terminal_errors", "terminal_connect_methods", "terminal_orders"):
+                out[k] = prev.get(k, [])
+
+    try:
+        mb_out = fetch_terminal_mb()
+        out.update(mb_out)
+        for name, rows in mb_out.items():
+            print(f"{name}: {len(rows)} rows")
+    except Exception as e:
+        print(f"Terminal Metabase: ERROR {e}")
+        if data_path.exists():
+            prev = json.loads(data_path.read_text())
+            for k in TERMINAL_MB_KEYS:
                 out[k] = prev.get(k, [])
 
     try:

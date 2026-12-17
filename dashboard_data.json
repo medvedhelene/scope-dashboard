@@ -2103,12 +2103,12 @@
   },
   {
    "w": "2026-12-14",
-   "regs": 31
+   "regs": 52
   }
  ],
  "users_summary": [
   {
-   "total_users": 14632,
+   "total_users": 14653,
    "payers": 44,
    "ltv_total": 2648.5,
    "arppu": 60.19
@@ -2117,11 +2117,11 @@
  "plans_current": [
   {
    "plan": "Free",
-   "users": 13918
+   "users": 13925
   },
   {
    "plan": "нет плана",
-   "users": 452
+   "users": 456
   },
   {
    "plan": "Pro",
@@ -2129,11 +2129,11 @@
   },
   {
    "plan": "Base",
-   "users": 72
+   "users": 79
   },
   {
    "plan": "Scope x OKX",
-   "users": 57
+   "users": 60
   },
   {
    "plan": "Solo",
@@ -2221,8 +2221,8 @@
   },
   {
    "source": "ig",
-   "visitors": 2,
-   "regs": 2,
+   "visitors": 3,
+   "regs": 3,
    "converted": 0,
    "revenue": 0.0,
    "pending_payers": 0
@@ -2245,9 +2245,9 @@
  ],
  "referral_totals": [
   {
-   "links": 14612,
-   "active": 14612,
-   "clicks": 1073,
+   "links": 14618,
+   "active": 14618,
+   "clicks": 1075,
    "regs": 785,
    "payments": 11,
    "revenue": 630.0
@@ -2256,7 +2256,7 @@
  "referral_top": [
   {
    "campaign_name": "yard-referral",
-   "clicks": 806,
+   "clicks": 808,
    "regs": 232,
    "payments": 4,
    "revenue": 495.0
@@ -2336,7 +2336,7 @@
    "category": "referral",
    "partner": "(все партнёры)",
    "campaign": "все реферальные ссылки",
-   "clicks": 1073,
+   "clicks": 1075,
    "regs": 785,
    "payments": 11,
    "revenue": 630.0,
@@ -2355,6 +2355,17 @@
   },
   {
    "kind": "UTM",
+   "category": "social",
+   "partner": "ig",
+   "campaign": "(без кампании)",
+   "clicks": 3,
+   "regs": 3,
+   "payments": 0,
+   "revenue": 0.0,
+   "last_activity": "2026-12-16"
+  },
+  {
+   "kind": "UTM",
    "category": "company_profile",
    "partner": "trustpilot",
    "campaign": "domain_click",
@@ -2363,17 +2374,6 @@
    "payments": 0,
    "revenue": 0.0,
    "last_activity": "2026-10-27"
-  },
-  {
-   "kind": "UTM",
-   "category": "social",
-   "partner": "ig",
-   "campaign": "(без кампании)",
-   "clicks": 2,
-   "regs": 2,
-   "payments": 0,
-   "revenue": 0.0,
-   "last_activity": "2026-12-16"
   }
  ],
  "activation_by_era": [
@@ -2390,11 +2390,11 @@
   {
    "era": "post",
    "src": "other",
-   "n": 960,
-   "created7": 381,
-   "conn7": 48,
-   "manual7": 117,
-   "any7": 159,
+   "n": 972,
+   "created7": 389,
+   "conn7": 50,
+   "manual7": 119,
+   "any7": 163,
    "sync7": 25
   },
   {
@@ -2571,18 +2571,18 @@
   },
   {
    "w": "2026-12-07",
-   "n": 24,
-   "conn7": 2,
-   "any7": 7
+   "n": 36,
+   "conn7": 4,
+   "any7": 11
   }
  ],
  "onboarding_paths": [
   {
    "path": "manual",
-   "chosen": 571,
-   "step1": 346,
-   "step2": 107,
-   "step3": 96
+   "chosen": 573,
+   "step1": 349,
+   "step2": 108,
+   "step3": 97
   },
   {
    "path": "auto",
@@ -2613,15 +2613,15 @@
   },
   {
    "result": "failed",
-   "error_code": "invalid_credentials",
+   "error_code": "provider_network",
    "attempts": 6,
-   "users": 4
+   "users": 2
   },
   {
    "result": "failed",
-   "error_code": "provider_network",
-   "attempts": 5,
-   "users": 2
+   "error_code": "invalid_credentials",
+   "attempts": 6,
+   "users": 4
   },
   {
    "result": "failed",
@@ -3372,18 +3372,13 @@
   },
   {
    "w": "2025-12-22",
-   "kind": "Заметки",
-   "n": 12
-  },
-  {
-   "w": "2025-12-22",
    "kind": "Подключение аккаунта",
    "n": 28
   },
   {
-   "w": "2025-12-29",
-   "kind": "Подключение аккаунта",
-   "n": 32
+   "w": "2025-12-22",
+   "kind": "Заметки",
+   "n": 12
   },
   {
    "w": "2025-12-29",
@@ -3391,14 +3386,19 @@
    "n": 3
   },
   {
-   "w": "2026-01-05",
-   "kind": "Заметки",
-   "n": 46
+   "w": "2025-12-29",
+   "kind": "Подключение аккаунта",
+   "n": 32
   },
   {
    "w": "2026-01-05",
    "kind": "Подключение аккаунта",
    "n": 37
+  },
+  {
+   "w": "2026-01-05",
+   "kind": "Заметки",
+   "n": 46
   },
   {
    "w": "2026-01-12",
@@ -3412,23 +3412,23 @@
   },
   {
    "w": "2026-01-19",
-   "kind": "Заметки",
-   "n": 22
-  },
-  {
-   "w": "2026-01-19",
    "kind": "Подключение аккаунта",
    "n": 44
   },
   {
-   "w": "2026-01-26",
+   "w": "2026-01-19",
    "kind": "Заметки",
-   "n": 27
+   "n": 22
   },
   {
    "w": "2026-01-26",
    "kind": "Подключение аккаунта",
    "n": 79
+  },
+  {
+   "w": "2026-01-26",
+   "kind": "Заметки",
+   "n": 27
   },
   {
    "w": "2026-02-02",
@@ -3452,18 +3452,13 @@
   },
   {
    "w": "2026-02-16",
-   "kind": "Заметки",
-   "n": 20
-  },
-  {
-   "w": "2026-02-16",
    "kind": "Подключение аккаунта",
    "n": 57
   },
   {
-   "w": "2026-02-23",
+   "w": "2026-02-16",
    "kind": "Заметки",
-   "n": 11
+   "n": 20
   },
   {
    "w": "2026-02-23",
@@ -3471,9 +3466,9 @@
    "n": 55
   },
   {
-   "w": "2026-03-02",
-   "kind": "Подключение аккаунта",
-   "n": 31
+   "w": "2026-02-23",
+   "kind": "Заметки",
+   "n": 11
   },
   {
    "w": "2026-03-02",
@@ -3481,14 +3476,19 @@
    "n": 17
   },
   {
-   "w": "2026-03-09",
+   "w": "2026-03-02",
    "kind": "Подключение аккаунта",
-   "n": 27
+   "n": 31
   },
   {
    "w": "2026-03-09",
    "kind": "Заметки",
    "n": 10
+  },
+  {
+   "w": "2026-03-09",
+   "kind": "Подключение аккаунта",
+   "n": 27
   },
   {
    "w": "2026-03-16",
@@ -3522,13 +3522,13 @@
   },
   {
    "w": "2026-04-06",
-   "kind": "Подключение аккаунта",
-   "n": 50
+   "kind": "Заметки",
+   "n": 11
   },
   {
    "w": "2026-04-06",
-   "kind": "Заметки",
-   "n": 11
+   "kind": "Подключение аккаунта",
+   "n": 50
   },
   {
    "w": "2026-04-13",
@@ -3542,18 +3542,13 @@
   },
   {
    "w": "2026-04-20",
-   "kind": "Заметки",
-   "n": 10
-  },
-  {
-   "w": "2026-04-20",
    "kind": "Подключение аккаунта",
    "n": 57
   },
   {
-   "w": "2026-04-27",
+   "w": "2026-04-20",
    "kind": "Заметки",
-   "n": 20
+   "n": 10
   },
   {
    "w": "2026-04-27",
@@ -3561,9 +3556,9 @@
    "n": 44
   },
   {
-   "w": "2026-05-04",
+   "w": "2026-04-27",
    "kind": "Заметки",
-   "n": 24
+   "n": 20
   },
   {
    "w": "2026-05-04",
@@ -3571,14 +3566,19 @@
    "n": 87
   },
   {
-   "w": "2026-05-11",
-   "kind": "Подключение аккаунта",
-   "n": 46
+   "w": "2026-05-04",
+   "kind": "Заметки",
+   "n": 24
   },
   {
    "w": "2026-05-11",
    "kind": "Заметки",
    "n": 19
+  },
+  {
+   "w": "2026-05-11",
+   "kind": "Подключение аккаунта",
+   "n": 46
   },
   {
    "w": "2026-05-18",
@@ -3602,23 +3602,23 @@
   },
   {
    "w": "2026-06-01",
-   "kind": "Заметки",
-   "n": 9
-  },
-  {
-   "w": "2026-06-01",
    "kind": "Подключение аккаунта",
    "n": 193
   },
   {
-   "w": "2026-06-08",
-   "kind": "Подключение аккаунта",
-   "n": 57
+   "w": "2026-06-01",
+   "kind": "Заметки",
+   "n": 9
   },
   {
    "w": "2026-06-08",
    "kind": "Заметки",
    "n": 11
+  },
+  {
+   "w": "2026-06-08",
+   "kind": "Подключение аккаунта",
+   "n": 57
   },
   {
    "w": "2026-06-15",
@@ -3627,8 +3627,8 @@
   },
   {
    "w": "2026-06-15",
-   "kind": "Ручные позиции",
-   "n": 20
+   "kind": "Синк журнала",
+   "n": 171
   },
   {
    "w": "2026-06-15",
@@ -3637,8 +3637,8 @@
   },
   {
    "w": "2026-06-15",
-   "kind": "Синк журнала",
-   "n": 171
+   "kind": "Ручные позиции",
+   "n": 20
   },
   {
    "w": "2026-06-22",
@@ -3672,11 +3672,6 @@
   },
   {
    "w": "2026-06-29",
-   "kind": "AI-запросы",
-   "n": 19
-  },
-  {
-   "w": "2026-06-29",
    "kind": "Ручные позиции",
    "n": 65
   },
@@ -3691,9 +3686,9 @@
    "n": 77
   },
   {
-   "w": "2026-07-06",
-   "kind": "Ручные позиции",
-   "n": 75
+   "w": "2026-06-29",
+   "kind": "AI-запросы",
+   "n": 19
   },
   {
    "w": "2026-07-06",
@@ -3702,18 +3697,13 @@
   },
   {
    "w": "2026-07-06",
-   "kind": "Подключение аккаунта",
-   "n": 158
-  },
-  {
-   "w": "2026-07-06",
-   "kind": "Экспорт XLSX",
-   "n": 48
-  },
-  {
-   "w": "2026-07-06",
    "kind": "Синк журнала",
    "n": 385
+  },
+  {
+   "w": "2026-07-06",
+   "kind": "Подключение аккаунта",
+   "n": 158
   },
   {
    "w": "2026-07-06",
@@ -3721,9 +3711,14 @@
    "n": 61
   },
   {
-   "w": "2026-07-13",
-   "kind": "AI-запросы",
-   "n": 42
+   "w": "2026-07-06",
+   "kind": "Ручные позиции",
+   "n": 75
+  },
+  {
+   "w": "2026-07-06",
+   "kind": "Экспорт XLSX",
+   "n": 48
   },
   {
    "w": "2026-07-13",
@@ -3732,13 +3727,8 @@
   },
   {
    "w": "2026-07-13",
-   "kind": "Экспорт XLSX",
-   "n": 45
-  },
-  {
-   "w": "2026-07-13",
-   "kind": "Заметки",
-   "n": 15
+   "kind": "AI-запросы",
+   "n": 42
   },
   {
    "w": "2026-07-13",
@@ -3747,18 +3737,33 @@
   },
   {
    "w": "2026-07-13",
+   "kind": "Заметки",
+   "n": 15
+  },
+  {
+   "w": "2026-07-13",
    "kind": "Подключение аккаунта",
    "n": 67
   },
   {
+   "w": "2026-07-13",
+   "kind": "Экспорт XLSX",
+   "n": 45
+  },
+  {
    "w": "2026-07-20",
-   "kind": "Ручные позиции",
-   "n": 47
+   "kind": "Подключение аккаунта",
+   "n": 82
   },
   {
    "w": "2026-07-20",
    "kind": "Экспорт XLSX",
    "n": 27
+  },
+  {
+   "w": "2026-07-20",
+   "kind": "AI-запросы",
+   "n": 35
   },
   {
    "w": "2026-07-20",
@@ -3772,18 +3777,8 @@
   },
   {
    "w": "2026-07-20",
-   "kind": "AI-запросы",
-   "n": 35
-  },
-  {
-   "w": "2026-07-20",
-   "kind": "Подключение аккаунта",
-   "n": 82
-  },
-  {
-   "w": "2026-07-27",
-   "kind": "Подключение аккаунта",
-   "n": 31
+   "kind": "Ручные позиции",
+   "n": 47
   },
   {
    "w": "2026-07-27",
@@ -3802,6 +3797,11 @@
   },
   {
    "w": "2026-07-27",
+   "kind": "Подключение аккаунта",
+   "n": 31
+  },
+  {
+   "w": "2026-07-27",
    "kind": "AI-запросы",
    "n": 30
   },
@@ -3809,6 +3809,11 @@
    "w": "2026-07-27",
    "kind": "Экспорт XLSX",
    "n": 7
+  },
+  {
+   "w": "2026-08-03",
+   "kind": "Ручные позиции",
+   "n": 21
   },
   {
    "w": "2026-08-03",
@@ -3822,8 +3827,8 @@
   },
   {
    "w": "2026-08-03",
-   "kind": "Ручные позиции",
-   "n": 21
+   "kind": "Синк журнала",
+   "n": 65
   },
   {
    "w": "2026-08-03",
@@ -3836,23 +3841,8 @@
    "n": 34
   },
   {
-   "w": "2026-08-03",
-   "kind": "Синк журнала",
-   "n": 65
-  },
-  {
    "w": "2026-08-10",
-   "kind": "Ручные позиции",
-   "n": 11
-  },
-  {
-   "w": "2026-08-10",
-   "kind": "Синк журнала",
-   "n": 49
-  },
-  {
-   "w": "2026-08-10",
-   "kind": "AI-запросы",
+   "kind": "Подключение аккаунта",
    "n": 11
   },
   {
@@ -3862,13 +3852,23 @@
   },
   {
    "w": "2026-08-10",
+   "kind": "Ручные позиции",
+   "n": 11
+  },
+  {
+   "w": "2026-08-10",
    "kind": "Экспорт XLSX",
    "n": 3
   },
   {
    "w": "2026-08-10",
-   "kind": "Подключение аккаунта",
+   "kind": "AI-запросы",
    "n": 11
+  },
+  {
+   "w": "2026-08-10",
+   "kind": "Синк журнала",
+   "n": 49
   },
   {
    "w": "2026-08-17",
@@ -3887,13 +3887,13 @@
   },
   {
    "w": "2026-08-17",
-   "kind": "Экспорт XLSX",
-   "n": 21
+   "kind": "AI-запросы",
+   "n": 9
   },
   {
    "w": "2026-08-17",
-   "kind": "AI-запросы",
-   "n": 9
+   "kind": "Экспорт XLSX",
+   "n": 21
   },
   {
    "w": "2026-08-17",
@@ -3902,8 +3902,23 @@
   },
   {
    "w": "2026-08-24",
+   "kind": "Ручные позиции",
+   "n": 16
+  },
+  {
+   "w": "2026-08-24",
+   "kind": "Заметки",
+   "n": 3
+  },
+  {
+   "w": "2026-08-24",
    "kind": "AI-запросы",
    "n": 17
+  },
+  {
+   "w": "2026-08-24",
+   "kind": "Подключение аккаунта",
+   "n": 15
   },
   {
    "w": "2026-08-24",
@@ -3912,28 +3927,8 @@
   },
   {
    "w": "2026-08-24",
-   "kind": "Ручные позиции",
-   "n": 16
-  },
-  {
-   "w": "2026-08-24",
-   "kind": "Подключение аккаунта",
-   "n": 15
-  },
-  {
-   "w": "2026-08-24",
    "kind": "Экспорт XLSX",
    "n": 5
-  },
-  {
-   "w": "2026-08-24",
-   "kind": "Заметки",
-   "n": 3
-  },
-  {
-   "w": "2026-08-31",
-   "kind": "Ручные позиции",
-   "n": 48
   },
   {
    "w": "2026-08-31",
@@ -3942,8 +3937,8 @@
   },
   {
    "w": "2026-08-31",
-   "kind": "Заметки",
-   "n": 30
+   "kind": "AI-запросы",
+   "n": 36
   },
   {
    "w": "2026-08-31",
@@ -3952,23 +3947,18 @@
   },
   {
    "w": "2026-08-31",
-   "kind": "AI-запросы",
-   "n": 36
-  },
-  {
-   "w": "2026-08-31",
    "kind": "Экспорт XLSX",
    "n": 14
   },
   {
-   "w": "2026-09-07",
+   "w": "2026-08-31",
    "kind": "Ручные позиции",
-   "n": 26
+   "n": 48
   },
   {
-   "w": "2026-09-07",
-   "kind": "Синк журнала",
-   "n": 84
+   "w": "2026-08-31",
+   "kind": "Заметки",
+   "n": 30
   },
   {
    "w": "2026-09-07",
@@ -3977,13 +3967,18 @@
   },
   {
    "w": "2026-09-07",
-   "kind": "AI-запросы",
-   "n": 48
+   "kind": "Экспорт XLSX",
+   "n": 10
   },
   {
    "w": "2026-09-07",
-   "kind": "Экспорт XLSX",
-   "n": 10
+   "kind": "Синк журнала",
+   "n": 84
+  },
+  {
+   "w": "2026-09-07",
+   "kind": "AI-запросы",
+   "n": 48
   },
   {
    "w": "2026-09-07",
@@ -3991,14 +3986,9 @@
    "n": 5
   },
   {
-   "w": "2026-09-14",
-   "kind": "Синк журнала",
-   "n": 44
-  },
-  {
-   "w": "2026-09-14",
-   "kind": "Подключение аккаунта",
-   "n": 15
+   "w": "2026-09-07",
+   "kind": "Ручные позиции",
+   "n": 26
   },
   {
    "w": "2026-09-14",
@@ -4012,6 +4002,11 @@
   },
   {
    "w": "2026-09-14",
+   "kind": "Подключение аккаунта",
+   "n": 15
+  },
+  {
+   "w": "2026-09-14",
    "kind": "Ручные позиции",
    "n": 31
   },
@@ -4021,24 +4016,9 @@
    "n": 19
   },
   {
-   "w": "2026-09-21",
-   "kind": "Заметки",
-   "n": 19
-  },
-  {
-   "w": "2026-09-21",
-   "kind": "Подключение аккаунта",
-   "n": 34
-  },
-  {
-   "w": "2026-09-21",
+   "w": "2026-09-14",
    "kind": "Синк журнала",
-   "n": 80
-  },
-  {
-   "w": "2026-09-21",
-   "kind": "Экспорт XLSX",
-   "n": 8
+   "n": 44
   },
   {
    "w": "2026-09-21",
@@ -4047,23 +4027,33 @@
   },
   {
    "w": "2026-09-21",
+   "kind": "Подключение аккаунта",
+   "n": 34
+  },
+  {
+   "w": "2026-09-21",
+   "kind": "Экспорт XLSX",
+   "n": 8
+  },
+  {
+   "w": "2026-09-21",
+   "kind": "Заметки",
+   "n": 19
+  },
+  {
+   "w": "2026-09-21",
    "kind": "Ручные позиции",
    "n": 50
   },
   {
-   "w": "2026-09-28",
-   "kind": "Подключение аккаунта",
-   "n": 30
+   "w": "2026-09-21",
+   "kind": "Синк журнала",
+   "n": 80
   },
   {
    "w": "2026-09-28",
-   "kind": "Заметки",
-   "n": 12
-  },
-  {
-   "w": "2026-09-28",
-   "kind": "Экспорт XLSX",
-   "n": 10
+   "kind": "Синк журнала",
+   "n": 102
   },
   {
    "w": "2026-09-28",
@@ -4077,13 +4067,28 @@
   },
   {
    "w": "2026-09-28",
-   "kind": "Синк журнала",
-   "n": 102
+   "kind": "Заметки",
+   "n": 12
+  },
+  {
+   "w": "2026-09-28",
+   "kind": "Экспорт XLSX",
+   "n": 10
+  },
+  {
+   "w": "2026-09-28",
+   "kind": "Подключение аккаунта",
+   "n": 30
   },
   {
    "w": "2026-10-05",
-   "kind": "Ручные позиции",
-   "n": 21
+   "kind": "AI-запросы",
+   "n": 5
+  },
+  {
+   "w": "2026-10-05",
+   "kind": "Экспорт XLSX",
+   "n": 5
   },
   {
    "w": "2026-10-05",
@@ -4097,33 +4102,18 @@
   },
   {
    "w": "2026-10-05",
+   "kind": "Ручные позиции",
+   "n": 21
+  },
+  {
+   "w": "2026-10-05",
+   "kind": "Заметки",
+   "n": 17
+  },
+  {
+   "w": "2026-10-12",
    "kind": "Экспорт XLSX",
-   "n": 5
-  },
-  {
-   "w": "2026-10-05",
-   "kind": "AI-запросы",
-   "n": 5
-  },
-  {
-   "w": "2026-10-05",
-   "kind": "Заметки",
-   "n": 17
-  },
-  {
-   "w": "2026-10-12",
-   "kind": "Подключение аккаунта",
-   "n": 8
-  },
-  {
-   "w": "2026-10-12",
-   "kind": "Заметки",
-   "n": 17
-  },
-  {
-   "w": "2026-10-12",
-   "kind": "Синк журнала",
-   "n": 18
+   "n": 7
   },
   {
    "w": "2026-10-12",
@@ -4132,28 +4122,28 @@
   },
   {
    "w": "2026-10-12",
+   "kind": "Заметки",
+   "n": 17
+  },
+  {
+   "w": "2026-10-12",
    "kind": "AI-запросы",
    "n": 10
   },
   {
    "w": "2026-10-12",
-   "kind": "Экспорт XLSX",
-   "n": 7
+   "kind": "Подключение аккаунта",
+   "n": 8
+  },
+  {
+   "w": "2026-10-12",
+   "kind": "Синк журнала",
+   "n": 18
   },
   {
    "w": "2026-10-19",
    "kind": "Синк журнала",
    "n": 19
-  },
-  {
-   "w": "2026-10-19",
-   "kind": "Подключение аккаунта",
-   "n": 10
-  },
-  {
-   "w": "2026-10-19",
-   "kind": "Заметки",
-   "n": 13
   },
   {
    "w": "2026-10-19",
@@ -4166,9 +4156,34 @@
    "n": 47
   },
   {
+   "w": "2026-10-19",
+   "kind": "Подключение аккаунта",
+   "n": 10
+  },
+  {
+   "w": "2026-10-19",
+   "kind": "Заметки",
+   "n": 13
+  },
+  {
+   "w": "2026-10-26",
+   "kind": "Экспорт XLSX",
+   "n": 4
+  },
+  {
    "w": "2026-10-26",
    "kind": "Ручные позиции",
    "n": 63
+  },
+  {
+   "w": "2026-10-26",
+   "kind": "AI-запросы",
+   "n": 13
+  },
+  {
+   "w": "2026-10-26",
+   "kind": "Подключение аккаунта",
+   "n": 12
   },
   {
    "w": "2026-10-26",
@@ -4179,21 +4194,6 @@
    "w": "2026-10-26",
    "kind": "Заметки",
    "n": 24
-  },
-  {
-   "w": "2026-10-26",
-   "kind": "Подключение аккаунта",
-   "n": 12
-  },
-  {
-   "w": "2026-10-26",
-   "kind": "AI-запросы",
-   "n": 13
-  },
-  {
-   "w": "2026-10-26",
-   "kind": "Экспорт XLSX",
-   "n": 4
   },
   {
    "w": "2026-11-02",
@@ -4207,16 +4207,6 @@
   },
   {
    "w": "2026-11-02",
-   "kind": "Экспорт XLSX",
-   "n": 26
-  },
-  {
-   "w": "2026-11-02",
-   "kind": "Синк журнала",
-   "n": 59
-  },
-  {
-   "w": "2026-11-02",
    "kind": "Заметки",
    "n": 21
   },
@@ -4226,9 +4216,14 @@
    "n": 81
   },
   {
-   "w": "2026-11-09",
+   "w": "2026-11-02",
    "kind": "Экспорт XLSX",
-   "n": 6
+   "n": 26
+  },
+  {
+   "w": "2026-11-02",
+   "kind": "Синк журнала",
+   "n": 59
   },
   {
    "w": "2026-11-09",
@@ -4242,8 +4237,8 @@
   },
   {
    "w": "2026-11-09",
-   "kind": "Подключение аккаунта",
-   "n": 12
+   "kind": "Экспорт XLSX",
+   "n": 6
   },
   {
    "w": "2026-11-09",
@@ -4256,19 +4251,9 @@
    "n": 19
   },
   {
-   "w": "2026-11-16",
-   "kind": "Заметки",
-   "n": 14
-  },
-  {
-   "w": "2026-11-16",
+   "w": "2026-11-09",
    "kind": "Подключение аккаунта",
-   "n": 17
-  },
-  {
-   "w": "2026-11-16",
-   "kind": "Ручные позиции",
-   "n": 51
+   "n": 12
   },
   {
    "w": "2026-11-16",
@@ -4277,8 +4262,8 @@
   },
   {
    "w": "2026-11-16",
-   "kind": "Синк журнала",
-   "n": 46
+   "kind": "Подключение аккаунта",
+   "n": 17
   },
   {
    "w": "2026-11-16",
@@ -4286,9 +4271,29 @@
    "n": 21
   },
   {
-   "w": "2026-11-23",
+   "w": "2026-11-16",
    "kind": "Заметки",
-   "n": 9
+   "n": 14
+  },
+  {
+   "w": "2026-11-16",
+   "kind": "Ручные позиции",
+   "n": 51
+  },
+  {
+   "w": "2026-11-16",
+   "kind": "Синк журнала",
+   "n": 46
+  },
+  {
+   "w": "2026-11-23",
+   "kind": "AI-запросы",
+   "n": 34
+  },
+  {
+   "w": "2026-11-23",
+   "kind": "Экспорт XLSX",
+   "n": 19
   },
   {
    "w": "2026-11-23",
@@ -4302,23 +4307,13 @@
   },
   {
    "w": "2026-11-23",
+   "kind": "Заметки",
+   "n": 9
+  },
+  {
+   "w": "2026-11-23",
    "kind": "Ручные позиции",
    "n": 58
-  },
-  {
-   "w": "2026-11-23",
-   "kind": "AI-запросы",
-   "n": 34
-  },
-  {
-   "w": "2026-11-23",
-   "kind": "Экспорт XLSX",
-   "n": 19
-  },
-  {
-   "w": "2026-11-30",
-   "kind": "Экспорт XLSX",
-   "n": 4
   },
   {
    "w": "2026-11-30",
@@ -4327,13 +4322,18 @@
   },
   {
    "w": "2026-11-30",
-   "kind": "Заметки",
-   "n": 6
+   "kind": "Синк журнала",
+   "n": 15
   },
   {
    "w": "2026-11-30",
-   "kind": "Синк журнала",
-   "n": 15
+   "kind": "Ручные позиции",
+   "n": 59
+  },
+  {
+   "w": "2026-11-30",
+   "kind": "Заметки",
+   "n": 6
   },
   {
    "w": "2026-11-30",
@@ -4342,8 +4342,8 @@
   },
   {
    "w": "2026-11-30",
-   "kind": "Ручные позиции",
-   "n": 59
+   "kind": "Экспорт XLSX",
+   "n": 4
   },
   {
    "w": "2026-12-07",
@@ -4352,18 +4352,8 @@
   },
   {
    "w": "2026-12-07",
-   "kind": "Синк журнала",
-   "n": 19
-  },
-  {
-   "w": "2026-12-07",
    "kind": "Заметки",
    "n": 9
-  },
-  {
-   "w": "2026-12-07",
-   "kind": "AI-запросы",
-   "n": 16
   },
   {
    "w": "2026-12-07",
@@ -4372,13 +4362,23 @@
   },
   {
    "w": "2026-12-07",
+   "kind": "AI-запросы",
+   "n": 16
+  },
+  {
+   "w": "2026-12-07",
+   "kind": "Синк журнала",
+   "n": 19
+  },
+  {
+   "w": "2026-12-07",
    "kind": "Подключение аккаунта",
    "n": 16
   },
   {
    "w": "2026-12-14",
-   "kind": "AI-запросы",
-   "n": 16
+   "kind": "Подключение аккаунта",
+   "n": 11
   },
   {
    "w": "2026-12-14",
@@ -4388,17 +4388,22 @@
   {
    "w": "2026-12-14",
    "kind": "Синк журнала",
-   "n": 9
+   "n": 11
   },
   {
    "w": "2026-12-14",
-   "kind": "Подключение аккаунта",
-   "n": 10
+   "kind": "Заметки",
+   "n": 1
+  },
+  {
+   "w": "2026-12-14",
+   "kind": "AI-запросы",
+   "n": 16
   },
   {
    "w": "2026-12-14",
    "kind": "Ручные позиции",
-   "n": 424
+   "n": 435
   }
  ],
  "sync_by_market": [
@@ -4409,15 +4414,15 @@
   },
   {
    "market": "crypto",
-   "syncs": 743,
+   "syncs": 745,
    "users": 88
   }
  ],
  "connections_by_provider": [
   {
    "provider": "metatrader5",
-   "connections": 3133,
-   "users": 1802
+   "connections": 3134,
+   "users": 1803
   },
   {
    "provider": "binance",
@@ -4548,20 +4553,20 @@
   },
   {
    "m": "2026-12",
-   "notes": 15,
-   "users": 8
+   "notes": 16,
+   "users": 9
   }
  ],
  "feature_events_summary": [
   {
    "feat": "Создание торг. аккаунта",
-   "n": 10454,
-   "users": 9229
+   "n": 10469,
+   "users": 9236
   },
   {
    "feat": "Подключение аккаунта",
-   "n": 5304,
-   "users": 3061
+   "n": 5305,
+   "users": 3062
   },
   {
    "feat": "Применение промокода",
@@ -4570,23 +4575,23 @@
   },
   {
    "feat": "Синк журнала",
-   "n": 2287,
+   "n": 2289,
    "users": 356
   },
   {
    "feat": "Ручные позиции",
-   "n": 1587,
-   "users": 384
+   "n": 1598,
+   "users": 386
   },
   {
    "feat": "Заметки: создание",
-   "n": 747,
-   "users": 269
+   "n": 748,
+   "users": 270
   },
   {
    "feat": "Управление виджетами",
-   "n": 613,
-   "users": 236
+   "n": 614,
+   "users": 237
   },
   {
    "feat": "AI-запросы",
@@ -4600,8 +4605,8 @@
   },
   {
    "feat": "Шеринг дневной статистики",
-   "n": 183,
-   "users": 41
+   "n": 184,
+   "users": 42
   },
   {
    "feat": "Заметки: теги",
@@ -7411,7 +7416,7 @@
   {
    "m": "2026-02",
    "registered": 567,
-   "created": 72,
+   "created": 73,
    "connected": 137,
    "paid": 10
   },
@@ -7480,9 +7485,9 @@
   },
   {
    "m": "2026-12",
-   "registered": 121,
-   "created": 62,
-   "connected": 11,
+   "registered": 142,
+   "created": 72,
+   "connected": 12,
    "paid": 3
   }
  ],
@@ -7735,7 +7740,7 @@
   },
   {
    "cohort": "2026-12",
-   "users": 121,
+   "users": 142,
    "pay7": 2,
    "pay30": 3,
    "pay90": 3,
@@ -7748,7 +7753,7 @@
    "med_conn_d": 0.01,
    "med_sync_d": 0.03,
    "med_pay_d": 33.0,
-   "activation7_pct": 5.0
+   "activation7_pct": 5.2
   }
  ],
  "stuck_pending": [
@@ -7773,9 +7778,9 @@
  ],
  "funnel": [
   {
-   "registered": 14632,
-   "created_account": 9229,
-   "connected": 3061,
+   "registered": 14653,
+   "created_account": 9236,
+   "connected": 3062,
    "synced": 356,
    "paid": 118
   }
@@ -8527,9 +8532,9 @@
   },
   {
    "w": "2026-12-14",
-   "sessions": 311,
-   "users": 276,
-   "pageviews": 558
+   "sessions": 396,
+   "users": 352,
+   "pageviews": 699
   }
  ],
  "ga4_sessions_monthly": [
@@ -8665,8 +8670,8 @@
   },
   {
    "m": "2026-12",
-   "sessions": 1657,
-   "users": 1476
+   "sessions": 1742,
+   "users": 1552
   }
  ],
  "ga4_app_sessions_weekly": [
@@ -9512,9 +9517,9 @@
   },
   {
    "w": "2026-12-14",
-   "sessions": 226,
-   "users": 167,
-   "pageviews": 13154
+   "sessions": 296,
+   "users": 206,
+   "pageviews": 13450
   }
  ],
  "ga4_app_sessions_monthly": [
@@ -9680,15 +9685,15 @@
   },
   {
    "m": "2026-12",
-   "sessions": 929,
-   "users": 625
+   "sessions": 999,
+   "users": 664
   }
  ],
  "ga4_channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 59754,
-   "totalUsers": 32336,
+   "sessions": 59788,
+   "totalUsers": 32357,
    "engagementRate": 40.7
   },
   {
@@ -9705,32 +9710,32 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 21278,
-   "totalUsers": 7861,
-   "engagementRate": 54.1
+   "sessions": 21336,
+   "totalUsers": 7876,
+   "engagementRate": 54.2
   },
   {
    "sessionDefaultChannelGroup": "Organic Social",
-   "sessions": 3635,
-   "totalUsers": 2684,
-   "engagementRate": 52.3
+   "sessions": 3646,
+   "totalUsers": 2691,
+   "engagementRate": 52.2
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 3403,
-   "totalUsers": 2637,
+   "sessions": 3407,
+   "totalUsers": 2639,
    "engagementRate": 39.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 2551,
-   "totalUsers": 1502,
+   "sessions": 2553,
+   "totalUsers": 1503,
    "engagementRate": 53.4
   },
   {
    "sessionDefaultChannelGroup": "Referral",
-   "sessions": 2433,
-   "totalUsers": 860,
+   "sessions": 2438,
+   "totalUsers": 865,
    "engagementRate": 60.4
   },
   {
@@ -9741,9 +9746,9 @@
   },
   {
    "sessionDefaultChannelGroup": "AI Assistant",
-   "sessions": 83,
+   "sessions": 84,
    "totalUsers": 59,
-   "engagementRate": 59.0
+   "engagementRate": 58.3
   },
   {
    "sessionDefaultChannelGroup": "Display",
@@ -9773,13 +9778,13 @@
  "ga4_top_pages": [
   {
    "pagePath": "/",
-   "screenPageViews": 141985,
-   "totalUsers": 89804
+   "screenPageViews": 142057,
+   "totalUsers": 89843
   },
   {
    "pagePath": "/login/",
-   "screenPageViews": 49270,
-   "totalUsers": 20682
+   "screenPageViews": 49302,
+   "totalUsers": 20695
   },
   {
    "pagePath": "/login",
@@ -9798,13 +9803,13 @@
   },
   {
    "pagePath": "/pricing/",
-   "screenPageViews": 6039,
-   "totalUsers": 4240
+   "screenPageViews": 6043,
+   "totalUsers": 4243
   },
   {
    "pagePath": "/tools/position-size-calculator/",
-   "screenPageViews": 3681,
-   "totalUsers": 2106
+   "screenPageViews": 3687,
+   "totalUsers": 2110
   },
   {
    "pagePath": "/settings/profile",
@@ -9818,8 +9823,8 @@
   },
   {
    "pagePath": "/ai-assistant/",
-   "screenPageViews": 2354,
-   "totalUsers": 723
+   "screenPageViews": 2358,
+   "totalUsers": 725
   }
  ],
  "ga4_utm_campaigns": [
@@ -9827,8 +9832,8 @@
    "sessionSource": "(direct)",
    "sessionMedium": "(none)",
    "sessionCampaignName": "(не указано)",
-   "sessions": 59698,
-   "totalUsers": 32329
+   "sessions": 59756,
+   "totalUsers": 32348
   },
   {
    "sessionSource": "ovva-meta",
@@ -9841,7 +9846,7 @@
    "sessionSource": "meta",
    "sessionMedium": "cpc",
    "sessionCampaignName": "Ad_reg_2",
-   "sessions": 14814,
+   "sessions": 14820,
    "totalUsers": 14170
   },
   {
@@ -9855,8 +9860,8 @@
    "sessionSource": "google",
    "sessionMedium": "organic",
    "sessionCampaignName": "(не указано)",
-   "sessions": 20056,
-   "totalUsers": 7279
+   "sessions": 20112,
+   "totalUsers": 7301
   },
   {
    "sessionSource": "meta",
@@ -9904,8 +9909,8 @@
    "sessionSource": "youtube.com",
    "sessionMedium": "referral",
    "sessionCampaignName": "(не указано)",
-   "sessions": 1890,
-   "totalUsers": 1072
+   "sessions": 1891,
+   "totalUsers": 1073
   },
   {
    "sessionSource": "l.instagram.com",
@@ -9939,8 +9944,8 @@
    "sessionSource": "ig",
    "sessionMedium": "Instagram Scope",
    "sessionCampaignName": "link_in_bio",
-   "sessions": 481,
-   "totalUsers": 419
+   "sessions": 486,
+   "totalUsers": 424
   },
   {
    "sessionSource": "t.co (ссылки из X/Twitter)",
@@ -9952,14 +9957,14 @@
  ],
  "terminal_summary": [
   {
-   "visitors": 132,
-   "signed_in": 29,
+   "visitors": 147,
+   "signed_in": 32,
    "connected": 11,
    "order_users": 6,
-   "orders": 44,
+   "orders": 46,
    "dau": 15,
-   "wau": 23,
-   "mau": 29,
+   "wau": 26,
+   "mau": 32,
    "since": "2026-11-16"
   }
  ],
@@ -10155,32 +10160,39 @@
   },
   {
    "d": "2026-12-16",
-   "visitors": 36,
-   "signed_in": 12,
+   "visitors": 43,
+   "signed_in": 14,
    "orders": 3,
-   "errors": 356
+   "errors": 491
+  },
+  {
+   "d": "2026-12-17",
+   "visitors": 20,
+   "signed_in": 12,
+   "orders": 2,
+   "errors": 151
   }
  ],
  "terminal_funnel": [
   {
    "event": "terminal_app_opened",
    "label": "Открыл Terminal",
-   "users": 132
+   "users": 147
   },
   {
    "event": "terminal_signin_modal_opened",
    "label": "Открыл окно входа",
-   "users": 41
+   "users": 45
   },
   {
    "event": "terminal_signin_method_selected",
    "label": "Выбрал способ входа",
-   "users": 29
+   "users": 33
   },
   {
    "event": "$identify",
    "label": "Вошёл в аккаунт",
-   "users": 29
+   "users": 32
   },
   {
    "event": "terminal_connect_account_opened",
@@ -10211,63 +10223,73 @@
  "terminal_events": [
   {
    "event": "terminal_widget_viewed",
-   "users": 132,
-   "count": 1788
+   "users": 148,
+   "count": 1974
   },
   {
    "event": "terminal_instrument_search_opened",
-   "users": 56,
-   "count": 114
+   "users": 63,
+   "count": 130
   },
   {
    "event": "terminal_indicator_changed",
-   "users": 45,
-   "count": 238
+   "users": 51,
+   "count": 270
   },
   {
    "event": "terminal_widget_layout_changed",
-   "users": 42,
-   "count": 195
-  },
-  {
-   "event": "terminal_signin_modal_opened",
-   "users": 41,
-   "count": 66
+   "users": 48,
+   "count": 312
   },
   {
    "event": "terminal_timeframe_changed",
-   "users": 40,
-   "count": 172
+   "users": 47,
+   "count": 198
+  },
+  {
+   "event": "terminal_signin_modal_opened",
+   "users": 45,
+   "count": 70
   },
   {
    "event": "terminal_chart_setting_changed",
-   "users": 34,
-   "count": 235
+   "users": 38,
+   "count": 332
   },
   {
    "event": "terminal_drawing_tool_used",
-   "users": 29,
-   "count": 298
-  },
-  {
-   "event": "terminal_signin_method_selected",
-   "users": 29,
-   "count": 43
+   "users": 34,
+   "count": 344
   },
   {
    "event": "terminal_instrument_selected",
-   "users": 28,
-   "count": 83
+   "users": 33,
+   "count": 92
+  },
+  {
+   "event": "terminal_signin_method_selected",
+   "users": 33,
+   "count": 51
   },
   {
    "event": "terminal_instrument_searched",
-   "users": 23,
-   "count": 57
+   "users": 27,
+   "count": 66
   },
   {
    "event": "terminal_widget_removed",
-   "users": 18,
-   "count": 52
+   "users": 22,
+   "count": 66
+  },
+  {
+   "event": "terminal_landing_cta_clicked",
+   "users": 21,
+   "count": 23
+  },
+  {
+   "event": "terminal_widget_added",
+   "users": 16,
+   "count": 53
   },
   {
    "event": "terminal_connect_account_opened",
@@ -10275,14 +10297,9 @@
    "count": 28
   },
   {
-   "event": "terminal_widget_added",
-   "users": 14,
-   "count": 44
-  },
-  {
    "event": "terminal_signin_code_requested",
-   "users": 12,
-   "count": 24
+   "users": 14,
+   "count": 26
   },
   {
    "event": "terminal_account_first_data_shown",
@@ -10297,7 +10314,7 @@
   {
    "event": "terminal_signed_out",
    "users": 9,
-   "count": 17
+   "count": 18
   },
   {
    "event": "terminal_connect_oauth_returned",
@@ -10305,59 +10322,58 @@
    "count": 14
   },
   {
+   "event": "terminal_signin_failed",
+   "users": 7,
+   "count": 12
+  },
+  {
+   "event": "terminal_landing_viewed",
+   "users": 7,
+   "count": 7
+  },
+  {
    "event": "terminal_order_submitted",
    "users": 6,
-   "count": 44
+   "count": 46
   },
   {
    "event": "terminal_order_ticket_opened",
    "users": 6,
-   "count": 21
+   "count": 23
   },
   {
    "event": "terminal_positions_tab_viewed",
    "users": 6,
    "count": 19
-  },
-  {
-   "event": "terminal_connect_guide_viewed",
-   "users": 6,
-   "count": 8
-  },
-  {
-   "event": "terminal_landing_cta_clicked",
-   "users": 6,
-   "count": 6
-  },
-  {
-   "event": "terminal_signin_failed",
-   "users": 5,
-   "count": 6
   }
  ],
  "terminal_countries": [
   {
    "country": "UA",
-   "users": 61
+   "users": 66
   },
   {
    "country": "PL",
-   "users": 17
+   "users": 20
   },
   {
    "country": "DE",
-   "users": 9
+   "users": 10
   },
   {
    "country": "ES",
-   "users": 5
+   "users": 6
   },
   {
    "country": "NL",
-   "users": 5
+   "users": 6
   },
   {
    "country": "GB",
+   "users": 4
+  },
+  {
+   "country": "EE",
    "users": 4
   },
   {
@@ -10365,7 +10381,7 @@
    "users": 3
   },
   {
-   "country": "EE",
+   "country": "LT",
    "users": 3
   },
   {
@@ -10373,12 +10389,8 @@
    "users": 3
   },
   {
-   "country": "PT",
-   "users": 2
-  },
-  {
-   "country": "FI",
-   "users": 2
+   "country": "KR",
+   "users": 3
   },
   {
    "country": "LV",
@@ -10388,29 +10400,34 @@
  "terminal_devices": [
   {
    "device": "Desktop",
-   "users": 81
+   "users": 88
   },
   {
    "device": "Mobile",
-   "users": 52
+   "users": 60
   }
  ],
  "terminal_utm": [
   {
    "source": "(без метки)",
    "campaign": "",
-   "users": 128
+   "users": 132
   },
   {
    "source": "terminal",
    "campaign": "Cryptomannn",
-   "users": 5
+   "users": 16
+  },
+  {
+   "source": "terminal",
+   "campaign": "tg post",
+   "users": 2
   }
  ],
  "terminal_errors": [
   {
    "code": "VENUE_ERROR",
-   "count": 1803,
+   "count": 1805,
    "users": 3
   },
   {
@@ -10420,12 +10437,12 @@
   },
   {
    "code": "ERR_NETWORK",
-   "count": 1211,
-   "users": 18
+   "count": 1271,
+   "users": 20
   },
   {
    "code": "ACCOUNT_PAUSED",
-   "count": 588,
+   "count": 808,
    "users": 1
   },
   {
@@ -10435,8 +10452,8 @@
   },
   {
    "code": "VENUE_UNAVAILABLE",
-   "count": 30,
-   "users": 2
+   "count": 32,
+   "users": 3
   },
   {
    "code": "STATE_VERSION_CONFLICT",
@@ -10475,14 +10492,667 @@
   {
    "side": "sell",
    "order_type": "market",
-   "count": 8,
-   "users": 3
+   "count": 10,
+   "users": 4
   },
   {
    "side": "sell",
    "order_type": "limit",
    "count": 1,
    "users": 1
+  }
+ ],
+ "terminal_mb_summary": [
+  {
+   "signed_in": 35,
+   "connected": 6,
+   "ordered": 9,
+   "med_connect_min": 5.0,
+   "live_users": 6,
+   "demo_users": 6,
+   "top_demo_share": 0.846749226006192,
+   "panics": 1,
+   "stops_live": 71,
+   "last_event": "2026-12-17T16:05:31.527701Z"
+  }
+ ],
+ "terminal_mb_modes": [
+  {
+   "mode": "demo",
+   "source": "terminal",
+   "orders": 646,
+   "users": 6,
+   "filled": 626,
+   "canceled": 7
+  },
+  {
+   "mode": "demo",
+   "source": "okx_app",
+   "orders": 260,
+   "users": 3,
+   "filled": 260,
+   "canceled": 0
+  },
+  {
+   "mode": "demo",
+   "source": "api",
+   "orders": 11,
+   "users": 5,
+   "filled": 11,
+   "canceled": 0
+  },
+  {
+   "mode": "demo",
+   "source": "system",
+   "orders": 8,
+   "users": 3,
+   "filled": 0,
+   "canceled": 8
+  },
+  {
+   "mode": "live",
+   "source": "okx_app",
+   "orders": 103,
+   "users": 4,
+   "filled": 103,
+   "canceled": 0
+  },
+  {
+   "mode": "live",
+   "source": "terminal",
+   "orders": 97,
+   "users": 6,
+   "filled": 68,
+   "canceled": 2
+  },
+  {
+   "mode": "live",
+   "source": "api",
+   "orders": 40,
+   "users": 4,
+   "filled": 38,
+   "canceled": 0
+  },
+  {
+   "mode": "live",
+   "source": "system",
+   "orders": 1,
+   "users": 1,
+   "filled": 0,
+   "canceled": 1
+  }
+ ],
+ "terminal_mb_daily": [
+  {
+   "d": "2026-10-19",
+   "mode": "demo",
+   "users": 1,
+   "events": 978,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-10-20",
+   "mode": "demo",
+   "users": 1,
+   "events": 214,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-10-21",
+   "mode": "demo",
+   "users": 1,
+   "events": 272,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-10-22",
+   "mode": "demo",
+   "users": 1,
+   "events": 52,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-10-29",
+   "mode": "demo",
+   "users": 1,
+   "events": 10,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-10-30",
+   "mode": "demo",
+   "users": 1,
+   "events": 104,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-11",
+   "mode": "demo",
+   "users": 1,
+   "events": 10,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-12",
+   "mode": "demo",
+   "users": 1,
+   "events": 17,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-13",
+   "mode": "demo",
+   "users": 4,
+   "events": 91,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-13",
+   "mode": "live",
+   "users": 1,
+   "events": 39,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-15",
+   "mode": "demo",
+   "users": 4,
+   "events": 26,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-15",
+   "mode": "live",
+   "users": 3,
+   "events": 17,
+   "users_who_ordered": 3
+  },
+  {
+   "d": "2026-11-16",
+   "mode": "demo",
+   "users": 1,
+   "events": 1,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-16",
+   "mode": "live",
+   "users": 1,
+   "events": 1,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-17",
+   "mode": "demo",
+   "users": 1,
+   "events": 3,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-17",
+   "mode": "live",
+   "users": 1,
+   "events": 76,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-18",
+   "mode": "demo",
+   "users": 1,
+   "events": 2,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-18",
+   "mode": "live",
+   "users": 3,
+   "events": 11,
+   "users_who_ordered": 3
+  },
+  {
+   "d": "2026-11-19",
+   "mode": "demo",
+   "users": 1,
+   "events": 4,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-19",
+   "mode": "live",
+   "users": 1,
+   "events": 2,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-20",
+   "mode": "demo",
+   "users": 3,
+   "events": 80,
+   "users_who_ordered": 3
+  },
+  {
+   "d": "2026-11-22",
+   "mode": "demo",
+   "users": 1,
+   "events": 2,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-22",
+   "mode": "live",
+   "users": 3,
+   "events": 116,
+   "users_who_ordered": 3
+  },
+  {
+   "d": "2026-11-23",
+   "mode": "demo",
+   "users": 4,
+   "events": 28,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-23",
+   "mode": "live",
+   "users": 3,
+   "events": 24,
+   "users_who_ordered": 2
+  },
+  {
+   "d": "2026-11-24",
+   "mode": "demo",
+   "users": 3,
+   "events": 4,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-24",
+   "mode": "live",
+   "users": 1,
+   "events": 48,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-25",
+   "mode": "demo",
+   "users": 3,
+   "events": 26,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-25",
+   "mode": "live",
+   "users": 5,
+   "events": 15,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-26",
+   "mode": "demo",
+   "users": 5,
+   "events": 15,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-26",
+   "mode": "live",
+   "users": 1,
+   "events": 18,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-27",
+   "mode": "demo",
+   "users": 5,
+   "events": 29,
+   "users_who_ordered": 4
+  },
+  {
+   "d": "2026-11-27",
+   "mode": "live",
+   "users": 1,
+   "events": 28,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-28",
+   "mode": "live",
+   "users": 1,
+   "events": 5,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-11-29",
+   "mode": "live",
+   "users": 2,
+   "events": 15,
+   "users_who_ordered": 2
+  },
+  {
+   "d": "2026-11-30",
+   "mode": "demo",
+   "users": 1,
+   "events": 4,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-11-30",
+   "mode": "live",
+   "users": 1,
+   "events": 18,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-01",
+   "mode": "live",
+   "users": 1,
+   "events": 29,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-02",
+   "mode": "live",
+   "users": 2,
+   "events": 11,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-03",
+   "mode": "live",
+   "users": 1,
+   "events": 16,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-04",
+   "mode": "demo",
+   "users": 1,
+   "events": 2,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-12-04",
+   "mode": "live",
+   "users": 2,
+   "events": 14,
+   "users_who_ordered": 2
+  },
+  {
+   "d": "2026-12-05",
+   "mode": "live",
+   "users": 1,
+   "events": 2713,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-08",
+   "mode": "demo",
+   "users": 1,
+   "events": 2,
+   "users_who_ordered": 0
+  },
+  {
+   "d": "2026-12-08",
+   "mode": "live",
+   "users": 3,
+   "events": 33,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-09",
+   "mode": "live",
+   "users": 3,
+   "events": 94,
+   "users_who_ordered": 3
+  },
+  {
+   "d": "2026-12-10",
+   "mode": "live",
+   "users": 2,
+   "events": 11,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-11",
+   "mode": "live",
+   "users": 1,
+   "events": 13,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-12",
+   "mode": "live",
+   "users": 1,
+   "events": 13,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-13",
+   "mode": "live",
+   "users": 1,
+   "events": 5,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-14",
+   "mode": "live",
+   "users": 1,
+   "events": 15,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-15",
+   "mode": "demo",
+   "users": 5,
+   "events": 157,
+   "users_who_ordered": 5
+  },
+  {
+   "d": "2026-12-15",
+   "mode": "live",
+   "users": 3,
+   "events": 69,
+   "users_who_ordered": 2
+  },
+  {
+   "d": "2026-12-16",
+   "mode": "demo",
+   "users": 1,
+   "events": 3,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-16",
+   "mode": "live",
+   "users": 1,
+   "events": 144,
+   "users_who_ordered": 1
+  },
+  {
+   "d": "2026-12-17",
+   "mode": "live",
+   "users": 1,
+   "events": 47,
+   "users_who_ordered": 1
+  }
+ ],
+ "terminal_mb_hypothesis": [
+  {
+   "w": "2026-09-28",
+   "mode": "demo",
+   "positions_opened": 22,
+   "in_terminal": 22,
+   "terminal_share_pct": 100.0,
+   "users": 1,
+   "users_in_terminal": 1
+  },
+  {
+   "w": "2026-10-05",
+   "mode": "demo",
+   "positions_opened": 48,
+   "in_terminal": 48,
+   "terminal_share_pct": 100.0,
+   "users": 1,
+   "users_in_terminal": 1
+  },
+  {
+   "w": "2026-10-19",
+   "mode": "demo",
+   "positions_opened": 332,
+   "in_terminal": 316,
+   "terminal_share_pct": 95.2,
+   "users": 1,
+   "users_in_terminal": 1
+  },
+  {
+   "w": "2026-10-26",
+   "mode": "demo",
+   "positions_opened": 22,
+   "in_terminal": 22,
+   "terminal_share_pct": 100.0,
+   "users": 1,
+   "users_in_terminal": 1
+  },
+  {
+   "w": "2026-11-09",
+   "mode": "demo",
+   "positions_opened": 15,
+   "in_terminal": 15,
+   "terminal_share_pct": 100.0,
+   "users": 4,
+   "users_in_terminal": 4
+  },
+  {
+   "w": "2026-11-09",
+   "mode": "live",
+   "positions_opened": 3,
+   "in_terminal": 3,
+   "terminal_share_pct": 100.0,
+   "users": 3,
+   "users_in_terminal": 3
+  },
+  {
+   "w": "2026-11-16",
+   "mode": "demo",
+   "positions_opened": 12,
+   "in_terminal": 12,
+   "terminal_share_pct": 100.0,
+   "users": 3,
+   "users_in_terminal": 3
+  },
+  {
+   "w": "2026-11-16",
+   "mode": "live",
+   "positions_opened": 5,
+   "in_terminal": 5,
+   "terminal_share_pct": 100.0,
+   "users": 3,
+   "users_in_terminal": 3
+  },
+  {
+   "w": "2026-11-23",
+   "mode": "demo",
+   "positions_opened": 12,
+   "in_terminal": 12,
+   "terminal_share_pct": 100.0,
+   "users": 4,
+   "users_in_terminal": 4
+  },
+  {
+   "w": "2026-11-23",
+   "mode": "live",
+   "positions_opened": 19,
+   "in_terminal": 3,
+   "terminal_share_pct": 15.8,
+   "users": 3,
+   "users_in_terminal": 2
+  },
+  {
+   "w": "2026-11-30",
+   "mode": "live",
+   "positions_opened": 32,
+   "in_terminal": 13,
+   "terminal_share_pct": 40.6,
+   "users": 2,
+   "users_in_terminal": 1
+  },
+  {
+   "w": "2026-12-07",
+   "mode": "live",
+   "positions_opened": 26,
+   "in_terminal": 4,
+   "terminal_share_pct": 15.4,
+   "users": 3,
+   "users_in_terminal": 2
+  },
+  {
+   "w": "2026-12-14",
+   "mode": "demo",
+   "positions_opened": 17,
+   "in_terminal": 17,
+   "terminal_share_pct": 100.0,
+   "users": 5,
+   "users_in_terminal": 5
+  },
+  {
+   "w": "2026-12-14",
+   "mode": "live",
+   "positions_opened": 20,
+   "in_terminal": 13,
+   "terminal_share_pct": 65.0,
+   "users": 3,
+   "users_in_terminal": 3
+  }
+ ],
+ "terminal_mb_latency": [
+  {
+   "mode": "demo",
+   "n": 37,
+   "p50": 731.0,
+   "p95": 1472.5999999999997,
+   "ex_p50": 265.0
+  },
+  {
+   "mode": "live",
+   "n": 31,
+   "p50": 579.0,
+   "p95": 1109.0,
+   "ex_p50": 258.5
+  }
+ ],
+ "terminal_mb_rejections": [
+  {
+   "mode": "demo",
+   "reject_class": "confirmation_required",
+   "n": 9,
+   "users": 1
+  },
+  {
+   "mode": "demo",
+   "reject_class": "exchange",
+   "n": 9,
+   "users": 2
+  },
+  {
+   "mode": "live",
+   "reject_class": "exchange",
+   "n": 3,
+   "users": 1
+  },
+  {
+   "mode": "demo",
+   "reject_class": "validation",
+   "n": 2,
+   "users": 1
+  }
+ ],
+ "terminal_mb_retention": [
+  {
+   "cohort": 9,
+   "d1": 3,
+   "d7": 4,
+   "d30": 1,
+   "cohort30": 6
   }
  ],
  "meta_spend_weekly": [
@@ -17747,63 +18417,63 @@
   "120251542289530272": null,
   "120251542289540272": null,
   "120251542289550272": null,
-  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hxSzv9opH4sQ7kNvwHJVQJR&_nc_oc=AdrxthHxrGz0OL50TCeVJFQXD603ocmqI0lp0dpCPLUHC6aHEHIHF7hO8CHCZgDA5_A&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=nZWMA3bzNZXNgsPKt85miQ&_nc_tpa=Q5bMBQKe0h8AREOH2KOimoqppL9ouEoNE4h7AjgO0eHlyQtQQOPE2hP_hQKz73Uw6pCwhKmNcj6ursh_kg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXkjE1RkabCadBesKIuiTk68qP_fVS5y0oM5TdG-rFolA&oe=6B28AE12",
+  "120251541791620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/780675011_1066117419335283_8372907417567360380_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9v21_Oh_4QsQ7kNvwHtlvqh&_nc_oc=Adq8dPpLHH5FgjabBDMvzIqUQKbDVSNjBPL-GbUrcKi70WBqkzWeJ8lx6kE3hLHiDQA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=THgG8sxQwIRVdpgMhC-CpA&_nc_tpa=Q5bMBQJLeYHn3nux9saSdveM4xOP24IjfDhtfZhrwsgw-qr5NXfpKp4_VCedmk79-76ePCfMQ98SvMVWvg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVJmeVxb29fMGog0U_zr4F0z1XEFykWSpvpx20hnbpKMw&oe=6B29C752",
   "120251599858800272": null,
-  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=F7SO9ALyS1kQ7kNvwEF0oPt&_nc_oc=Adrj7X_aOg-Y5_lKFipN57__-3l4HlItUOJNDJcpX_JIKBGZCSp4MV3phRQRYzvJRNw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=gNK24gNyh28Hs6ahv2eKhg&_nc_tpa=Q5bMBQK2PkjiKXoVlS6DJxgMz-n2k7fziUXVkSvzV5KULUILeZpX22PQfxs9ifU8LqmWCtbA0Gdhcr103g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUf0uOycUJq6c5TgMNB_a37t44J9jdlzKQL_gvcK6-VfA&oe=6B28C5B2",
+  "120251599858810272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784904199_1070057338941291_2206540396708966532_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=F7SO9ALyS1kQ7kNvwEF0oPt&_nc_oc=Adrj7X_aOg-Y5_lKFipN57__-3l4HlItUOJNDJcpX_JIKBGZCSp4MV3phRQRYzvJRNw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=nni1TIWoD2DKZe3hW9woYQ&_nc_tpa=Q5bMBQJhQRmc63_AjTKAEUnISINofNYqfU4fhDkA7iKKkJFgyRlI2zX1z6OmB2ZIYYLfL15tK6TtU_gOow&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVeUuEAoVVHkQgAslt8dLBTo-BtGbpEmdW1ijjTvXwBtw&oe=6B29DEF2",
   "120251599858830272": null,
-  "120251599858850272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wqRmxNOqpAgQ7kNvwEsVPqG&_nc_oc=AdqazS1DX3xkcyhrDK4SMBTXkE79YN3AdeoshCNAPiKZyZW_ASltbGz5aegBEYBH3Eg&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=J8EVqeaOUd0LjMAVbmIo_Q&_nc_tpa=Q5bMBQILvZl5lvxHftloSjlBZv2tBOTihXYUezDbTCNbRmJtlYO89SehjgEz5sz6hK5Q1FpwRzxbBShixQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUKUeMnK2tLZj5jblVALJEku1H-0OCr-gnTdx7ZIu9w4g&oe=6B28B536",
-  "120251600011560272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oQI7VKEFJFAQ7kNvwEPPvoP&_nc_oc=AdqUBAHSlxs16F0lhPSVavgmIW2iFOGkRC4NKCtq8SCV0pk1DOEhbFpljI2l4KoD9kc&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=FSj6dC176D2igEwAcSXeSQ&_nc_tpa=Q5bMBQLDJsMkxU6hSm1gE-oPQ9mxYKPbc8Z5XeJ5tRzxQacBN4wgX5ZLFgcekA06aaoKuTUI4Gi5H878nA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVeoxvsdqMABD_hxqYxwWVThSJfsOT5H6TfStXvE3FhEA&oe=6B2896B3",
-  "120251600053410272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=r4MNlkko_JgQ7kNvwG3Ck6v&_nc_oc=Adr451t_8nUhukJp1Bv-iUp5c1bldjanb3o9v7wY_d8iyJTmgLyO1mvcN-yvDBFFZVk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=SiZT3H7eL08-bBzkIYylfg&_nc_tpa=Q5bMBQLwr1mmgEHWi9MBDiRt99dpXrpLc9rwix8aDIxJQq8-1LW3giVBFJRDOhMPywWVw9GsD2z02RaCcA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV-R2jf3S4ESHNHU75N_ItemvFYqI03bfJO7Cp7ShwNKw&oe=6B28A71D",
-  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=x1UcUdNQm6EQ7kNvwHhWFln&_nc_oc=AdoJ68E8jwGYUDFV4fquHbi1eB3dyfToMGpiN4qd4pchRrXMxltyQLtM1WoRdypp8EM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=L7sW5QbFZwDDYHkbBonTmg&_nc_tpa=Q5bMBQJhXbL8XlahkH6G7iroHOI9nJeqocyzpRyi97szs9Ka_XfbM6FOGWNva4Z4QOr0B9vkyTx2dqlBsQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXxbPrLOjclkBrXPoJ0kx2eTP1_BUF6zKdKsHxTnIBfjQ&oe=6B28B9FE",
-  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Qpd_c09lZiAQ7kNvwFu7A3n&_nc_oc=AdoctN1F-jKz4jL7uqDwPZBh-nDpSpAx-rA5ggyvDYE6Gn0xitWjTgXupvsOqa3-kec&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=WMpsRZ28Oe_H3IRa1pm25g&_nc_tpa=Q5bMBQKK5LPXbvrR13iQjlPAGivlRbmd2RlFUtsqrIzLT7OzBTgcuNFk1DpopIQX7pADP1HZSENSgOxBDA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQU-IKjRXrz7E2GuMM-VHZVpl4PO6A7ZkINdm3XkZD98SA&oe=6B28A61F",
+  "120251599858850272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784597800_1070055695608122_8327765869920826134_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wqRmxNOqpAgQ7kNvwEsVPqG&_nc_oc=AdqazS1DX3xkcyhrDK4SMBTXkE79YN3AdeoshCNAPiKZyZW_ASltbGz5aegBEYBH3Eg&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=3lWgXutxUbZz_smAThuNNg&_nc_tpa=Q5bMBQL5oOdVXIpJ4_2xJRGVTVtz82hIEBflcIhaClFEDTWZhghd9qlTPyDYFclYKtlIvXJeGO9tqyC4Pg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQW8WqEoaLPReC1Ib8S9SApH86SgwR0LFWE_9Hwa2LoOIQ&oe=6B29CE76",
+  "120251600011560272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/782616440_1070060685607623_2595426264156122586_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=oQI7VKEFJFAQ7kNvwEPPvoP&_nc_oc=AdqUBAHSlxs16F0lhPSVavgmIW2iFOGkRC4NKCtq8SCV0pk1DOEhbFpljI2l4KoD9kc&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=dwbXcJOSYDU3nINZqmXUFQ&_nc_tpa=Q5bMBQKEGrdI2dw7KALYDysWZhjxapryzw7J38RGSThZ-dzLEAGwG6au9dzabqaN68qiigzhxZyG1AtMuQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWyncR3ktkViNscSOR-oLyyRgcEKtWU7l4n7vjiH52kAA&oe=6B29E833",
+  "120251600053410272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784819227_1070062445607447_8159709494636123640_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=r4MNlkko_JgQ7kNvwG3Ck6v&_nc_oc=Adr451t_8nUhukJp1Bv-iUp5c1bldjanb3o9v7wY_d8iyJTmgLyO1mvcN-yvDBFFZVk&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=C0CvidLS2ZBa153oEwmhbg&_nc_tpa=Q5bMBQJloK0RoePInWjp1WD8EZ5PyLQW2vNpKObcHCXcrXlWg1r6cToccjsvZGEVhbiSskPKhaZ8SnK7UQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXtXiMPQY5WRoH5ASMcfXOtyq60eN4yozl6hxfC32ckCQ&oe=6B29F89D",
+  "120251600072020272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786429153_1070063705607321_983681614321277328_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=x1UcUdNQm6EQ7kNvwHhWFln&_nc_oc=AdoJ68E8jwGYUDFV4fquHbi1eB3dyfToMGpiN4qd4pchRrXMxltyQLtM1WoRdypp8EM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=q4PxlqlrEXruxf0KNj23Rw&_nc_tpa=Q5bMBQIpx-Ofa-LZe_utZCRu4tlLoRQi09H-XcczR5h_lld_SemlgAzTDwi0tnCA9INLUZdSci19xBOnIg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXHHZuAjFG8qJ3VouxumRFf5Z8zLXYtnILcEqkOIOCDcQ&oe=6B29D33E",
+  "120251600090640272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785777765_1070064955607196_5417618179343208654_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=cbPmCs0I-1YQ7kNvwH1Z8bf&_nc_oc=AdrmhF-Q_yK2NDPKnBvERdaz-IcwAiIP9iz7VMYbyi9B7ePrOJNwabLWojuZMSJeu0c&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=wMarICW9-KlngjVyhHUe8w&_nc_tpa=Q5bMBQJ3NtNpIBtfl_0g0DgQi-0oR-522Ffsxbtq1xz-GmWY-b5JaARXlsS1fKuHFquFg0oWp4241GMuZw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXrec5AsHJh-l1_5PiumwAJaCvbKb-mJzo5zdd1aOVM-Q&oe=6B29F79F",
   "120251600142580272": null,
   "120251600142590272": null,
   "120251600142600272": null,
-  "120251600142610272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=TYT-mwABimsQ7kNvwHJUVNe&_nc_oc=Adpa62xy1YV3PwY0b7AQiOtZHqYhtqm4d1vWlV83RSPyyC6zZ_syxgs_HjabU8jtJEM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=GFKTH7ek3YaCxTIr7Ss-CA&_nc_tpa=Q5bMBQLI2LCWZkJUKb-T7H_ULi2jcvZqW2gWjksorl9nAoOuWHUY0sW0_8WcXU8nLVQvTje3JfzcePHUMw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXMN4pV6XvqPxo6MsBwZTlHpHgxHHRywhm0Dk5poww0RQ&oe=6B28990D",
-  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=XAPh9Q7MOUMQ7kNvwH_8vRw&_nc_oc=AdosQph3Q_9J7kJDjIOOJUitA53NsSbCsIjKdndb9Yz6_IUnFdwEcOqOaUSa_znELgI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6uaqMm9SOay1G4ETUl-Qqg&_nc_tpa=Q5bMBQJnx3nt9GIfQjtGDLXAONoGHUgz-ZvM7o1M7tZABAjpTvS_sHAO4pMhhwOF5vMXFxkXffq-o2uqeg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXEY54axDY96qEmwT2QmgkO36ATkJn7A0FVRql9TdraAw&oe=6B28A0DE",
-  "120251600142630272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hn6U7m3H3cQQ7kNvwHs20RD&_nc_oc=Adpy5Y_9e2IJJ97D4Unp7cK4yvmqm-R5Nta-2FqmNTUzZZcDKEMUqfLD-CNLNz7Ucv4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=rvGAq3nvS5bIYewRQiJbkA&_nc_tpa=Q5bMBQIscs4-ecBmNBz2t5KT85_2HoExXlnahlZ7RiBI_C-Le0uRJpWgbWKugaJ33sFCM8nQmqTTMn1wDw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWUKxzMX5Bh8KX5K5iVmnvbMoa0hEqysMBYqwFDjPiIWw&oe=6B2895BE",
-  "120251600142640272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=u08njbJvc7QQ7kNvwETbAHk&_nc_oc=AdrDJDr5Sa9mcEdWzTrSVdtmdUl_vDCIN7jD4pY-zzmurvpa3Y8ycVm5Bqcx6E2N4Ew&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=_0t_YriUyx5dBE1B9ksyEQ&_nc_tpa=Q5bMBQKoCTSXwaqXoul029QC2BWxlEsI3GPc1kFCj9oZBMDXRpwsxtdftAKbmpAEHaNESSaM8bURbVXciQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUCuU2K1yNeugL2bNDXNuzIw8-F7iL4nVJFrkRpPB7vXg&oe=6B28AE82",
-  "120251600142650272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=iV4uMJdDamIQ7kNvwEg7g5s&_nc_oc=AdrH3ayk3D9PrqlN_0_F3a1jGOKez6um6Q6F1mYYHopBzPqe4HhBzVJqnErAtEp8tnM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=UVxy5DcCGimBxo7ggB26-A&_nc_tpa=Q5bMBQI9NCdjYz7Tj4Q4iVZtOxetv-8R4zmLYStSZvjmqVwAQJk1JOQi4YUi5qTTDdtJGWyPMk9PG3nheA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUEpX1jRA6ffqoa5W0rWZ9P4EcnqR39al3SZbH43PmNgQ&oe=6B28987C",
-  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=N7CFe9q-AdMLvGHJ_q30lw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIk5MVJdm-iDYxLerClxzWyI4R6E9GH43f3o7nsSSICVI-VP-5pfjWFqCovWayurRkwUud-bnw0Gw&_nc_enc=U2gIfNpnpS5ZNTpBcgCWg7qPRd0avBCGBnXKvzBWxcuQueI8w7CtVtD1I-g9crfUTshg393vYrgt9G47oV8NdOncKL7qK9l4-iM4dJnhZoa9yvs&oh=06_Q3_GAZtLDVW0mOJacClh7sU3Z6Oqeb7mx4JGF1vKcpzjl0XC&oe=6B24CF3B",
-  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=2V66s-6VzevDZVLQcaciUg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKy8XHIb9_yTropic_iocYymR2VOWfU5n5LME1uJ_ORH0ZoCugkzW7PH38KXEUVLVcEAaTvbOk7Jg&_nc_enc=UxkvZppEzRLu0AmTz2jwElv9-Dh2rzPdrZC-KRxTDpeg-BuC39f_8TMfkqLWsm1tjIRTFXAGlgbw9O44L10AwBylerGJZb1JDyMbacVYwvgBMCg&oh=06_Q3_GATq33RJoEw3dq2zuHQk4Fq0K2Yc_nc0R55rrx2bzElZ-&oe=6B24C512",
-  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=wKeHvl2453h9UwEMtJwhrQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ55vLxJISQgudOVzx1kp7g2OoIOe9LX1-KiBNLv_oeqy59UjcrARHdA5xp2Hj7H_dVNIiCjTvNNw&_nc_enc=Uw4jWsDuPJu62uU8AQ5MOfXZe56p4fwMVapRjYxzWNoLsO6-N8yXPJdj18uzYSTAB5HfTPf2AaKYZg-_i7E-ZST5blxUUI-M3X5V2kXd5Q7rbxE&oh=06_Q3_GAVaLcR85nnY6D2nsAot2dfX6I2sW2yN5b-tzE-tfykpE&oe=6B24B4C5",
-  "120252565817210272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=u8S8NPbtDUY9-AXSRN8d8w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIjP2-eNqoaKNcQ5X-3Xohc2LZ4w1FCtf3t33O9SZu520n0j3T8uvmdwaP72Eeopw6tGwhM_fWYTg&_nc_enc=U6ln2ziqjD1VUmXf2mx97m-wJOYmvmhXuQU2if_TpLOUMyn5xb_lYyhNWx3dTDDsSGzvITeosdA1KdI3rqOyL9C7eAIv6KsvFJWciKzZQ6dOfMg&oh=06_Q3_GAS8W6kn6S1CRyxpc-7a-aEjs_CO5T5BkVUAqg1sDwYGq&oe=6B24BA7F",
-  "120252565817220272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=T9iZHYuTnskQ3f6xXEmR4w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJWpxLr5rQcX2h-_kZhroxcOs2wGuGf8Wr5tJYPw-_iC_iN_oOuk2ukvedHwAZZhrFzUxWFkpu-3Q&_nc_enc=Uy7fdp2wBqOb14ZVfr4f1YGzTzXwNXpe5buPvAHLptXiI7nKZPbOWbRr7H1cqSr2gURYh1RWXQCSElXCAlMdIfVQyX6Na6osbolbtgftdhySXvk&oh=06_Q3_GAdn4c1O3leEOqrcN2-Aa6dnl4aOxzj7ngv-HXmJOWeAc&oe=6B24BCC1",
-  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=AGZgULzK8hOeL6QZq8bu7Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIgVchwEk7k22tmdeDO22Wkfg1o7A8JolFcfWQoxjz9b-6Tfn4Kcs1oMhLpWPxGLoBf20D7xosgaw&_nc_enc=UxO5Lv_N8gN9uHKF_m8X679sa8Gghqo5dMDqRCaROm7EQgLO6YAG9cc2dwk7rE-eTT8HsaldA4PCIpORQILzcwwSP-Qs96S18_zRBQJ2p1D1axc&oh=06_Q3_GAay-1BTD7qwOsDgMW4o-e9cC5-fFrQhLkanFHpQ_xKGB&oe=6B24A99A",
-  "120252611911620272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=vUXfWi8saFbayApPrNoZyw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKDWMa9bDIOsLHnw9sXPCy28Fhzzza6w0cwo5kV8JNVZl-f4JeaIRaCv6cEKqN9a8hhyIUu6pHgRA&_nc_enc=U-BOT8YJ6Igl7bnkXfWoDozkFNgKtsTAYbUzyhAmAUs6rU96_0oMXgUPWJmhgUy6yxtI_QgmCf3WE2qhCPGBvA5xDRAZWbqrYQwjsWsFOOG3fCE&oh=06_Q3_GAf3ubv8dvzSFp1AbH5Kpf4q_2mraLOpu5CxgYrYczB14&oe=6B24C1DB",
-  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=fDcrwIRwXdFv5_IcnoSG5w&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKpsVX988cIk_8VnvDn1ko_TfU5LTKp27yU33nQfDjbQm3XXEv2rA6y0kTN0Wj9Ftl3qOiqvXd5Hg&_nc_enc=U3AtZa7jj8Y4_ABIMZN--4YxbQqoEdT02usak-0Yxe3V6Z2w19GrJtfnv4aCfr3mvL5geFsh_AMHAZWS2P_z1hz9XHYWRUHLDFHcQQOknYjGX0Y&oh=06_Q3_GAdiZC0T2xETe4wYCrQ24wqljhmP0lLXOOvkR-MpsZVgz&oe=6B24C88F",
-  "120252614153990272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=zUxxSy8W3Cdg8csfcFbVkQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLAEpWQjGGyI61XHB24XaWqFHEUs56QFqKYPc4mwamZGTlUfZnTeEHJS5Pejd1z8Nd2ATto-11MOw&_nc_enc=UxoQHO18eKPvBs4t0r7Hy3ePM3snAh45Dr58-WTDPFllh16D8syA13q1xi4Z2kNaSwF-YKovIFrOD-eiJJi-0ACFDvAWKGKcFS5hIoCBkty7G0U&oh=06_Q3_GAdQoyvuKc9Q029mJMUpd4ZPT3bveRuvH5jz9yFfC8pnB&oe=6B24D792",
-  "120252614311940272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=To-_1S6GZwdXQCTNGFlTAQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIfDCQjw52oWvNkfWBrcOSJkz0WoB8y3Ropa-3_DI6tHoOUe_sVSyjzpL7C9vEkmdDEnC_iByj-dA&_nc_enc=U1gL2M4FMwYIzoPgB8iM7J1ICkPraFdCwZlfJdNv_zsS7y1cJ-HZ1CQdA4-agUqpJJVonFQVT1lZXUOXsLxc0VG2cAaiJTmHo5pQuDmg6vX4hOE&oh=06_Q3_GATdZ-wVUG-hYLd7_hm_RiJ3c_BMuEAoa-bsuFmJSJJh3&oe=6B24BCBB",
-  "120252565817230272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=hwl43ZBirMyZckLpBgEg7g&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJHbk2tfSTkZeB4ND1nf3vHX-N_xXzqKUCLkQ-7P_ydl-CoI0B7Ct786C6pQ17ZXHWjZASEV4l0_g&_nc_enc=UyyAlJk8TX3MyovQFOjcWOwEU7Nu45Lxv5bsHU4AI4lH3falbehJskzlZiV71tNTxsvikmaOkRoJLrBLNaRdxvsthzAvvAXMruEZtRQizRm0_zE&oh=06_Q3_GATVYVvNbqPOKCA0BR7fcvqEcPNEiJrzvsdqKDadkuYpM&oe=6B24B3D6",
-  "120252614266610272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=JKJvxTtTfyD8NkOu8N49_Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLGvevacBK6otOQFYj3KHsk88HYUqK_m6uhP9U6stwc_t_ZLpkSS_yRJLkJpJ7uIcsfBuPGDe6R8A&_nc_enc=U-X2MhuO9SuaMgElP3nWgT_0nkwl2pSoZqe6thg9XAezcbBPykAM51daCiHTbmNWz0aNZpZ-CRTsgaAA19Y-tRU1QAjyLA3AhgxmznjSFzanh80&oh=06_Q3_GAYdGQjZ5SQO_y345TtIPdEGNxSxXbJiVf4XB3c0EdsvX&oe=6B24D361",
-  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=bvUSLw6c4_ycf_e4anBQkg&_nc_tpa=Q5bMBQLoVYJTtrlVLWIQwk8wxphEdibHJonn4MCkUBJEmvmP3WE2khrFbpghWt8SEw_jl3l9FkkPR64vwA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWNMCoiA_cToSyWGmr9snAkszHj9x_IwzzRmUnca0j4qA&oe=6B28A1E4",
-  "120251842391040682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=YzznhSyF_AgZoMGcrLpEhA&_nc_tpa=Q5bMBQLpOZ9NjNRhpDUK2nkZcTXe3_EkA2U8B4LSn68MGgkFLpM5IsqMdJ1pg-IKL1ojpZ9_ZT6wzABZpw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUYU2dMhtCc3QbwvpvpzVk-DLnP0J4t-QwZVgu2YWN6Nw&oe=6B28B990",
-  "120251842414280682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=-yi7jHXrdzsYMZ37icXdGg&_nc_tpa=Q5bMBQIf-YTO5e4sAYuu4-tpFMnQpWf2TJFnkXoXVjXrzuta-eImP7rNvjbrIGFAIPGoESUGXVBVdM1Tdg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUHdxQmCWJlMnl7-tvd7cVUhRsY46LdF92F-mPFGWiFqw&oe=6B2898DD",
-  "120251842419820682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=sF4auUguqemyrpcm-Ac_Dg&_nc_tpa=Q5bMBQLo2M-CU-EyYbI_nz4onUIMicirhDJL1PLZ-zZTuHnnp0R7QslE3q-cf-5N0v-K1Pxzns9SFwtOxg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUlKmE_OZ3hpWmRJKrumT1RpFywNU08IKAdtyxwm706Ew&oe=6B28B56C",
-  "120251842422120682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=HqM8teWH1uRjJEg-d99a1Q&_nc_tpa=Q5bMBQL7Dx6EYTL3LfLksSopYZURiC3uhJ90qdYhBzRlvnoAOwraRKuIc9H-kU_EJQGSEYuX4qI-xJ817g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXtJ5iORkjrK1a0q8SR1_Sb1y_dMArP9Y7FG7RFPRlTug&oe=6B28C3E4",
-  "120251842427370682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=7ndVUJDfHzO5h4P6B_hwog&_nc_tpa=Q5bMBQI3UK206NAsPzLYq8lQc8oYjE7tMTW2dEAkxb2bNOhpuHPLBSScPPx4PCYgIRWaWQCRaXYWiLJ3yg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWHmxFprJsojQWKeyJxcX1W0ORLcqDIJlPoHN8taniw9Q&oe=6B28B86C",
-  "120251842486570682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=6HCU6xDFJXOZdRRNViM3og&_nc_tpa=Q5bMBQKwXxqngaalfCkEBrFD5k7OgQBQdD94y0xMEfZ7QClSHdQIGQOrI-DwQUEVNEesPbp6Jqz0_t4Hyg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVWCTWadobg_3daio50I0KBsfbcr6GwcnC6pVeOL4dwPQ&oe=6B28B56C",
-  "120251842486580682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=_DDoDfwXM45ZXIiQcZiRdg&_nc_tpa=Q5bMBQIqSBOFsWCbgF369zcFA5MDfZVEB4G1S5Zq9cd-u8kTBMkJd5dDv42Xa4LD0f8ooLqew22XLgkgwg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUQE0myNmuCxCo6JPuxwmQ2zC3RgAR5NoqW_-hvlWsLlA&oe=6B28B86C",
-  "120251842486590682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=PgIZXIVLp4NQCj0RFeQMzQ&_nc_tpa=Q5bMBQLs9OKOT2RSJVTWEEiN8cSz8SLMwoEhxp1bUbthG2DE2I-8W8Ktt6rSWQ6H-cnvHiV9ueVCogNpDw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUwalN-WALL8za7turu0AN0GmKQALNXwSJNWMwhvjWUYQ&oe=6B28C3E4",
-  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=YZhdhXu4nq8WzNaeI0gnsQ&_nc_tpa=Q5bMBQLfX7pzGIQTEQ4aRAewH6g8vcEHjjaXcd3naZrchpgPQfx9OEnbmAULt70qWuh60PvjIGQZS6Uslg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUMdnB39aeyJ0HFOr6hgRcHWAWAovBNekK5R1ibeJgk0g&oe=6B28A8AE",
-  "120251842486610682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=lXO6si_TAq6KZNr6d8OxaQ&_nc_tpa=Q5bMBQKq02JlhRMx4l29W4iQ-XbkC11SvzazTRhy8OT8nIPBXe8Jrc0MSCCZ_pcnp84ydAJdEgAawn_YPw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQURQiSaHApw4jD9YPYXYjvt5c7Rx3WdNCQsjsmtPu6Enw&oe=6B2898DD",
-  "120251947868090682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P6mvYQxdQlUQ7kNvwFy-1Fg&_nc_oc=AdqBhaoq_nb7iA8ESfaBTrxwkZIWGq8CbPNgrRo2893hY3lJRQ9FuXaaoiLekYP9RPg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=TT5jcR8ieZDg2kSzVcIRww&_nc_tpa=Q5bMBQL7S5fEpK9CsnW1rc-pXrR8B-kOBaMUKv2nZDCtKI0avgWtZeGuRtxm5LL3AxLTFQP1n60K5zJpEQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVSwJIyG0_25UcAZhOoYhVNFGm0OtGoBNiMsR8CGRT9Xg&oe=6B28B56C",
-  "120251948038250682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=ACRGq-ciMG4_IWS6btpR-Q&_nc_tpa=Q5bMBQJmwyC7uPAAvocLCYQ1cRrHndjB1QNeBtj0klxZkku1137PQvUBT83yWLgUvGMlPpNrHArN7m1VBA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWj3kGeAofHLW5sXONJK9PYyOwjaaXjocl8oj_ggXGA2A&oe=6B28C3E4",
-  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=X2_WK1oDuQq91hV_y0GjdA&_nc_tpa=Q5bMBQLbhh1bxI-HBaZmrXaLykCvBzcZECJrHdgnVZeUFAgzYBsiabB9Z2AGNtpzleJ3LX1y1eiCmGEkAA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV987tI2NG6xjV0DZPkghNAcyzE6Q2SbC2FeSDIKjhFjQ&oe=6B28A1E4",
-  "120251948078080682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=iJWSAUCtSlyjRfmRex3T5w&_nc_tpa=Q5bMBQI31c17kc-9K5icD8muFlnSXY5pPm81sxSd-mtpMWELdWIUwAa6OdEx57RgvOXmVggAFMAZAvZJ8g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWDDRlASfyJX5-VRFS_KuRJZWf9t79q012hcizgF1IvWQ&oe=6B2898DD",
-  "120251948064680682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=b73Y0t9mQz1ivgIuAcBitA&_nc_tpa=Q5bMBQKB2luZSlCmL4Dhl0ffdR72KUxSZOAIgGqu0198rZKiLP9C7VsOH3-CRzG0F8Ajvwe-B-LvZNg-0Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWz4OOng_1UPS10OGTtd745_mYavjCEjaVClY7f1FxmKA&oe=6B28B990",
-  "120252127111650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=hLH4J1TwuzIoxwkzx89ZTA&_nc_tpa=Q5bMBQKGSM6WQUlL8SgJi6fbs8paamK0keBD0bSWoTJBw8FgCdDRT2s1j3FJxSyNhF4LA8nh4_UrLGhb6g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWPNi-Tq6ktVB1TIYeMWTm_c2eJZjdKCOzjcnP43AypdQ&oe=6B28B990",
-  "120252127111670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=eQ0RhbGm7koQ7kNvwFV9Wte&_nc_oc=AdqZNwjP8T2hwLRGCT5GFVtkzuethbpVScGEn-OFOdDzZghkIWCyQkZwMxMmQ-zx4rA&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=Gn90pBbiB5qmabsbxNyyzw&_nc_tpa=Q5bMBQKMpOihzdzfk8N8bf_ys51O-3nuNlRcI00TiVHmKOm5AlaJUcwK0Ppcj2GG4cY_VI4ahhrcm3iU9w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVcKRa4sJFCh5U0flSS906DQ6hIXN05zlnM59Jh-sk1EQ&oe=6B28A8AE",
-  "120252127111680682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=h_Iwsgi5LqB5w7QLsVIstw&_nc_tpa=Q5bMBQI0kKORUrRFM50ehdXX87WVN2wM9kgK9FaWV0vGNU3QPlo0Jn6CvW5DBW6lgZR0DplNibYXuXV2hQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWAWsk7pAvedpg5HNGdXi23lOb6OFmZxmSqGe_ZokQjRg&oe=6B28C3E4",
-  "120252127111690682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=v7tIWIRoj3_NMyGuPQYD-Q&_nc_tpa=Q5bMBQIOcbF9CSti7YllBdoghjE5CI3jfk8LZxJoOVx-vIPFFSCjRvBT5QdLXcE7pypukG6eT4GNmupFVg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWI9VQOFbrnTykjlnS-G2Pz0GT6tBkJrk-Ohf4oa7NJXg&oe=6B2898DD",
-  "120252127111700682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=LY7HSpPdF-G8IDBp3sIlfQ&_nc_tpa=Q5bMBQIjoYmNR5yajK5TVsJIPrVsiYCIr5hHZxkBlybHjFsXpO3uggdpn4Ub3asSrk4kBcL0XpXqiA5btA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXm_DSta8zh5gdUr0AP-v9Yhvut-2Zx1FZUz4NcQWK-tA&oe=6B28B86C",
-  "120252127412860682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=kT_Scqpix4PxqnN5hkAFNg&_nc_tpa=Q5bMBQJ9PxxXWms-G_djsY1ybun-ZP4AA6ipcWoHmQLQoC9VE7zeQZ13J-EZ-LR3Fb8nvBF48nYvw5ptUg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUIm_VqOny34rt7X7Qkhv-cltcV7frT61SlhPKEDPT-ew&oe=6B28A1E4",
-  "120252127412870682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=NLdwze94d0kcS4UGEUqkNw&_nc_tpa=Q5bMBQLvEOF3pHRuV5X_NpwFgsL7lK3iLhh_dyqyZ4iXgs2vuc-LUpsQvKcKD1u3SsOg3Me03R8m-nUnZg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWjN_noS1IvTCRqEGnkUpPJZDsS0isPkmz-TNIsZoqGhA&oe=6B28B86C",
-  "120252127412880682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=lQdppIdQx08OGsOHaJJV4w&_nc_tpa=Q5bMBQISLuNaPIh-u3d56rrv49PzUD-Oq9QZFybZpYqgRIzh0kF6znFxzr6bA9u4ymx5GfggsnKN4uc_fg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVHoWvgteDH-nu_8cltNVFKoV5BehENAeSStPyYqjgGew&oe=6B2898DD",
-  "120252127412920682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=K2XwJQj-N8wo5qfckvZVaA&_nc_tpa=Q5bMBQKDmezoudkFzWMp56YpmSSTrAk6OvzQb4b7dSka2r_oVGBN0uBXVmwp4yCE21ATp3PxoPuwafOCUA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXkWSoQXrRGbkA03t8edvuEk6OcAH2mHFyh_TZ3AYbWQA&oe=6B28C3E4",
-  "120252127447650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RETddsiSYX4Q7kNvwE6TgCS&_nc_oc=AdpxDci_l_CAOdg845OlV4aXdnXoBaJrwCxmFLyN_aGH5-DJjjD9FNGsWBPqVJSvIhw&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=UqjLHAxIEIy28Ac3ySD6gw&_nc_tpa=Q5bMBQKt7Yq2uArkw-LSEBzXpwHbY8nGxvindRhTvRmxDrwX7DVkGdfWJPp9qcYqxUH_Sls-vL6CcQ2o_A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX_qS8Zdq_INm_0pvYPcsRKtXDPWEkYfNW1qOuyjyusIQ&oe=6B28B990",
-  "120252127447660682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=i-51LEIQy30Q7kNvwG9S9ur&_nc_oc=Adr_twFFYYtlOAv-sIoA5oEr070MvNhd8E5LTHGpGAfPVceCUHgz88OiTV_oXNE9nEQ&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=NqSqbVFph5jM7tiCFxySzw&_nc_tpa=Q5bMBQJoj0DyApCFuc1lMhMe1T4X_YDG8q-_oLmsvEa6HZoc0qlaPZB1xzx47Lj7xRqlWjB0osBNMeEjCA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX34Xtn1O3OHybyZ5deLaA5-vGgjz3a0dyYiHEVZQEEEQ&oe=6B28C3E4",
-  "120252127447670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ggr8XcRspDEQ7kNvwGEbWT0&_nc_oc=AdofUBp5BPznPTuu3205uZqQMZyfjVjbS3RNe65hWKMtTokcM9oZ6YMeaY5LktP1SOo&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=ibAXTjlnjwRHzF6S8EppNw&_nc_tpa=Q5bMBQIrsOm4uGOi2d5cCJN60QrWVq_w6aXscfzJoJyPpkdjLNhrdsdKZg9V7oqnJCrv7ZgzBbppEPYcKg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWHoQlEjrYZUqIElOguy1fhcSQIeI-zlhi9CCEuuxpPdA&oe=6B28A1E4"
+  "120251600142610272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/785060433_1070086118938413_3880661223052655553_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=TYT-mwABimsQ7kNvwHJUVNe&_nc_oc=Adpa62xy1YV3PwY0b7AQiOtZHqYhtqm4d1vWlV83RSPyyC6zZ_syxgs_HjabU8jtJEM&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=8jSeRqb0-zoSTshJJ64vxQ&_nc_tpa=Q5bMBQKiwiTrBZbXzjHDzxXwIak98oOefxs-BLBXELLdsQxBg3ujce_ux0ix_ddoD24vEHRIttY5EVb9bQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWNg0zmV4tZht-btgcOnSVT-Xkq0sH484O6sbnouw2ivw&oe=6B29EA8D",
+  "120251600142620272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/785739186_1070075998939425_3504045407733106482_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=XAPh9Q7MOUMQ7kNvwH_8vRw&_nc_oc=AdosQph3Q_9J7kJDjIOOJUitA53NsSbCsIjKdndb9Yz6_IUnFdwEcOqOaUSa_znELgI&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=du--7X7fGVVjebj9QXh-9w&_nc_tpa=Q5bMBQJ3Ml3HFImjpvnx6ItCN-9afoEWShbL0Y6_atgG0uyb2HC_x7I5RhrBdyxdMYkGaOZbT3cMwzHONg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUT7qj7j7mwuPqA_VSIBADnrj_YNrqiGDTO8CS6CVycKg&oe=6B29F25E",
+  "120251600142630272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/784694567_1070083608938664_2075450433369714535_n.png?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=hn6U7m3H3cQQ7kNvwHs20RD&_nc_oc=Adpy5Y_9e2IJJ97D4Unp7cK4yvmqm-R5Nta-2FqmNTUzZZcDKEMUqfLD-CNLNz7Ucv4&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=8WD8nOeUeM4qaho2cL73kg&_nc_tpa=Q5bMBQKooY2lebNU23KeydgqWQvi_7u0dDw4lyelvIqt3rRslw0DfKo4UhDL8pdEwhClcXYgRF0KvmfRKw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUwFStYjz7SZsyvDiJJn_eRUAgepFZgKb38pXAU2sG8SQ&oe=6B29E73E",
+  "120251600142640272": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/784597804_1070078515605840_3241966432541898211_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=u08njbJvc7QQ7kNvwETbAHk&_nc_oc=AdrDJDr5Sa9mcEdWzTrSVdtmdUl_vDCIN7jD4pY-zzmurvpa3Y8ycVm5Bqcx6E2N4Ew&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=PQN5GZp2jO9rVB7RjIg7BA&_nc_tpa=Q5bMBQK5GWB4VnmZT87VAJXJqAbPFZwAzrAzkrNsGfHAVjKLsVYlABCuTFnlztt1TKBpYXf-H49yFSHGyg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVT15n0H05jNBB0yCy40JMaOvo0CYWk_MCfAzprvuAOwA&oe=6B29C7C2",
+  "120251600142650272": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/786423525_1070080068939018_3095448568383683870_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=6Ep6uoMXE1cQ7kNvwF7OmHR&_nc_oc=AdrrrKHrfsccopUkVGH217-uqYRy-R6niXuO4b7yf8efrNjLCscgDUlFl7LZRfeRDxY&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=wChVlDpGV5CIPW1V3XSYZg&_nc_tpa=Q5bMBQLXSnK6IB4JfkhRbKphXrryjwQyvi9PUc3-aPf-xinUc-hdF-wBM-mN2OhJ3tpGA-4BzvImzswoRA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX2V-EhWgtHUJnwLCQITV6NqP48bZMSBwcF9k78p9FXzw&oe=6B29E9FC",
+  "120252328495670272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7651636926482195518?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrQvoeja-_WYVqurMuwuII8bMCvWwOx2KFZYP7BdfQOM8oH821TtRS59PNn4deK_ty8JYFxmz7jFUnAZMr-p3u19O08aeTUuo4WWjd4oRS-zHyBw7jdOqHgk3zaxcwfba96Ki0mCdBe-GakxKBeSxd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=bjQ4w0Hx89VH152G8e_6IQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKgQkTe_WUxNpLYJBYZfV4zQQvg6PThTUaPUOHs0wUaWCkzcbpL-USjTjII2mI_WouCjnPb3n-n-A&_nc_enc=U12AeRnO0tbjidZt6xiVP1w9G0rP44xLyXHzvROZknW7wTgxJEaeXW3GQpSriPPQ6LWHyS_Ph6WhBvKNZikDbZ9jid2mbw-xkQtra1UsmFl9-60&oh=06_Q3_GAaTSjFqAJwyc24RotwMaGD2qaeRdbl73v8XVYCFi8hmw&oe=6B25E87B",
+  "120252328495680272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/12045703034225709125?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKGMf7dUUYqrzqE1uh1-la21x2lEj-L_ds2lSpk3lfgV7xl-rsPA9xw-vU9jfTGrokhyppkKBa5YmzaTe0SboXCJIWuZWGSDndLKW6098_OWdX9LG-72iV6GUjy8THBaKvpI2XTPEPsM--_x2dUZd3l&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=j-LTrZGcHa1GTyAtM4zZrQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLZR3p0pVHEJs69oPefWwaRT-BgRnMFUMrvMWO5iWAxURXebSSR-9EmUqqtYtEv1d7NAaWfxOZD4Q&_nc_enc=U5O6HRz8SH20GB-zOf0YiS1P_amIqMtbRe85TQpmjsRoO1Wf6gzsPpeVkN5vthGxllngok4HQHdDTyzdVuJVBsquxecgRQA1SJSlZmqaV2TUQXU&oh=06_Q3_GAXXSeOb1f-zL2UqdUyAM5OI3DdR3wFhAvbMm5FBfJPnb&oe=6B25DE52",
+  "120252565817200272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/10258216028747711754?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJNnFj4Mq1pSzo51rfuYL7hYz__rQ9-PG5sPRSXccKgis0vQYkjySBnNxbuKqL8CA003Kly96LaPuXihlzxZuWbKsXFkff8lV1RHqbVSmzxnLPmx7tP357pO2fEmP_DsVjFeUqrD10RR9ezigvzhOGR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=7Vh8qzzRLoA8OJr8zEwukg&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKQ6K02bB7R6EAcpNKC-3ku38R7tSqCsLp_7cdYAZfEc3YZ_47rKCwZkZkgys5aAVHUVmmFfRGR3Q&_nc_enc=UxWdpH7U_RwDTtnyBYMijnJyUTqfVe5NJ4a22g0oexPEdEeeujdlIEjgt_jb2fPimRjFxFcxqYdgjee5_Cxr0Hub8gXoWuKnNHu9TuToOkDiZcY&oh=06_Q3_GAVr6AOCWy-X8tPiJgxquH7NpARsxZwBzTDVqmYMs2GqA&oe=6B260645",
+  "120252565817210272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/3177853233603563357?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI-Pyhs_lMG-YZmgCnBTUJOyLKDon10mKod12Weqy991o2V9jhfOFJg9X6b_ZbsSvjw9lU0NvlWG4JTJSw4FLHGEYi006OExYgFp4A0Xf_yJTSWLHPcRCbsgthzClCFye3R-zqYKZbDoR5RJ-12orKI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=X15vb66CBTbxwlYExHhfmw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJmja4Vr1XrDWIQOxH9vrfzElvsXZSrhkobGqjim1QAUrEWXr4UEOX6US02COqxtdrl8LoAc5JdLA&_nc_enc=U3Yacm-rHr6G7zrGjjxVwA2h0uQnRs0Wh9_3XfGEmIeL8xPI1SzvnP8whQ96khyVSPeBtKIXxi_3DpkQ4nO_LobVJoz62ZP0qYqi-kx3dCVngnI&oh=06_Q3_GARjQqwQ-QC_ZWdnvXsQFl-KcXl6Y1rCYurFufkgj30vY&oe=6B25D3BF",
+  "120252565817220272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/13887149397540635503?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJhBe-kb7fzDwHI1sWrj48s2frF2uPB65-vBvMCHDU1EUy6GNmajQZ3B7H92Ig20OSbSqycx9BDCkJMKDgQkaGCs7WW7aO3UXNKvNKYXHCSBx5qpOelZfJEIcp7JpO_SjyKGC3gGZUOC-qbNKlKIii7&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=9-7pYGXuYsMb_NOafL44LQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLoe5rDEVCQC_dBWlmqRtNanr6Kb0gUHmkqH7vBsc4qA6quxpPkZdka4Xa_4vhYlpie0rRVHIsOLQ&_nc_enc=U2EdP156Tkm4nPdpQksa6o3d_dt3bsBLQR90hZ5kUGp_MSbQXfVffMZe4tcQ0qfgrLzSWJYS9zbOG3IZFzpbbHdoqBU11pX-i4e_iaCZB8aVlss&oh=06_Q3_GAZ3VpYS7U7oEv6Ye7w5yt8PBbIcX69y6qv1DemRNYNHr&oe=6B25D601",
+  "120252609180140272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/7559974831725757859?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3HCT32aKLXw9uQHWx3QgTlKkHfn_uW-DeGngtMko8FsxdkAkVXuvTHlyWUHvxj8Fi7qcVX_SbhBu6LyMiIocPPpda5R_zuyXh4joDQqVczrMm-E8n2hwwPvFEktGGCr1qcXzNOverYo0jjf4wyFvD&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=hzDesWekXUHd1ZLFE8fOwA&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI66X1KzqfpVsn5FN56wA0NeoI1e_fS7wnc2F-zZN4n7u3Pz8BzX4VUO6tlcG_W_Q2feplYk2i9hQ&_nc_enc=Uymc3fV_6nWNsNg8bD6XthlJ21kRJ8yjiod4RcE08mhhF3z8FQhSOYufnOeg07QBAIto_zsKySI03LlbBW39CzMNEK11JChluKNx0qQ_aiE5ZsI&oh=06_Q3_GAdljKart9rSCnxbB3YWoKhimOPLfLyUHh8cJEvJTzdEE&oe=6B25FB1A",
+  "120252611911620272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/9371771020579992973?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPIr38SvC8iIq5jBFR7G07k_Pi2yvsw56NW1OCR4dJp_iLgEV85x7n8AaQ0CSEuJi6KM3fLgAAM8jkCst7Gc9qY4ZfZ7_Lz34raKlqovsWSgqWwE24vXoEfeWY9lyMZ8U6wbBm5yRbzqU5Q5jxwJuE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=uu1H4rpEZueXGHJwZwgVCw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLHscTfPfkPuyZr9Qu8AVcVK4wnZyQALyquCM9BbkCrsSIwKiftr3zlsjzlbksStD0PAsxrAQP-Gw&_nc_enc=U0CbBZLUCR7gNcf72iE5QBXHVBp7nwwtHMtI7nsNxS355OKI0SiHWu5oNlwaQXtZlVz81Ccf9IfcQTA6XYS03-Egglg-VL7O6Y8lkCUzsirWR24&oh=06_Q3_GASw8Wh3Q_3q3Q0s5kOECyqy2zSZAcCNBrQxmBdM5DA9q&oe=6B25DB1B",
+  "120252614028260272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/16013504810643769150?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKsGUu_J277xPrEhgzwWpHK4yH0iOeEpt5Y5VS-UieeKTdEzH-eqihbLxBfZg0umLy2JKFqTyx8-3sd-djJdvrn-uQC181abg1l5JE_9G4q8OaMlxTc310WjQ97GdEI7BTWQPxvn16cV7zKrqUeO3HT&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=vswrtsHFrSOo847iT1V4-Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI5wrS_5TDhCyT5jJli6jocoj_MJSj1szw6_6ncHLzrL28oPj51GooltR2f2HAbNRfCkP4GxlafHQ&_nc_enc=U9zissz4853hTzq5yI8rKfKyT23mmNElJqwoftbTRHVrWQnii1JykC7yPeiuf0-VU6NAGzBql7rhSXZftIECseMcSsesgwc8MmsiCIqD0-ae7V4&oh=06_Q3_GAZ8JXxbGpJATF9KAaqZBH6D0GWD8mgnoR-lPgOKWpJpR&oe=6B25E1CF",
+  "120252614153990272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/2696067653235478350?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQICNy9drGDrrUu0kvkxdhXH0wboAZV9Bpj9ns4bXMrokG3JuFf4iqBmzBwH6pvVuRDpYZljhSS7gCNXT7Syun56i7N6bNI59oyqwiv71BhSxjEMHX6lnEGvZLotJdEYZZZ5YwNOz0WJAJbycWm6hf6M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=XTDQvxb__xqEEWTnfWRt3Q&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJgClQrZ35GQ--pOizm7iNX00AMe9m74JMGazuHOnetXJgWkac3pbZwhpEY6J_bVv8Bjs8D4ML0Gg&_nc_enc=U38tpOirBIgTno8kJ3hsFCbPTf1iJ2PqiGTJeOa4ilHhuNXeRpxcdqUswWrjpMKd_DjBIpeYG29oIIHsaZamwOhRlTOyFgskgZbMvL3oJxsnv8U&oh=06_Q3_GAUuBZDAaK7jxxVVwHMJCr0r6S3CqaHkTdEc4KzbIkN0M&oe=6B25F0D2",
+  "120252614311940272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/520856517372116704?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITnau6kfnkSzQjXZQoj8zdziPIqOku6vrpgPNVD-nQcH4yoVTO4GOVFFCbU0oHNqknfVcT08xIR-ZxVRxfcnRjE_5ThRsdzghmTy97f4BICZyzKOdwik_izPOej3YPJeaVUa6SWL3la7PNntCLcwKq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=jEUmKYBZnovCkLBwQxF79A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLs1-qqx-I5GVRRRqLhSapSVcCTxG7nIsJ8_iTuOT_rJ1KG6G4ajgLdWCFZUXGwim-d-0zxDx9tJg&_nc_enc=U6ewyT3W2pZSR1AWiAef9g_39wGoSi-_Y7NrrA2FYidcyFMqym9SFJZ6WiTX7yKFO1T8a6F09Hqd2uymYd_SbQeWeYd1zxGHtcYmdwArnCWU-Es&oh=06_Q3_GASfVfHpJs-ZQ8lijRMZeVj0izyBHZYTMA7iBaNnIg-e9&oe=6B25D5FB",
+  "120252565817230272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/4285118259174767107?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJpy77VKAPDUWekRPTDHtHxVFayD4rivdRom-oXRb4rdANlucNFWQg6nMe-V4XUPO_pOJuiQ3PRcZMXsUiEqNbArHYfa3jbvID22ioJmlymhNIIB1LSkThYg_govwRSB_fa39oTyyipQ1jB87dnzO5d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=Br7XLSWxDIIcN5LKB3On9g&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKf7ElZTWApQlfLQKknM4fca3VXd3udu58328CX8o6-unu7bmWfmomdVC4LGRbBoAmRHV2aG4wOMA&_nc_enc=Uz8vYx8Bx0fvHmyAPvPkEfW6T4StOE8Fx7JSlJQhKFbaBUCovhO3nMFYFqPxnllGgrWV94OIfPp4VtujQXo1-vZ5uIPQYPaXn2BG_srKUF77BMM&oh=06_Q3_GARBuHukB3gsPbejEJ1SgQgcHEDJ9_MaYGPErLgpbCLqq&oe=6B260556",
+  "120252614266610272": "https://external-waw2-1.xx.fbcdn.net/emg1/v/t13/6800406492977391325?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgupzHPa9G-IShzbfyKOi8R0zaLzj3uoEDS93WUvUJdusJwpowAvRRzVO095_qIqrBTBNQdQPwrmH3wmNOCAoYhRifm3CsmaYf3_WmpYAE_0YGKLkq904yzZBd0B4UY_qUtzV_N_hwL9hSALn6xn-d&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-waw2-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ccb=18-1&_nc_gid=9lOX52_S6jSaahNnzvZ_Aw&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKMi7eVMBX36Lsw8NtZ4W1h_BO1IC-GPFAcysL5cufSH0QEZLK40S0bJ3BuiyeZrlN3xWP3Yh_nMw&_nc_enc=U1MIHZyvKCpZ0rqsAB9oFV6Wjtn6lntpXGM8V62p5wkpUqZZfYFv_bapwfyPmPbfkdKkYfQzqaQuHjN7-qGXgvLZduhW5bSk99os46-oQxtc87I&oh=06_Q3_GAdDMD_jsdOzNuedQUhXs2cpBHQY5L42j9OX5d3HJXz0_&oe=6B25ECA1",
+  "120251839597280682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ospTwor3Ef0Q7kNvwFKitNv&_nc_oc=AdrKT4R-QzaC8fLvjxx0BYJUYv1u5ZibhhwX48aeoGuqTlvWbjik-hpWQWzY_xqS1sE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=vC-mBfcAMU4-SvrnvtosDQ&_nc_tpa=Q5bMBQKZEEyESyFqGw9FOfk0bFrtxmV-nx9-83l2kHhdOHG2J5Ztpin3nZ1_mzoObRj50Q2Wp3RSLWbtJA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXCN3H2di4fZQhWGLTEy1D39XlVFCw4cdTFigxjqo3lUQ&oe=6B29F364",
+  "120251842391040682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RkmPBP14keUQ7kNvwHWwLB6&_nc_oc=AdrG6Fqox8VMatyBz-mG24xqljUbEsuzOTzeLNSYbkqZi62eY01WzrCmCbM7fuANGMQ&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=xIK-DHJE0ZvfPW2Zwy5eHg&_nc_tpa=Q5bMBQKa3kGaVaJ5kAMZoaGSTrY-aM9SgpKy43cC7M8eVovJu0Mm8HmiRNi82xuHpfWviwoXMl6ssp0OYA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWHBrcr61VlSwtPf-5aejx1tVfPzlYz-86kLTKNaY7vvA&oe=6B29D2D0",
+  "120251842414280682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=lWoIBBgtslhhcSnlakHPOg&_nc_tpa=Q5bMBQLZPbK93Vbg8UvAynIU3WZyqlyR7L1HTHtxgiP4rAQSWmG4NVT-MAa5teni53Xoa3s1NTF6yPmrJw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQV1lUEHHB38K_V74B7VZr6qbQPVnbo_0xty0HtjhkyPfg&oe=6B29EA5D",
+  "120251842419820682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=3o72VibJKvEQ7kNvwEc5QxM&_nc_oc=AdplSzcvWbFGofLzoX_0sOutUyewUCobzWgl1tsB4zLujLMtAq427CXHud_8c-JYer4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=8KXbR_w8ljZ48VflTSRXdw&_nc_tpa=Q5bMBQJVJkpHu1xBO1lCZcZbe5dirgq1Yov3IaZZS9S_6EF8BwR5M8prQYmkJUdxq6Hu6VAuULdxq1KLWg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVuobE50FlVVgomAxkFe_7nb-mMoawhiMtZDvpYnnGZsg&oe=6B29CEAC",
+  "120251842422120682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=zQxGq6F-MHi86LedDtzGCA&_nc_tpa=Q5bMBQKonNUoZozL4tTWd8em1l_eQOPe8NG7GevYf6dbZ9A2uYQqkC5_2pqABeJoOj6H5lbQL0X0X7SFGA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWaKH35voy0o5ICsAETxPlqGjxy0TJCgAIcGTQwIwUt1g&oe=6B29DD24",
+  "120251842427370682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=jEFJdKkKtnujFo4Zn9NxfQ&_nc_tpa=Q5bMBQJfCdY_rig1Aet_C1XAi4WXciYQ1i7GetA9HEOzS3x2s74Z61Vm8FiNLJZYVDrySf1O4zj7fWEVGQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWik2wA5YAIXhOwhp6BIh8GGYa2jr1hrSCov_85l6Aq3A&oe=6B29D1AC",
+  "120251842486570682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=3o72VibJKvEQ7kNvwEc5QxM&_nc_oc=AdplSzcvWbFGofLzoX_0sOutUyewUCobzWgl1tsB4zLujLMtAq427CXHud_8c-JYer4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=SlFLI-yHBu0v-I4KWpnmyw&_nc_tpa=Q5bMBQKMkAuOevaYaWzJZaSuEO9tws6jeUDoQuG9iltLFICBj3Xj5nmJE7yw5V2F1LMPgQKNhiQ2YMRSGA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUssCbN8e-N8zERbcaNOWHeRWhJpAxys1vKDRLNFP7DFg&oe=6B29CEAC",
+  "120251842486580682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=7e-Pu2fvdaof2VA684m-9A&_nc_tpa=Q5bMBQKh3E5pUtJJRzX6r_AgyDvZ8c0jzut-gmS2RdVLiViHIhniIJX6DXPnj0j3rXif9G2DxGdAJMQk8g&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWzUlZckiUkJBJ545jcAhcSkUiQH66XPYRuKDSV3esclQ&oe=6B29D1AC",
+  "120251842486590682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=Hh77pF2M5vosazZha8TeJQ&_nc_tpa=Q5bMBQI666u_utEpeCHae1UjlldFwjl9tqFEAg2UJz_ml86Lkb2Mi3F5NzjuQfFIlgh2AxH7Nw5UhLcJCg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWqe5Xm5Oxb5zx-lsZZ8IiOtZNJysRlTmyh64PcIBiQhw&oe=6B29DD24",
+  "120251842404390682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P84bLQzU_ycQ7kNvwHpfvgh&_nc_oc=AdpOZBWJduxhXTWziJaRX7ECpHq6fRY4ffFloBE9Rb2r2a3pM5rlIYFbVKoBAu3hhGg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=hvUGIcBEzGrl4zXZwQCDzA&_nc_tpa=Q5bMBQIbbgjVRTtwpjqKBwv8-8cY6m3T9W5fi2SYxwX80H8ecSBZp6-2j1zNMP3156ckEn7sMTdTVJnnHw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWDc_WG1PB-hmoedtQXZE-WQZq9AVv7pckRrmPNQ--X3g&oe=6B29FA2E",
+  "120251842486610682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=hcmGF730Ijd7akwANxBTwA&_nc_tpa=Q5bMBQLVHDviKi7NTve-7WQTlY1841o4O16blxnQ7nRO2k2TdlvGMcegqwj0cd2My1GN6Szy2IwoW8RQxA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQW0yagqrCvvh1GkOKm7EsS4qspXofM_dOi1PNVyHa6rOg&oe=6B29EA5D",
+  "120251947868090682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294240_1129625059651185_6570807887021113527_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=3o72VibJKvEQ7kNvwEc5QxM&_nc_oc=AdplSzcvWbFGofLzoX_0sOutUyewUCobzWgl1tsB4zLujLMtAq427CXHud_8c-JYer4&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=M3VEVaYwJFEwE_x67YO34w&_nc_tpa=Q5bMBQKMRSrHmI2zSIhzqmKy6nW_yuevoCp79EnpiNmEfhIxCzV_Y91CyIeKhkwf4f31VqXsmRMEYxzpZw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXcrru6966R9LM5sOL9g_V8poFhoVa4kZRg-lOFpwKm8g&oe=6B29CEAC",
+  "120251948038250682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=p5llOgflARhBnxWIfENblw&_nc_tpa=Q5bMBQLfpfOGebaAU8iWBZEKyKjA7JIRfGyhN4NHStc94CKm3qcx1RK0qpdVQ3I_CDWGtuahwZYI6a4MfA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWDZGs1T7bei1yAZ9wu0XJxfJ5UOEzOreRg_Eq6xZ8ARQ&oe=6B29DD24",
+  "120251948049660682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ospTwor3Ef0Q7kNvwFKitNv&_nc_oc=AdrKT4R-QzaC8fLvjxx0BYJUYv1u5ZibhhwX48aeoGuqTlvWbjik-hpWQWzY_xqS1sE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=S8M93IkUt3mu66Kyj8cgfA&_nc_tpa=Q5bMBQKEq281NiKPbh-Q-RyB0b9MOnH9JsqOho2DtRutbgM5CYGSO2NpUCzFKWUvmqqWE2zJgHGbSoXA5Q&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQW5m36J2gZQ6_Oj981Zat4GI9FMmm8rk1SN0zIczRNnSA&oe=6B29F364",
+  "120251948078080682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=DIZEMR-BknI6fwcAptPy8g&_nc_tpa=Q5bMBQIIzdVIARcpdTlG3rrFjiNPF0JY-Z5vQWudEqlLbZtrelpwM5WXo1k8nTNkBsvncPd0W5Fs-JM2Nw&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUVv_rR8HUd3VogN3X6HUmAzTPOkKOTYig9zfrkWctKwQ&oe=6B29EA5D",
+  "120251948064680682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RkmPBP14keUQ7kNvwHWwLB6&_nc_oc=AdrG6Fqox8VMatyBz-mG24xqljUbEsuzOTzeLNSYbkqZi62eY01WzrCmCbM7fuANGMQ&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=MPkqIB2ngbYZYhkW4x90RQ&_nc_tpa=Q5bMBQImLdEpvfLj_Ok8A8tiebeuNLQ8ftn2D6zRuOfrBNGsRskNvlmzEzMYWhjlpLu1Qi1sbbXhFi6pGg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWA_mxjKbk3OeySCq5hz73AWtB9awEQgiA199qpbYMFPg&oe=6B29D2D0",
+  "120252127111650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RkmPBP14keUQ7kNvwHWwLB6&_nc_oc=AdrG6Fqox8VMatyBz-mG24xqljUbEsuzOTzeLNSYbkqZi62eY01WzrCmCbM7fuANGMQ&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KMxFdbncyTd0cPIJT-ORlg&_nc_tpa=Q5bMBQLFALfgfqQFFfHeqNP8GiRp8aY6oiBARkX65nNvBwxOAaAtUpQKdy0otkaAFZq0pWmTVBrYbcS2EQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUP66kYSs95L4D52nMM_4k3PT1w7yz-GKZnGVLkBeoBGg&oe=6B29D2D0",
+  "120252127111670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/863063108_1129617532985271_1191180149540620535_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=P84bLQzU_ycQ7kNvwHpfvgh&_nc_oc=AdpOZBWJduxhXTWziJaRX7ECpHq6fRY4ffFloBE9Rb2r2a3pM5rlIYFbVKoBAu3hhGg&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=537fx_exmV5Efmp9G307uw&_nc_tpa=Q5bMBQJBPIT4fezz-4SVAV03PvGg5gT59n_0svVjqfcdt8i0DRaPrQTLfuLU9SOE1VbntNU5ql2zQLNFvg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWeHuNZ_Q1MppdUghDRyIGPdrB3crKDJ_eTGlO1-VfdyQ&oe=6B29FA2E",
+  "120252127111680682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=qhPCMGR6cOw2Bpwbu91juQ&_nc_tpa=Q5bMBQKghp3gGIYrxcATpO4uY2cyP9D68_3kAMD-7LG1tTUehvU9agbGM5M5D4i5mhWybbzEMWnsufVUqQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXU__FxSB5w1r9cuM1dSQzBjA5RWJhIbA-5Ic8VK6eBAQ&oe=6B29DD24",
+  "120252127111690682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=RsPT6kgmR1HavFf6GmN4HA&_nc_tpa=Q5bMBQIe0nU3tYKKOFWxBilScvI4KNYXY3TTIn7hbNmwR3KdZR3il57J-ltVh3lc_XvfiVibpkP1pYeWAQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXj-mTPpUGYYQ7hx4Y-vJwnK-6mzf1f2qJvMETeExE4PQ&oe=6B29EA5D",
+  "120252127111700682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=zdQfEoOjG6ymtwtrxz8XBQ&_nc_tpa=Q5bMBQLuHWxItQYwbs8oMo_PqbTJhuZyztfECYIaonYES7ZZNh_9NkS4cFqVupZvyQkxHVJHWfNYdJpU_A&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVjDnngEoqHS3xRNab2OdCgL_OgIpQvq7khG9C3_-IvmA&oe=6B29D1AC",
+  "120252127412860682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ospTwor3Ef0Q7kNvwFKitNv&_nc_oc=AdrKT4R-QzaC8fLvjxx0BYJUYv1u5ZibhhwX48aeoGuqTlvWbjik-hpWQWzY_xqS1sE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=SbAmPtQx1Rl6_o1MP93P4g&_nc_tpa=Q5bMBQKKqopCvzSU72pBkJHts0uVVJKkDOG0mjbSHt6sSnPvwAbOZ1PQaU9SG0nXp2bDaF9BKRgZ4YGCvA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWOgv-8oGnmvB1iJSKp6GD8F8nYP9P1aEzptdMUMg2nPw&oe=6B29F364",
+  "120252127412870682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/863113369_1129627106317647_1912762501280458800_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=leonyoBkQEAQ7kNvwFumCry&_nc_oc=AdozKuXlyTLa9gU359bB_aqGqe_fOLb5ujZoAFxYtx_U_QDodGer29srzMKC4-EUBgw&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=o2_Uh7GVPug8aemAEH3_gQ&_nc_tpa=Q5bMBQLhorvBzjvgCpTZoCVZhAHTVlLpavkTLvP0-7LQirT6UHeJ-PanZLGo4R20Lig0bcxhq56lrzKqGQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUPY4ylUxeXgYHDPSLcdLS6kh9hO1wEjyAZjzWguaZ3vA&oe=6B29D1AC",
+  "120252127412880682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/884293363_1129617446318613_7789545419770105220_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=tJHdB-Z5MGsQ7kNvwFSkqnt&_nc_oc=Adp_H5ThXqZ0SLK-p2WjMawxQOpcrf8ITJ4FesEZXtej7y59aNNHRxkPP0ZnFUB3PDo&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=eY230IOwlM46Uqx62iWr3Q&_nc_tpa=Q5bMBQJRFPJeImbMSnDeklAWUOrkNWezYVZiY4cN807CPvlTQAIG0fO4L8wClVWUyTb8koP_htRMPfYExA&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVcEEK7qWQ4ghSUtxV1fCEuZ117q-3eZiWr5GMvFAwaOQ&oe=6B29EA5D",
+  "120252127412920682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=UKaRlC0f8JFH_XBvgXOibQ&_nc_tpa=Q5bMBQLPotLoM0xVS47-Bbj6KUEjaeoAIX0o-VDHN5PAmI-GCic1s_VKteCrIZfSLE7BhA8E0fDoKl2-tQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWdvNTQ1x8as5H-C84S_bCFx0HB598NjTTtQpSRXqlLDQ&oe=6B29DD24",
+  "120252127447650682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/876372335_1129617549651936_7805435538428007709_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RkmPBP14keUQ7kNvwHWwLB6&_nc_oc=AdrG6Fqox8VMatyBz-mG24xqljUbEsuzOTzeLNSYbkqZi62eY01WzrCmCbM7fuANGMQ&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=BfcxLti_JZhYJ1yqYadapA&_nc_tpa=Q5bMBQIsMdTzzsCoTINmMhlhS5VA9HpkHWcQ9qtYmw-Emh2AFVE8kG6vWhAXlxV9xKHAdd0lTVe8x4wj6w&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXHJnmsbZjQ0qBjz09ySNGWhk5mWEbJ6gAaFXa0HYC09g&oe=6B29D2D0",
+  "120252127447660682": "https://scontent-waw2-2.xx.fbcdn.net/v/t45.1600-4/876372335_1129625762984448_4508385577169593252_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rAc-DxgBJOIQ7kNvwFfniOr&_nc_oc=AdrDhtiwwE31gupweQtKcbYA174UQJdK5cM322sYX7NVZ7yiIH51AYZlwOrF3IlsOd0&_nc_zt=1&_nc_ht=scontent-waw2-2.xx&edm=AAwGEdEEAAAA&_nc_gid=MuTiqoJHVN0tw75gr_BkLw&_nc_tpa=Q5bMBQLuLld_zAJxhzTP11mdIrh7SLkM1jSItJSI_MEE8xzXS2MPZjEgDl_LlN3dzvv-CfDGTdLnc1FJKg&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX8HMvxpaoZcGsY3ExjoInC1ByK31x9SPSz6W2idKOKIQ&oe=6B29DD24",
+  "120252127447670682": "https://scontent-waw2-1.xx.fbcdn.net/v/t45.1600-4/884294087_1129617506318607_8606251479659755644_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ospTwor3Ef0Q7kNvwFKitNv&_nc_oc=AdrKT4R-QzaC8fLvjxx0BYJUYv1u5ZibhhwX48aeoGuqTlvWbjik-hpWQWzY_xqS1sE&_nc_zt=1&_nc_ht=scontent-waw2-1.xx&edm=AAwGEdEEAAAA&_nc_gid=u7RLK1WNPVdGNLvKXDzYQw&_nc_tpa=Q5bMBQK5RySOl2YVD4u8T5SGxGYEo9Gj0_Wrd-56cMmhHQbKpNfBtQMg_3lf2gPA6El6MHxnSxchjsm_TQ&stp=c0.5000x0.5000f_dst-emg0_p300x300_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUmxlzitX_YOL2_YKcO5DNEApfDB2Tk0tqXGPEROjhvqA&oe=6B29F364"
  },
  "meta_geo": [
   {
@@ -70890,113 +71560,7 @@
  ],
  "meta_demographics": {
   "month": [],
-  "30": [
-   {
-    "age": "18-24",
-    "gender": "Женщины",
-    "spend": 0.08,
-    "impressions": 115,
-    "clicks": 4
-   },
-   {
-    "age": "18-24",
-    "gender": "Мужчины",
-    "spend": 0.53,
-    "impressions": 479,
-    "clicks": 16
-   },
-   {
-    "age": "18-24",
-    "gender": "Не указан",
-    "spend": 0.01,
-    "impressions": 8,
-    "clicks": 0
-   },
-   {
-    "age": "25-34",
-    "gender": "Женщины",
-    "spend": 0.17,
-    "impressions": 109,
-    "clicks": 3
-   },
-   {
-    "age": "25-34",
-    "gender": "Мужчины",
-    "spend": 0.57,
-    "impressions": 407,
-    "clicks": 10
-   },
-   {
-    "age": "25-34",
-    "gender": "Не указан",
-    "spend": 0.02,
-    "impressions": 2,
-    "clicks": 0
-   },
-   {
-    "age": "35-44",
-    "gender": "Женщины",
-    "spend": 0.1,
-    "impressions": 76,
-    "clicks": 3
-   },
-   {
-    "age": "35-44",
-    "gender": "Мужчины",
-    "spend": 0.22,
-    "impressions": 159,
-    "clicks": 5
-   },
-   {
-    "age": "35-44",
-    "gender": "Не указан",
-    "spend": 0.02,
-    "impressions": 2,
-    "clicks": 0
-   },
-   {
-    "age": "45-54",
-    "gender": "Женщины",
-    "spend": 0.03,
-    "impressions": 13,
-    "clicks": 0
-   },
-   {
-    "age": "45-54",
-    "gender": "Мужчины",
-    "spend": 0.03,
-    "impressions": 29,
-    "clicks": 1
-   },
-   {
-    "age": "55-64",
-    "gender": "Женщины",
-    "spend": 0.02,
-    "impressions": 8,
-    "clicks": 1
-   },
-   {
-    "age": "55-64",
-    "gender": "Мужчины",
-    "spend": 0.02,
-    "impressions": 6,
-    "clicks": 0
-   },
-   {
-    "age": "65+",
-    "gender": "Женщины",
-    "spend": 0.0,
-    "impressions": 4,
-    "clicks": 0
-   },
-   {
-    "age": "65+",
-    "gender": "Мужчины",
-    "spend": 0.01,
-    "impressions": 12,
-    "clicks": 0
-   }
-  ],
+  "30": [],
   "90": [
    {
     "age": "18-24",
@@ -71299,80 +71863,80 @@
  "posthog_funnel": [
   {
    "name": "Зарегистрировался",
-   "count": 316,
+   "count": 311,
    "median_conversion_sec": null
   },
   {
    "name": "Открыл раздел приложения",
-   "count": 169,
-   "median_conversion_sec": 70.68499994277954
+   "count": 163,
+   "median_conversion_sec": 73.32200002670288
   },
   {
    "name": "Открыл сделку",
-   "count": 26,
-   "median_conversion_sec": 1365.101000070572
+   "count": 23,
+   "median_conversion_sec": 1336.4690001010895
   }
  ],
  "posthog_events": [
   {
    "event": "manual_journal_empty_state_shown",
    "name": "Увидел пустой ручной журнал",
-   "count": 1603.0
+   "count": 1576.0
   },
   {
    "event": "settings_tab_selected",
    "name": "Открыл вкладку настроек",
-   "count": 902.0
+   "count": 893.0
   },
   {
    "event": "manual_trade_added",
    "name": "Добавил сделку вручную",
-   "count": 656.0
+   "count": 653.0
   },
   {
    "event": "journal_view_mode_changed",
    "name": "Сменил режим просмотра журнала",
-   "count": 573.0
+   "count": 547.0
   },
   {
    "event": "$dead_click",
    "name": "Мёртвый клик (без реакции интерфейса)",
-   "count": 549.0
+   "count": 523.0
   },
   {
    "event": "date_range_selected",
    "name": "Выбрал диапазон дат",
-   "count": 506.0
+   "count": 504.0
   },
   {
    "event": "journal_mode_switched",
    "name": "Переключил режим журнала",
-   "count": 484.0
+   "count": 488.0
   },
   {
    "event": "$identify",
    "name": "Зарегистрировался",
-   "count": 386.0
+   "count": 380.0
   },
   {
    "event": "onboarding_resumed",
    "name": "Вернулся в онбординг",
-   "count": 385.0
+   "count": 379.0
   },
   {
    "event": "calendar_month_navigated",
    "name": "Пролистал месяц в календаре",
-   "count": 371.0
+   "count": 360.0
   },
   {
    "event": "trade_opened",
    "name": "Открыл сделку",
-   "count": 308.0
+   "count": 298.0
   },
   {
    "event": "trading_account_add_clicked",
    "name": "Клик «подключить аккаунт»",
-   "count": 306.0
+   "count": 291.0
   },
   {
    "event": "user_signed_up",
@@ -71387,92 +71951,92 @@
   {
    "event": "journal_summary_toggled",
    "name": "Показал/скрыл summary журнала",
-   "count": 253.0
+   "count": 245.0
   },
   {
    "event": "workspace_switched",
    "name": "Переключил workspace",
-   "count": 225.0
+   "count": 224.0
   },
   {
    "event": "demo_mode_entered",
    "name": "Вошёл в демо-режим",
-   "count": 215.0
-  },
-  {
-   "event": "demo_mode_clicked",
-   "name": "Клик «демо-режим»",
-   "count": 205.0
-  },
-  {
-   "event": "ai_chat_opened",
-   "name": "Открыл AI-чат",
-   "count": 199.0
+   "count": 214.0
   },
   {
    "event": "manual_account_created",
    "name": "Создал ручной аккаунт",
-   "count": 195.0
+   "count": 204.0
   },
   {
-   "event": "manual_trade_creation_started",
-   "name": "Начал создание сделки",
-   "count": 170.0
+   "event": "demo_mode_clicked",
+   "name": "Клик «демо-режим»",
+   "count": 204.0
+  },
+  {
+   "event": "ai_chat_opened",
+   "name": "Открыл AI-чат",
+   "count": 196.0
   },
   {
    "event": "onboarding_path_selected",
    "name": "Выбрал ветку онбординга",
-   "count": 165.0
+   "count": 164.0
+  },
+  {
+   "event": "manual_trade_creation_started",
+   "name": "Начал создание сделки",
+   "count": 156.0
   },
   {
    "event": "trade_detail_block_added",
    "name": "Добавил блок в детали сделки",
-   "count": 128.0
+   "count": 125.0
   },
   {
    "event": "nav_recommendation_selected",
    "name": "Выбрал рекомендацию в навигации",
-   "count": 118.0
-  },
-  {
-   "event": "banner_dismissed",
-   "name": "Закрыл баннер",
-   "count": 115.0
-  },
-  {
-   "event": "$dead_swipe",
-   "name": "Мёртвый свайп (без реакции интерфейса)",
-   "count": 110.0
+   "count": 117.0
   },
   {
    "event": "ai_message_sent",
    "name": "Отправил сообщение AI",
-   "count": 108.0
+   "count": 109.0
+  },
+  {
+   "event": "banner_dismissed",
+   "name": "Закрыл баннер",
+   "count": 109.0
+  },
+  {
+   "event": "$dead_swipe",
+   "name": "Мёртвый свайп (без реакции интерфейса)",
+   "count": 107.0
   },
   {
    "event": "journal_filters_opened",
    "name": "Открыл фильтры журнала",
-   "count": 100.0
+   "count": 94.0
   },
   {
    "event": "content_shared",
    "name": "Поделился контентом",
-   "count": 75.0
+   "count": 70.0
   },
   {
    "event": "connection_attempt_observed",
    "name": "Наблюдение за попыткой подключения",
-   "count": 75.0
-  },
-  {
-   "event": "dashboard_widgets_managed",
-   "name": "Настроил набор виджетов",
    "count": 70.0
   },
   {
    "event": "dashboard_layout_toggled",
    "name": "Изменил layout дашборда",
-   "count": 62.0
+   "count": 66.0
+  },
+  {
+   "event": "dashboard_widgets_managed",
+   "name": "Настроил набор виджетов",
+   "count": 64.0
   },
   {
    "event": "api_connect_cta_clicked",
@@ -71482,11 +72046,6 @@
   {
    "event": "data_refreshed",
    "name": "Обновил данные вручную",
-   "count": 61.0
-  },
-  {
-   "event": "connection_manager_opened",
-   "name": "Открыл Connection Manager",
    "count": 59.0
   },
   {
@@ -71495,9 +72054,19 @@
    "count": 52.0
   },
   {
+   "event": "connection_manager_opened",
+   "name": "Открыл Connection Manager",
+   "count": 51.0
+  },
+  {
+   "event": "calendar_day_viewed",
+   "name": "Открыл день в календаре",
+   "count": 48.0
+  },
+  {
    "event": "profile_field_updated",
    "name": "Изменил поле профиля",
-   "count": 50.0
+   "count": 46.0
   },
   {
    "event": "plan_change_clicked",
@@ -71505,74 +72074,54 @@
    "count": 45.0
   },
   {
-   "event": "connection_attempt_result",
-   "name": "Результат попытки подключения",
-   "count": 45.0
+   "event": "platform_setting_updated",
+   "name": "Изменил настройку платформы",
+   "count": 41.0
   },
   {
    "event": "trial_checkout_started",
    "name": "Начал оформление trial/оплаты",
-   "count": 43.0
-  },
-  {
-   "event": "calendar_day_viewed",
-   "name": "Открыл день в календаре",
-   "count": 42.0
+   "count": 41.0
   },
   {
    "event": "manual_onboarding_completed",
    "name": "Завершил ручной онбординг",
+   "count": 40.0
+  },
+  {
+   "event": "connection_attempt_result",
+   "name": "Результат попытки подключения",
    "count": 39.0
   },
   {
    "event": "connection_attempt_started",
    "name": "Начал попытку подключения",
-   "count": 39.0
-  },
-  {
-   "event": "platform_setting_updated",
-   "name": "Изменил настройку платформы",
-   "count": 37.0
+   "count": 33.0
   },
   {
    "event": "note_created",
    "name": "Создал заметку",
-   "count": 31.0
+   "count": 30.0
   },
   {
    "event": "settings_empty_state_cta_clicked",
    "name": "Клик по пустому состоянию настроек",
-   "count": 27.0
+   "count": 26.0
   },
   {
    "event": "item_favorited",
    "name": "Добавил в избранное",
-   "count": 25.0
-  },
-  {
-   "event": "onboarding_insight_next_clicked",
-   "name": "Клик «дальше» в инсайтах онбординга",
-   "count": 23.0
-  },
-  {
-   "event": "journal_column_added",
-   "name": "Добавил колонку журнала",
-   "count": 21.0
-  },
-  {
-   "event": "account_connected",
-   "name": "Аккаунт подключён",
-   "count": 19.0
+   "count": 22.0
   },
   {
    "event": "connection_retry_started",
    "name": "Повторил попытку подключения",
-   "count": 19.0
+   "count": 20.0
   },
   {
-   "event": "trial_started",
-   "name": "Trial активирован",
-   "count": 18.0
+   "event": "onboarding_insight_next_clicked",
+   "name": "Клик «дальше» в инсайтах онбординга",
+   "count": 19.0
   },
   {
    "event": "nav_recommendation_dismissed",
@@ -71585,14 +72134,29 @@
    "count": 16.0
   },
   {
+   "event": "account_connected",
+   "name": "Аккаунт подключён",
+   "count": 16.0
+  },
+  {
    "event": "note_block_added",
    "name": "Добавил блок в заметку",
    "count": 15.0
   },
   {
-   "event": "onboarding_completed",
-   "name": "Онбординг завершён",
+   "event": "trial_started",
+   "name": "Trial активирован",
    "count": 15.0
+  },
+  {
+   "event": "journal_column_added",
+   "name": "Добавил колонку журнала",
+   "count": 14.0
+  },
+  {
+   "event": "demo_banner_exit_clicked",
+   "name": "Закрыл баннер демо-режима",
+   "count": 14.0
   },
   {
    "event": "trade_detail_column_added",
@@ -71600,14 +72164,14 @@
    "count": 13.0
   },
   {
-   "event": "demo_banner_exit_clicked",
-   "name": "Закрыл баннер демо-режима",
+   "event": "trade_template_selected",
+   "name": "Выбрал шаблон сделки",
    "count": 13.0
   },
   {
-   "event": "first_value_shown",
-   "name": "Показана первая ценность",
-   "count": 12.0
+   "event": "onboarding_completed",
+   "name": "Онбординг завершён",
+   "count": 13.0
   },
   {
    "event": "cancellation_continued",
@@ -71615,9 +72179,14 @@
    "count": 11.0
   },
   {
-   "event": "trade_template_selected",
-   "name": "Выбрал шаблон сделки",
-   "count": 10.0
+   "event": "first_value_shown",
+   "name": "Показана первая ценность",
+   "count": 11.0
+  },
+  {
+   "event": "dashboard_widget_settings_opened",
+   "name": "Открыл настройки виджета",
+   "count": 9.0
   },
   {
    "event": "cancellation_reason_submitted",
@@ -71635,26 +72204,6 @@
    "count": 8.0
   },
   {
-   "event": "dashboard_widget_settings_opened",
-   "name": "Открыл настройки виджета",
-   "count": 8.0
-  },
-  {
-   "event": "banner_clicked",
-   "name": "Клик по баннеру",
-   "count": 7.0
-  },
-  {
-   "event": "promocode_activated",
-   "name": "Активировал промокод",
-   "count": 7.0
-  },
-  {
-   "event": "connection_manager_retained",
-   "name": "Остался в Connection Manager",
-   "count": 7.0
-  },
-  {
    "event": "connect_api_modal_shown",
    "name": "Увидел модалку «подключить API»",
    "count": 6.0
@@ -71670,9 +72219,14 @@
    "count": 6.0
   },
   {
-   "event": "profile_picture_updated",
-   "name": "Обновил аватар",
-   "count": 5.0
+   "event": "banner_clicked",
+   "name": "Клик по баннеру",
+   "count": 6.0
+  },
+  {
+   "event": "promocode_activated",
+   "name": "Активировал промокод",
+   "count": 6.0
   },
   {
    "event": "portfolio_created",
@@ -71680,9 +72234,14 @@
    "count": 4.0
   },
   {
-   "event": "account_deletion_requested",
-   "name": "Запросил удаление аккаунта",
-   "count": 3.0
+   "event": "profile_picture_updated",
+   "name": "Обновил аватар",
+   "count": 4.0
+  },
+  {
+   "event": "connection_manager_retained",
+   "name": "Остался в Connection Manager",
+   "count": 4.0
   },
   {
    "event": "referral_link_copied",
@@ -71690,13 +72249,18 @@
    "count": 3.0
   },
   {
-   "event": "account_deletion_flow_started",
-   "name": "Начал удаление аккаунта",
-   "count": 3.0
+   "event": "account_deletion_requested",
+   "name": "Запросил удаление аккаунта",
+   "count": 2.0
   },
   {
    "event": "cancellation_aborted",
    "name": "Передумал (Stay with Scope360)",
+   "count": 2.0
+  },
+  {
+   "event": "account_deletion_flow_started",
+   "name": "Начал удаление аккаунта",
    "count": 2.0
   },
   {
@@ -71771,25 +72335,25 @@
   }
  ],
  "posthog_activity": {
-  "dau": 14,
-  "wau": 59,
-  "mau": 216
+  "dau": 6,
+  "wau": 58,
+  "mau": 214
  },
  "posthog_trial_by_plan": [
+  {
+   "step": "Начал оформление",
+   "plan_code": "base",
+   "plan": "Base",
+   "count": 100,
+   "amount": 5877.0,
+   "currency": "usd"
+  },
   {
    "step": "Начал оформление",
    "plan_code": "solo",
    "plan": "Solo",
    "count": 6,
    "amount": 174.0,
-   "currency": "usd"
-  },
-  {
-   "step": "Начал оформление",
-   "plan_code": "base",
-   "plan": "Base",
-   "count": 99,
-   "amount": 5727.0,
    "currency": "usd"
   },
   {
@@ -72071,16 +72635,16 @@
  ],
  "clarity": {
   "num_days": 3,
-  "sessions": 339,
-  "bot_sessions": 1,
-  "distinct_users": 318,
-  "pages_per_session": 2.06,
-  "total_time_min": 153,
-  "active_time_min": 59,
-  "avg_scroll_depth": 95.6,
+  "sessions": 337,
+  "bot_sessions": 4,
+  "distinct_users": 311,
+  "pages_per_session": 1.99,
+  "total_time_min": 166,
+  "active_time_min": 62,
+  "avg_scroll_depth": 97.9,
   "dead_clicks": {
-   "sessions_pct": 8.85,
-   "count": 105,
+   "sessions_pct": 9.2,
+   "count": 100,
    "pages": 40
   },
   "rage_clicks": {
@@ -72110,54 +72674,58 @@
   },
   "top_pages": [
    {
-    "url": "https://futures.scope360.io/onboarding/billing",
-    "visits": 67
+    "url": "https://futures.scope360.io/settings/plans",
+    "visits": 58
    },
    {
-    "url": "https://futures.scope360.io/settings/plans",
-    "visits": 61
+    "url": "https://futures.scope360.io/onboarding/billing",
+    "visits": 56
    },
    {
     "url": "https://futures.scope360.io/journal",
-    "visits": 46
+    "visits": 45
    },
    {
     "url": "https://futures.scope360.io/dashboard",
-    "visits": 39
+    "visits": 40
    },
    {
     "url": "https://futures.scope360.io/okx-referral-plan",
-    "visits": 28
-   },
-   {
-    "url": "https://futures.scope360.io/settings/billing",
-    "visits": 28
+    "visits": 31
    },
    {
     "url": "https://futures.scope360.io/settings/profile",
-    "visits": 26
+    "visits": 29
+   },
+   {
+    "url": "https://futures.scope360.io/settings/billing",
+    "visits": 27
    },
    {
     "url": "https://futures.scope360.io/settings/connection-manager",
-    "visits": 23
-   },
-   {
-    "url": "https://futures.scope360.io/daily-stats",
-    "visits": 22
+    "visits": 25
    },
    {
     "url": "https://futures.scope360.io/settings/journal",
-    "visits": 20
+    "visits": 21
+   },
+   {
+    "url": "https://futures.scope360.io/daily-stats",
+    "visits": 18
    }
   ],
   "by_device": [
    {
     "name": "PC",
-    "sessions": 256
+    "sessions": 293
    },
    {
     "name": "Mobile",
-    "sessions": 83
+    "sessions": 40
+   },
+   {
+    "name": "Tablet",
+    "sessions": 4
    }
   ]
  },
@@ -72525,48 +73093,40 @@
    "quick_backs": 0,
    "script_errors": 0,
    "error_clicks": 0
+  },
+  {
+   "date": "2026-12-17",
+   "sessions": 337,
+   "distinct_users": 311,
+   "avg_scroll_depth": 97.9,
+   "active_time_min": 62,
+   "dead_clicks": 100,
+   "dead_clicks_pct": 9.2,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "quick_backs": 0,
+   "script_errors": 0,
+   "error_clicks": 0
   }
  ],
  "clarity_pages": [
   {
-   "url": "https://futures.scope360.io/onboarding/billing?redirect=/journal",
-   "path": "onboarding/billing?redirect=/journal",
-   "sessions": 49,
-   "dead_clicks": 21,
-   "dead_clicks_pct": 12.24,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
    "url": "https://futures.scope360.io/settings/connection-manager",
    "path": "settings/connection-manager",
-   "sessions": 17,
-   "dead_clicks": 18,
-   "dead_clicks_pct": 11.76,
+   "sessions": 19,
+   "dead_clicks": 25,
+   "dead_clicks_pct": 21.05,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/settings/billing",
-   "path": "settings/billing",
-   "sessions": 28,
-   "dead_clicks": 14,
-   "dead_clicks_pct": 17.86,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
-   "url": "https://futures.scope360.io/settings/plans",
-   "path": "settings/plans",
-   "sessions": 61,
-   "dead_clicks": 11,
-   "dead_clicks_pct": 6.56,
+   "url": "https://futures.scope360.io/onboarding/billing?redirect=/journal",
+   "path": "onboarding/billing?redirect=/journal",
+   "sessions": 52,
+   "dead_clicks": 23,
+   "dead_clicks_pct": 13.46,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72575,9 +73135,42 @@
   {
    "url": "https://futures.scope360.io/settings/profile",
    "path": "settings/profile",
-   "sessions": 26,
-   "dead_clicks": 8,
-   "dead_clicks_pct": 7.69,
+   "sessions": 29,
+   "dead_clicks": 10,
+   "dead_clicks_pct": 13.79,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/settings/plans",
+   "path": "settings/plans",
+   "sessions": 58,
+   "dead_clicks": 7,
+   "dead_clicks_pct": 5.17,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/settings/billing",
+   "path": "settings/billing",
+   "sessions": 27,
+   "dead_clicks": 6,
+   "dead_clicks_pct": 11.11,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/settings/download-app",
+   "path": "settings/download-app",
+   "sessions": 4,
+   "dead_clicks": 6,
+   "dead_clicks_pct": 50,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72595,22 +73188,11 @@
    "quick_backs": 0
   },
   {
-   "url": "https://futures.scope360.io/settings/download-app",
-   "path": "settings/download-app",
-   "sessions": 6,
-   "dead_clicks": 6,
-   "dead_clicks_pct": 33.33,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
    "url": "https://futures.scope360.io/okx-referral-plan?origin=onboarding&redirect=/journal",
    "path": "okx-referral-plan?origin=onboarding&redirect=/journal",
-   "sessions": 19,
+   "sessions": 23,
    "dead_clicks": 5,
-   "dead_clicks_pct": 10.53,
+   "dead_clicks_pct": 8.7,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72630,20 +73212,9 @@
   {
    "url": "https://futures.scope360.io/settings/journal",
    "path": "settings/journal",
-   "sessions": 20,
+   "sessions": 21,
    "dead_clicks": 2,
-   "dead_clicks_pct": 5,
-   "rage_clicks": 0,
-   "rage_clicks_pct": 0,
-   "error_clicks": 0,
-   "quick_backs": 0
-  },
-  {
-   "url": "https://futures.scope360.io/onboarding/billing?redirect=/daily-stats",
-   "path": "onboarding/billing?redirect=/daily-stats",
-   "sessions": 5,
-   "dead_clicks": 2,
-   "dead_clicks_pct": 20,
+   "dead_clicks_pct": 4.76,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72655,6 +73226,17 @@
    "sessions": 6,
    "dead_clicks": 2,
    "dead_clicks_pct": 33.33,
+   "rage_clicks": 0,
+   "rage_clicks_pct": 0,
+   "error_clicks": 0,
+   "quick_backs": 0
+  },
+  {
+   "url": "https://futures.scope360.io/okx-referral-plan?origin=onboarding&redirect=/journal?utm_source=chatgpt.com",
+   "path": "okx-referral-plan?origin=onboarding&redirect=/journal?utm_source=chatgpt.com",
+   "sessions": 1,
+   "dead_clicks": 1,
+   "dead_clicks_pct": 100,
    "rage_clicks": 0,
    "rage_clicks_pct": 0,
    "error_clicks": 0,
@@ -72675,7 +73257,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 158
+   "users": 160
   },
   {
    "experiment_key": "account_addon_v1",
@@ -72997,7 +73579,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 135
+   "users": 137
   },
   {
    "experiment_key": "account_addon_v1",
@@ -73052,14 +73634,14 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "RO",
-   "users": 5
+   "country": "NL",
+   "users": 7
   },
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "NL",
+   "country": "RO",
    "users": 5
   },
   {
@@ -73361,7 +73943,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 141
+   "users": 144
   },
   {
    "experiment_key": "ai_credit_pack_v1",
@@ -73697,7 +74279,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 152
+   "users": 153
   },
   {
    "experiment_key": "ai_credit_pack_v1",
@@ -73738,15 +74320,15 @@
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "BY",
-   "users": 8
+   "country": "NL",
+   "users": 9
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "NL",
-   "users": 7
+   "country": "BY",
+   "users": 8
   },
   {
    "experiment_key": "ai_credit_pack_v1",
@@ -74047,7 +74629,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 148
+   "users": 149
   },
   {
    "experiment_key": "dunning_v1",
@@ -74355,7 +74937,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 145
+   "users": 148
   },
   {
    "experiment_key": "dunning_v1",
@@ -74382,6 +74964,13 @@
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
+   "country": "NL",
+   "users": 10
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
    "country": "LT",
    "users": 9
   },
@@ -74397,13 +74986,6 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "CZ",
-   "users": 8
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "NL",
    "users": 8
   },
   {
@@ -74430,13 +75012,6 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "TR",
-   "users": 4
-  },
-  {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
    "geo_group": "europe",
    "country": "BG",
    "users": 4
@@ -74451,8 +75026,8 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "ES",
+   "geo_group": "asia",
+   "country": "TR",
    "users": 4
   },
   {
@@ -74465,15 +75040,22 @@
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
-   "geo_group": "asia",
-   "country": "KZ",
-   "users": 3
+   "geo_group": "europe",
+   "country": "ES",
+   "users": 4
   },
   {
    "experiment_key": "dunning_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "MD",
+   "users": 3
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "geo_group": "asia",
+   "country": "KZ",
    "users": 3
   },
   {
@@ -74719,7 +75301,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 137
+   "users": 139
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -75076,7 +75658,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "UA",
-   "users": 156
+   "users": 158
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -75118,7 +75700,7 @@
    "variant_key": "treatment",
    "geo_group": "europe",
    "country": "NL",
-   "users": 8
+   "users": 10
   },
   {
    "experiment_key": "plan_name_rebranding_v1",
@@ -75145,14 +75727,7 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "FI",
-   "users": 4
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "FR",
+   "country": "AT",
    "users": 4
   },
   {
@@ -75166,7 +75741,14 @@
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "AT",
+   "country": "FR",
+   "users": 4
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "treatment",
+   "geo_group": "europe",
+   "country": "FI",
    "users": 4
   },
   {
@@ -75391,7 +75973,7 @@
    "variant_key": "ppp",
    "geo_group": "europe",
    "country": "UA",
-   "users": 148
+   "users": 149
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -75445,6 +76027,13 @@
   {
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
+   "geo_group": "europe",
+   "country": "FR",
+   "users": 6
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
    "geo_group": "africa",
    "country": "NG",
    "users": 6
@@ -75453,8 +76042,8 @@
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
    "geo_group": "europe",
-   "country": "FR",
-   "users": 6
+   "country": "NL",
+   "users": 4
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -75474,7 +76063,21 @@
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
    "geo_group": "europe",
+   "country": "BG",
+   "users": 3
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
+   "geo_group": "europe",
    "country": "GB",
+   "users": 3
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
+   "geo_group": "europe",
+   "country": "MD",
    "users": 3
   },
   {
@@ -75502,28 +76105,7 @@
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
    "geo_group": "europe",
-   "country": "MD",
-   "users": 3
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "ppp",
-   "geo_group": "europe",
-   "country": "BG",
-   "users": 3
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "ppp",
-   "geo_group": "europe",
    "country": "FI",
-   "users": 2
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "ppp",
-   "geo_group": "europe",
-   "country": "NL",
    "users": 2
   },
   {
@@ -75748,7 +76330,7 @@
    "variant_key": "standard",
    "geo_group": "europe",
    "country": "UA",
-   "users": 149
+   "users": 152
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -76098,7 +76680,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "UA",
-   "users": 128
+   "users": 132
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -76133,7 +76715,7 @@
    "variant_key": "control",
    "geo_group": "europe",
    "country": "NL",
-   "users": 10
+   "users": 11
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -76439,15 +77021,15 @@
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
-   "geo_group": "europe",
-   "country": "LT",
+   "geo_group": "africa",
+   "country": "NG",
    "users": 7
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
-   "geo_group": "africa",
-   "country": "NG",
+   "geo_group": "europe",
+   "country": "LT",
    "users": 7
   },
   {
@@ -76461,8 +77043,8 @@
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "SE",
-   "users": 4
+   "country": "NL",
+   "users": 5
   },
   {
    "experiment_key": "solo_plan_v1",
@@ -76475,14 +77057,14 @@
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "NL",
+   "country": "RU",
    "users": 4
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "geo_group": "europe",
-   "country": "RU",
+   "country": "SE",
    "users": 4
   },
   {
@@ -76798,7 +77380,7 @@
    "variant_key": "free",
    "geo_group": "europe",
    "country": "NL",
-   "users": 6
+   "users": 7
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -77127,7 +77709,7 @@
    "variant_key": "paid_1_usd",
    "geo_group": "europe",
    "country": "NL",
-   "users": 9
+   "users": 10
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -77181,15 +77763,15 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "europe",
-   "country": "RO",
+   "geo_group": "asia",
+   "country": "TR",
    "users": 4
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
-   "geo_group": "asia",
-   "country": "TR",
+   "geo_group": "europe",
+   "country": "RO",
    "users": 4
   },
   {
@@ -77408,6 +77990,13 @@
    "geo_group": "?",
    "country": "?",
    "users": 5
+  },
+  {
+   "experiment_key": "trial_winback_v1",
+   "variant_key": "control",
+   "geo_group": "europe",
+   "country": "RO",
+   "users": 1
   },
   {
    "experiment_key": "trial_winback_v1",
@@ -80855,94 +81444,136 @@
    "experiment_key": "account_addon_v1",
    "variant_key": "control",
    "d": "2026-12-16",
-   "users": 10
+   "users": 12
   },
   {
    "experiment_key": "account_addon_v1",
    "variant_key": "treatment",
    "d": "2026-12-16",
-   "users": 6
+   "users": 9
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "control",
    "d": "2026-12-16",
-   "users": 6
+   "users": 8
   },
   {
    "experiment_key": "ai_credit_pack_v1",
    "variant_key": "treatment",
    "d": "2026-12-16",
+   "users": 13
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "control",
+   "d": "2026-12-16",
    "users": 10
   },
   {
    "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "d": "2026-12-16",
+   "users": 11
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "control",
    "d": "2026-12-16",
    "users": 9
   },
   {
-   "experiment_key": "dunning_v1",
-   "variant_key": "treatment",
-   "d": "2026-12-16",
-   "users": 7
-  },
-  {
-   "experiment_key": "plan_name_rebranding_v1",
-   "variant_key": "control",
-   "d": "2026-12-16",
-   "users": 8
-  },
-  {
    "experiment_key": "plan_name_rebranding_v1",
    "variant_key": "treatment",
-   "d": "2026-12-16",
-   "users": 8
-  },
-  {
-   "experiment_key": "ppp_pricing_geo_v1",
-   "variant_key": "ppp",
    "d": "2026-12-16",
    "users": 12
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "ppp",
+   "d": "2026-12-16",
+   "users": 15
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "standard",
    "d": "2026-12-16",
-   "users": 4
+   "users": 6
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "control",
    "d": "2026-12-16",
-   "users": 10
+   "users": 14
   },
   {
    "experiment_key": "solo_plan_v1",
    "variant_key": "treatment",
    "d": "2026-12-16",
-   "users": 6
+   "users": 7
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
    "d": "2026-12-16",
-   "users": 3
+   "users": 4
   },
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "paid_1_usd",
    "d": "2026-12-16",
-   "users": 3
+   "users": 4
+  },
+  {
+   "experiment_key": "trial_winback_v1",
+   "variant_key": "control",
+   "d": "2026-12-16",
+   "users": 1
+  },
+  {
+   "experiment_key": "account_addon_v1",
+   "variant_key": "treatment",
+   "d": "2026-12-17",
+   "users": 1
+  },
+  {
+   "experiment_key": "ai_credit_pack_v1",
+   "variant_key": "control",
+   "d": "2026-12-17",
+   "users": 1
+  },
+  {
+   "experiment_key": "dunning_v1",
+   "variant_key": "treatment",
+   "d": "2026-12-17",
+   "users": 1
+  },
+  {
+   "experiment_key": "plan_name_rebranding_v1",
+   "variant_key": "control",
+   "d": "2026-12-17",
+   "users": 1
+  },
+  {
+   "experiment_key": "ppp_pricing_geo_v1",
+   "variant_key": "standard",
+   "d": "2026-12-17",
+   "users": 1
+  },
+  {
+   "experiment_key": "solo_plan_v1",
+   "variant_key": "control",
+   "d": "2026-12-17",
+   "users": 1
   }
  ],
  "ab_checkouts": [
   {
    "experiment_key": "ppp_pricing_geo_v1",
    "variant_key": "ppp",
-   "checkouts": 42,
-   "users": 38,
-   "trial_checkouts": 42
+   "checkouts": 43,
+   "users": 39,
+   "trial_checkouts": 43
   },
   {
    "experiment_key": "ppp_pricing_geo_v1",
@@ -80954,9 +81585,9 @@
   {
    "experiment_key": "trial_price_geo_v1",
    "variant_key": "free",
-   "checkouts": 33,
-   "users": 30,
-   "trial_checkouts": 33
+   "checkouts": 34,
+   "users": 31,
+   "trial_checkouts": 34
   },
   {
    "experiment_key": "trial_price_geo_v1",
@@ -81116,7 +81747,7 @@
    "plan_code": "base",
    "period": "year",
    "amount_cents": 15000,
-   "checkouts": 30
+   "checkouts": 31
   },
   {
    "tier": "tier_1",
@@ -81212,8 +81843,8 @@
  ],
  "ab_totals": [
   {
-   "users": 14500,
-   "checkout_users": 87,
+   "users": 14506,
+   "checkout_users": 88,
    "paid_users": 28
   }
  ],
@@ -81223,7 +81854,7 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.640796+00",
-   "assigned": 7276,
+   "assigned": 7278,
    "checkout_users": 27,
    "paid_users": 12,
    "revenue": 860.5
@@ -81233,8 +81864,8 @@
    "variant_key": "treatment",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.640796+00",
-   "assigned": 7217,
-   "checkout_users": 31,
+   "assigned": 7221,
+   "checkout_users": 32,
    "paid_users": 16,
    "revenue": 842.5
   },
@@ -81243,7 +81874,7 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.60637+00",
-   "assigned": 7200,
+   "assigned": 7203,
    "checkout_users": 24,
    "paid_users": 13,
    "revenue": 753.0
@@ -81253,8 +81884,8 @@
    "variant_key": "treatment",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.60637+00",
-   "assigned": 7293,
-   "checkout_users": 34,
+   "assigned": 7296,
+   "checkout_users": 35,
    "paid_users": 15,
    "revenue": 950.0
   },
@@ -81263,8 +81894,8 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-11-11 11:26:28.848022+00",
-   "assigned": 7165,
-   "checkout_users": 32,
+   "assigned": 7166,
+   "checkout_users": 33,
    "paid_users": 13,
    "revenue": 550.0
   },
@@ -81273,7 +81904,7 @@
    "variant_key": "treatment",
    "cohort": "test",
    "cutoff": "2026-11-11 11:26:28.848022+00",
-   "assigned": 7328,
+   "assigned": 7333,
    "checkout_users": 26,
    "paid_users": 15,
    "revenue": 1153.0
@@ -81283,8 +81914,8 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-11-11 11:26:28.917289+00",
-   "assigned": 7303,
-   "checkout_users": 29,
+   "assigned": 7305,
+   "checkout_users": 30,
    "paid_users": 11,
    "revenue": 246.0
   },
@@ -81293,7 +81924,7 @@
    "variant_key": "treatment",
    "cohort": "test",
    "cutoff": "2026-11-11 11:26:28.917289+00",
-   "assigned": 7190,
+   "assigned": 7194,
    "checkout_users": 29,
    "paid_users": 17,
    "revenue": 1457.0
@@ -81313,8 +81944,8 @@
    "variant_key": "ppp",
    "cohort": "test",
    "cutoff": "2026-10-16 12:10:21.51165+00",
-   "assigned": 335,
-   "checkout_users": 35,
+   "assigned": 338,
+   "checkout_users": 36,
    "paid_users": 6,
    "revenue": 794.0
   },
@@ -81323,7 +81954,7 @@
    "variant_key": "standard",
    "cohort": "test",
    "cutoff": "2026-10-16 12:10:21.51165+00",
-   "assigned": 352,
+   "assigned": 355,
    "checkout_users": 37,
    "paid_users": 7,
    "revenue": 604.0
@@ -81333,8 +81964,8 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.634497+00",
-   "assigned": 7153,
-   "checkout_users": 27,
+   "assigned": 7158,
+   "checkout_users": 28,
    "paid_users": 15,
    "revenue": 549.5
   },
@@ -81343,7 +81974,7 @@
    "variant_key": "treatment",
    "cohort": "test",
    "cutoff": "2026-11-11 12:06:58.634497+00",
-   "assigned": 7340,
+   "assigned": 7341,
    "checkout_users": 31,
    "paid_users": 13,
    "revenue": 1153.5
@@ -81363,8 +81994,8 @@
    "variant_key": "free",
    "cohort": "test",
    "cutoff": "2026-10-16 12:53:19.914637+00",
-   "assigned": 207,
-   "checkout_users": 30,
+   "assigned": 208,
+   "checkout_users": 31,
    "paid_users": 5,
    "revenue": 375.0
   },
@@ -81373,7 +82004,7 @@
    "variant_key": "paid_1_usd",
    "cohort": "test",
    "cutoff": "2026-10-16 12:53:19.914637+00",
-   "assigned": 191,
+   "assigned": 192,
    "checkout_users": 12,
    "paid_users": 1,
    "revenue": 45.0
@@ -81393,7 +82024,7 @@
    "variant_key": "control",
    "cohort": "test",
    "cutoff": "2026-10-30 10:14:18.247744+00",
-   "assigned": 5,
+   "assigned": 6,
    "checkout_users": 0,
    "paid_users": 0,
    "revenue": 0.0
@@ -81533,8 +82164,8 @@
    "plan": "base",
    "period": "year",
    "country": "CZ",
-   "users": 2,
-   "n": 2
+   "users": 3,
+   "n": 3
   },
   {
    "kind": "checkout",
@@ -81983,10 +82614,10 @@
   },
   {
    "trial_days": 7,
-   "checkouts": 87,
-   "users": 81,
+   "checkouts": 88,
+   "users": 82,
    "activated": 41,
-   "matured": 36,
+   "matured": 37,
    "paid": 13,
    "first": "2026-10-02",
    "last": "2026-12-16"
@@ -82092,7 +82723,7 @@
   {
    "w": "2026-12-14",
    "trial_days": 7,
-   "checkouts": 7,
+   "checkouts": 8,
    "activated": 3
   }
  ]
